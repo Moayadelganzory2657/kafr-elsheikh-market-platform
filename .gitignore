@@ -23,3 +23,4 @@ Thumbs.db
 # Logs and runtime caches
 *.log
 .cache/
+node_modules/
