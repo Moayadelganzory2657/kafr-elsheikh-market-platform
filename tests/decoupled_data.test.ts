@@ -60,7 +60,7 @@ describe('Milestone 2 Decoupled Data & Geographic Schema Test Suite', () => {
     expect(fs.existsSync(summaryPath)).toBe(true);
     const summary: SummaryStatsPayload = JSON.parse(fs.readFileSync(summaryPath, 'utf-8'));
 
-    expect(summary.kpis.totalBusinesses).toBe(3661);
+    expect(summary.kpis.totalBusinesses).toBe(3868);
     expect(summary.kpis.totalMarakez).toBe(14);
     expect(summary.kpis.ruralMarakezCount).toBe(10);
     expect(summary.kpis.urbanDistrictsCount).toBe(4);
@@ -76,7 +76,7 @@ describe('Milestone 2 Decoupled Data & Geographic Schema Test Suite', () => {
     expect(fs.existsSync(directoryIndexPath)).toBe(true);
     const index: DirectoryIndexItem[] = JSON.parse(fs.readFileSync(directoryIndexPath, 'utf-8'));
 
-    expect(index.length).toBe(3661);
+    expect(index.length).toBe(3868);
 
     // Verify all items have valid coordinates clamped inside Kafr El-Sheikh bounding box
     index.forEach(item => {
@@ -123,6 +123,6 @@ describe('Milestone 2 Decoupled Data & Geographic Schema Test Suite', () => {
       expect(sample.verification.proofs.length).toBeGreaterThanOrEqual(1);
     });
 
-    expect(totalPartitionedEntities).toBe(3661);
+    expect(totalPartitionedEntities).toBe(3868);
   });
 });
