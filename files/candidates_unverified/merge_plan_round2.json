@@ -1,0 +1,46 @@
+{
+ "round": 2,
+ "date": "2026-11-30",
+ "inputs": {
+  "phaseB2_desouk.json": 30,
+  "phaseB2_sidisalem_motobas.json": 50,
+  "phaseB2_qallin_biyala.json": 49
+ },
+ "total_finds": 129,
+ "independent_dedupe": "Muse re-ran normalized-name + phone dedupe of all 129 against the 3,868-row master CSV and within round 2: 0 collisions, 0 self-duplicates.",
+ "exclude_from_merge": [
+  {
+   "name": "صيدلية د. وائل فكري",
+   "markaz": "قلين",
+   "reason": "Named only as a landmark beside a health unit in the official facility list — incidental third-party mention, not a business listing. Field-check list."
+  },
+  {
+   "name": "بنك الائتمان الزراعي - شباس عمير",
+   "markaz": "قلين",
+   "reason": "Named only as 'opposite the bank' in a health-unit address — incidental mention. Field-check list."
+  },
+  {
+   "name": "مركز سلام",
+   "markaz": "بيلا",
+   "reason": "Generic name, listing-level only, no phone; verifying agent itself said verify before merging. Field-check list."
+  }
+ ],
+ "blank_phone_on_merge": [
+  {
+   "name": "مكتب بريد البكاتوش",
+   "reason": "Phone rests on an old published Egypt Post table only; office itself is named in postal sources. Keep record, drop phone."
+  },
+  {
+   "name": "مكتب بريد حصة الغنيمي",
+   "reason": "Same as above; also possibly the same office as الغنيمي — flagged for field check."
+  }
+ ],
+ "include_with_flag": [
+  "صيدلية د محمد غلمش (دسوق) — own Facebook page evidence, flagged in report",
+  "صيدلية د محمد كمال الدين شلبى (دسوق) — own Facebook opening announcement, no phone, flagged",
+  "معامل دكتور مصطفى السني – فرع سيدي سالم — own Facebook post prints phone/branches, flagged"
+ ],
+ "expected_additions": 126,
+ "expected_new_total": 3994,
+ "status": "Plan ready. Merge execution waits for the GitHub upload of the round-1 state to finish, so the browser never reads half-updated files."
+}
