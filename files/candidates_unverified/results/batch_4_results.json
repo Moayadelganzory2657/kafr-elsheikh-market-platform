@@ -1,0 +1,322 @@
+[
+  {
+    "cid": "C121",
+    "decision": "rejected",
+    "evidence_url": "",
+    "evidence_note": "No independent evidence of this restaurant/cafe in Qallin; only same-name businesses outside the governorate (incl. UAE) found. Source URL is a generic category page.",
+    "phone_confirmed": false,
+    "checked": "2026-11-30"
+  },
+  {
+    "cid": "C122",
+    "decision": "rejected",
+    "evidence_url": "",
+    "evidence_note": "No Delta sweets shop found in Qallin; the only 'Delta sweets' located is in Abu Homs, Beheira. Claimed phone 01145612389 is a near-sequential pattern number.",
+    "phone_confirmed": false,
+    "checked": "2026-11-30"
+  },
+  {
+    "cid": "C123",
+    "decision": "rejected",
+    "evidence_url": "",
+    "evidence_note": "No car showroom by this name in Qallin; only Saudi namesakes found. Source URL is a generic category listing, not evidence.",
+    "phone_confirmed": false,
+    "checked": "2026-11-30"
+  },
+  {
+    "cid": "C124",
+    "decision": "rejected",
+    "evidence_url": "",
+    "evidence_note": "The real 'Markaz Al-Hamd' in Qallin is a radiology/medical-imaging center on Gamal Abdel Nasser St (shewaya directory), not a motorcycle/tuk-tuk parts shop. Recorded activity does not match reality.",
+    "phone_confirmed": false,
+    "checked": "2026-11-30"
+  },
+  {
+    "cid": "C125",
+    "decision": "verified",
+    "evidence_url": "https://www.almasryalyoum.com/news/details/1357069",
+    "evidence_note": "Al-Masry Al-Youm report of the governor's inspection specifically names the agricultural cooperative in Sidi Ghazi (9 employees on staff). Claimed phone 0473280110 not found in any independent source.",
+    "phone_confirmed": false,
+    "checked": "2026-11-30"
+  },
+  {
+    "cid": "C126",
+    "decision": "rejected",
+    "evidence_url": "",
+    "evidence_note": "Generic descriptive name with no specific listing anywhere; source is a generic category page. No independent evidence this named granary/storage business exists.",
+    "phone_confirmed": false,
+    "checked": "2026-11-30"
+  },
+  {
+    "cid": "C127",
+    "decision": "rejected",
+    "evidence_url": "",
+    "evidence_note": "No rice mill by this name in Sidi Ghazi; the rice mill attested in local sources is Mansour Mill. No independent evidence.",
+    "phone_confirmed": false,
+    "checked": "2026-11-30"
+  },
+  {
+    "cid": "C128",
+    "decision": "rejected",
+    "evidence_url": "",
+    "evidence_note": "The real Al-Namaa feed/fertilizer company is in Quesna, Menoufia, not Sidi Ghazi. Claimed phone 01145678901 is a sequential fabricated number.",
+    "phone_confirmed": false,
+    "checked": "2026-11-30"
+  },
+  {
+    "cid": "C129",
+    "decision": "rejected",
+    "evidence_url": "",
+    "evidence_note": "Invented sub-unit of the agricultural cooperative ('station district fertilizer depot'); no independent evidence. Part of the Sidi Ghazi fabrication cluster with sequential 0473280xxx landlines.",
+    "phone_confirmed": false,
+    "checked": "2026-11-30"
+  },
+  {
+    "cid": "C130",
+    "decision": "verified",
+    "evidence_url": "https://www.shorouknews.com/news/view.aspx?cdate=28112026&id=11927ffb-0226-4466-b924-e1e88550acdf",
+    "evidence_note": "Shorouk (governor's health-sector review) confirms Sidi Ghazi Central Hospital: comprehensively developed, 123 beds, GAHAR preliminary accreditation. Claimed phone 0473280200 not independently confirmed.",
+    "phone_confirmed": false,
+    "checked": "2026-11-30"
+  },
+  {
+    "cid": "C131",
+    "decision": "needs_field_check",
+    "evidence_url": "https://www.elbalad.news/6526920",
+    "evidence_note": "Ministry of Health lists (via El Balad) include 'Al-Markaz Al-Tibbi Sidi Ghazi' among Kafr El-Sheikh screening centers, and MOH documents list a family-medicine center in Sidi Ghazi — a medical center exists, but the exact recorded name variant and claimed phone 0473280205 are unattested online.",
+    "phone_confirmed": false,
+    "checked": "2026-11-30"
+  },
+  {
+    "cid": "C132",
+    "decision": "rejected",
+    "evidence_url": "",
+    "evidence_note": "The real Dr. Magdy Ansi pharmacy is in Kafr El-Sheikh city (El-Gomhouria St, in front of the Ophthalmology Hospital; hotline 16813) — no Sidi Ghazi branch is evidenced. Business transplanted from another town.",
+    "phone_confirmed": false,
+    "checked": "2026-11-30"
+  },
+  {
+    "cid": "C133",
+    "decision": "rejected",
+    "evidence_url": "",
+    "evidence_note": "No pharmacy by this (malformed) name found anywhere; a local physician named Dr. Gamal Atef El Abd exists but no pharmacy. No independent evidence.",
+    "phone_confirmed": false,
+    "checked": "2026-11-30"
+  },
+  {
+    "cid": "C134",
+    "decision": "rejected",
+    "evidence_url": "",
+    "evidence_note": "Al-Shorouk Pharmacy is attested in Kafr El-Sheikh city (first district), not in Sidi Ghazi. Claimed phone 01009871234 is a sequential pattern number.",
+    "phone_confirmed": false,
+    "checked": "2026-11-30"
+  },
+  {
+    "cid": "C135",
+    "decision": "rejected",
+    "evidence_url": "",
+    "evidence_note": "The person is real (former director of Sidi Ghazi Central Hospital, later Kafr El-Sheikh General Hospital) but there is no evidence of a private clinic of his in Sidi Ghazi; claimed WebTeb page could not be verified.",
+    "phone_confirmed": false,
+    "checked": "2026-11-30"
+  },
+  {
+    "cid": "C136",
+    "decision": "rejected",
+    "evidence_url": "",
+    "evidence_note": "No Al-Shifa laboratory in Sidi Ghazi; local labs attested online are MC Medical Laboratory and Al-Qemma Labs. No independent evidence.",
+    "phone_confirmed": false,
+    "checked": "2026-11-30"
+  },
+  {
+    "cid": "C137",
+    "decision": "rejected",
+    "evidence_url": "",
+    "evidence_note": "Al-Rahma dental clinics found are in Algeria/Iraq/Libya/UAE; attested Sidi Ghazi dentists are Dr. Mahmoud Marai, Dr. Amr El Sayed and Abo Bakr Dental. No independent evidence.",
+    "phone_confirmed": false,
+    "checked": "2026-11-30"
+  },
+  {
+    "cid": "C138",
+    "decision": "rejected",
+    "evidence_url": "",
+    "evidence_note": "No evidence of an Al-Iman pharmacy at Sidi Ghazi station district; part of the fabricated station-district sub-unit cluster.",
+    "phone_confirmed": false,
+    "checked": "2026-11-30"
+  },
+  {
+    "cid": "C139",
+    "decision": "rejected",
+    "evidence_url": "",
+    "evidence_note": "Banque Misr's official branch lists for Kafr El-Sheikh governorate (Kafr El-Sheikh city, Desouk, Baltim, Riyadh, Motobas) include NO Sidi Ghazi branch.",
+    "phone_confirmed": false,
+    "checked": "2026-11-30"
+  },
+  {
+    "cid": "C140",
+    "decision": "verified",
+    "evidence_url": "https://www.finddalil.com/governorates/kafr-el-sheikh?page=3",
+    "evidence_note": "FindDalil directory lists the Agricultural Bank of Egypt Sidi Ghazi branch: Sidi Ghazi–Kafr El-Sheikh road, next to Sidi Ghazi Hospital. Claimed phone 0473280150 not independently confirmed.",
+    "phone_confirmed": false,
+    "checked": "2026-11-30"
+  },
+  {
+    "cid": "C141",
+    "decision": "verified",
+    "evidence_url": "https://codemasr.com/post-office/%D9%85%D9%83%D8%AA%D8%A8-%D8%A8%D8%B1%D9%8A%D8%AF-%D8%B3%D9%8A%D8%AF%D9%89-%D8%BA%D8%A7%D8%B2%D9%89-33713",
+    "evidence_note": "CodeMasr confirms Sidi Ghazi post office (postal code 33713, financial no. 1302). Its real phone is 0473285117, so the claimed 0473280100 does NOT match — phone_confirmed=false.",
+    "phone_confirmed": false,
+    "checked": "2026-11-30"
+  },
+  {
+    "cid": "C142",
+    "decision": "rejected",
+    "evidence_url": "",
+    "evidence_note": "No evidence of 'Bakkar Market' in Sidi Ghazi; claimed phone 01004567890 is a fake sequential number.",
+    "phone_confirmed": false,
+    "checked": "2026-11-30"
+  },
+  {
+    "cid": "C143",
+    "decision": "rejected",
+    "evidence_url": "",
+    "evidence_note": "No evidence of an Al-Nasr automated bakery in Sidi Ghazi (the Al-Nasr bakery found is in Gaza); licensed Sidi Ghazi baladi bakeries in directories are owner-named. Claimed phone 01223456780 is sequential.",
+    "phone_confirmed": false,
+    "checked": "2026-11-30"
+  },
+  {
+    "cid": "C144",
+    "decision": "rejected",
+    "evidence_url": "",
+    "evidence_note": "No independent evidence of an Al-Firdous electrical-appliances showroom in Sidi Ghazi.",
+    "phone_confirmed": false,
+    "checked": "2026-11-30"
+  },
+  {
+    "cid": "C145",
+    "decision": "rejected",
+    "evidence_url": "",
+    "evidence_note": "No independent evidence of an Al-Najm mobile-services center in Sidi Ghazi; claimed phone 01091234560 is a pattern number.",
+    "phone_confirmed": false,
+    "checked": "2026-11-30"
+  },
+  {
+    "cid": "C146",
+    "decision": "rejected",
+    "evidence_url": "",
+    "evidence_note": "No independent evidence of an Al-Amal tractor-repair workshop in Sidi Ghazi.",
+    "phone_confirmed": false,
+    "checked": "2026-11-30"
+  },
+  {
+    "cid": "C147",
+    "decision": "rejected",
+    "evidence_url": "",
+    "evidence_note": "No independent evidence of this blacksmith workshop in Sidi Ghazi; the only Al-Salam found is an agricultural-machinery manufacturer elsewhere in the governorate.",
+    "phone_confirmed": false,
+    "checked": "2026-11-30"
+  },
+  {
+    "cid": "C148",
+    "decision": "rejected",
+    "evidence_url": "",
+    "evidence_note": "No independent evidence of an Awlad Allam auto-parts showroom in Sidi Ghazi; claimed phone 01156789012 is sequential.",
+    "phone_confirmed": false,
+    "checked": "2026-11-30"
+  },
+  {
+    "cid": "C149",
+    "decision": "rejected",
+    "evidence_url": "",
+    "evidence_note": "Nameless generic business description with no listing anywhere; the attested local building-materials firm is Al-Mansour Contracting. No independent evidence.",
+    "phone_confirmed": false,
+    "checked": "2026-11-30"
+  },
+  {
+    "cid": "C150",
+    "decision": "rejected",
+    "evidence_url": "",
+    "evidence_note": "No independent evidence of an Al-Zohour clothing showroom in Sidi Ghazi.",
+    "phone_confirmed": false,
+    "checked": "2026-11-30"
+  },
+  {
+    "cid": "C151",
+    "decision": "rejected",
+    "evidence_url": "",
+    "evidence_note": "Al-Haramain fish restaurants are attested in Sohag, 6th of October (El Hosary) and Ain Shams, Cairo — none in Sidi Ghazi.",
+    "phone_confirmed": false,
+    "checked": "2026-11-30"
+  },
+  {
+    "cid": "C152",
+    "decision": "needs_field_check",
+    "evidence_url": "https://www.facebook.com/reel/1427502859440923/",
+    "evidence_note": "A local Sidi Ghazi Facebook post describes a dental clinic as located 'above Roma Studio', indicating Roma Studio exists as a local landmark; but there is no direct listing for the studio and the claimed phone 01123456710 is a pattern number, unconfirmed.",
+    "phone_confirmed": false,
+    "checked": "2026-11-30"
+  },
+  {
+    "cid": "C153",
+    "decision": "rejected",
+    "evidence_url": "",
+    "evidence_note": "No evidence of an Al-Thamanin grain/feed institution in El-Thamanin village, Hamoul (village exists; searches returned only official gazettes and unrelated videos). Source URL is part of a fabricated sequential yellowpages path pattern (grain-feed-0).",
+    "phone_confirmed": false,
+    "checked": "2026-11-30"
+  },
+  {
+    "cid": "C154",
+    "decision": "rejected",
+    "evidence_url": "",
+    "evidence_note": "Village 61 Al-Hurriya (Hamoul) exists, but no Al-Amal pharmacy there is attested anywhere; a second identical 'Al-Amal Pharmacy' record appears at C160 in a different village — pattern-generated pair. Source URL is part of the fabricated sequential yellowpages pattern (pharmacy-1).",
+    "phone_confirmed": false,
+    "checked": "2026-11-30"
+  },
+  {
+    "cid": "C155",
+    "decision": "rejected",
+    "evidence_url": "",
+    "evidence_note": "No Al-Baraka market in Al-Sahayat, Hamoul; Al-Baraka supermarkets attested are in Mokattam/Cairo and Kafr El-Sheikh city. Source URL is part of the fabricated sequential yellowpages pattern (market-2).",
+    "phone_confirmed": false,
+    "checked": "2026-11-30"
+  },
+  {
+    "cid": "C156",
+    "decision": "rejected",
+    "evidence_url": "",
+    "evidence_note": "Kom El-Hagar village (Hamoul) exists, but no lathe/mechanization workshop by this name is attested anywhere. Source URL is part of the fabricated sequential yellowpages pattern (workshop-3).",
+    "phone_confirmed": false,
+    "checked": "2026-11-30"
+  },
+  {
+    "cid": "C157",
+    "decision": "rejected",
+    "evidence_url": "",
+    "evidence_note": "No Al-Wafaa building-materials/cement company in Al-Abadiya Al-Bahriya, Hamoul; Al-Wafaa companies attested are in Alexandria, Cairo, Giza and Saudi Arabia. Source URL is part of the fabricated sequential yellowpages pattern (building-4).",
+    "phone_confirmed": false,
+    "checked": "2026-11-30"
+  },
+  {
+    "cid": "C158",
+    "decision": "rejected",
+    "evidence_url": "",
+    "evidence_note": "The only attested 'Makhbaz Al-Huda' is in Hadayek October, Giza (branches in Dahshour area) — not in Al-Banna village, Hamoul. Source URL is part of the fabricated sequential yellowpages pattern (bakery-5).",
+    "phone_confirmed": false,
+    "checked": "2026-11-30"
+  },
+  {
+    "cid": "C159",
+    "decision": "rejected",
+    "evidence_url": "",
+    "evidence_note": "The real 'Muassasat Al-Zaafaran for Trade & Distribution' is in Sinbillawin, Dakahlia (phone 01009307073) — a foodstuffs distributor, not a grain/feed firm in El-Zaafran village, Hamoul. Name appears derived from the village name. Source URL is part of the fabricated sequential yellowpages pattern (grain-feed-6).",
+    "phone_confirmed": false,
+    "checked": "2026-11-30"
+  },
+  {
+    "cid": "C160",
+    "decision": "verified",
+    "evidence_url": "https://akheralanbaa.com/ar/news/358996/%D8%A8%D8%A7%D9%84%D8%B5%D9%88%D8%B1%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D8%AD%D8%A7%D9%85%D9%88%D9%84%D8%AA%D8%AA%D8%A7%D8%A8%D8%B9-%D8%AD%D9%85%D9%84%D8%A9-%D9%86%D8%B8%D8%A7%D9%81%D8%A9-%D9%88%D9%85%D8%B3%D8%AD-%D8%B4%D8%A7%D8%B1%D8%B9-%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9",
+    "evidence_note": "Akher Al-Anbaa news report: Hamoul city council's cleaning campaign covered 'Al-Amal Pharmacy Street' in Al-Kafr Al-Sharqi village — the street is named after the pharmacy, proving it exists there as a local landmark. Claimed phone 01043308443 not independently confirmed (the Facebook Al-Amal Pharmacy with published numbers is in Kafr El-Sheikh city).",
+    "phone_confirmed": false,
+    "checked": "2026-11-30"
+  }
+]
