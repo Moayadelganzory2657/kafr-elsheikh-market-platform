@@ -1,0 +1,1906 @@
+[
+ {
+  "checked": "2026-11-30",
+  "cid": "C001",
+  "decision": "verified",
+  "evidence_note": "Delta Sugar's own official sustainability report (deltasugar.com) places the factories at El Zawiya – El Hamoul – Kafr El-Sheikh and lists factory phones 0473760369 / 0473760290; the record's number 0473760290 matches exactly. This record is the main factory complex itself, not an invented sub-unit. Coordinates inside governorate and plausible for the factory area.",
+  "evidence_url": "https://www.deltasugar.com/Files/Shareholders/b37d71a3-ee5a-4ee3-b743-d7a9c9b9f76c_تقرير الإستدامة 2025.pdf",
+  "phone_confirmed": true
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C002",
+  "decision": "rejected",
+  "evidence_note": "Fabricated sub-unit pattern: 'extraction/refining sector and packing warehouses' split off the Delta Sugar parent, sourced only to the generic deltasugar.com homepage. Official company numbers are 0473760369/0473760290 (fax 0473760300); the record's 0473760334 appears nowhere. No independent evidence for this unit as a separate business.",
+  "evidence_url": "https://www.deltasugar.com/Files/Shareholders/b37d71a3-ee5a-4ee3-b743-d7a9c9b9f76c_تقرير الإستدامة 2025.pdf",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C003",
+  "decision": "rejected",
+  "evidence_note": "Fabricated sub-unit pattern: 'beet pulp drying plant' split off Delta Sugar, sourced only to the generic homepage. Phone 0473760666 is not among the company's official factory numbers and no independent source ties it to such a unit.",
+  "evidence_url": "https://www.deltasugar.com/Files/Shareholders/b37d71a3-ee5a-4ee3-b743-d7a9c9b9f76c_تقرير الإستدامة 2025.pdf",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C004",
+  "decision": "rejected",
+  "evidence_note": "Fabricated sub-unit pattern: 'Delta Sugar agricultural fertilizer/pesticide distribution warehouse' with no independent evidence; sourced only to the generic company homepage; phone 0473760591 unconfirmed and not an official company number.",
+  "evidence_url": "https://www.deltasugar.com/Files/Shareholders/b37d71a3-ee5a-4ee3-b743-d7a9c9b9f76c_تقرير الإستدامة 2025.pdf",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C005",
+  "decision": "rejected",
+  "evidence_note": "Fabricated sub-unit pattern: 'maintenance engineering sector and central workshops'. Its listed phone 0473760300 is, per Delta Sugar's official report, the factory FAX number, not a phone for this invented unit. No independent evidence for the unit as a separate business.",
+  "evidence_url": "https://www.deltasugar.com/Files/Shareholders/b37d71a3-ee5a-4ee3-b743-d7a9c9b9f76c_تقرير الإستدامة 2025.pdf",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C006",
+  "decision": "rejected",
+  "evidence_note": "Source_URL (140online.com/company/C90299) returns 404. Web search for the named rice mill (Ahmed Abbas Ahmed Badawy, Taftish Abu Sikin, El Hamoul) found no directory listing or any independent mention. No evidence.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C007",
+  "decision": "rejected",
+  "evidence_note": "Source_URL is a generic 140online category/class page, not a listing for this business. Search found no independent evidence for a rice mill named 'مضرب أرز الحامول الحديث' in El Hamoul.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C008",
+  "decision": "rejected",
+  "evidence_note": "Source_URL is the generic YellowPages rice-mills category page, not a listing for this business. Search found no independent evidence for 'مضرب أرز الدلتا الحديث المتطور' in El Hamoul.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C009",
+  "decision": "needs_field_check",
+  "evidence_note": "News quoting the Holding Company for Silos head confirms a 60,000-ton grain silo was built in El Hamoul markaz under the national silos project, so Hamoul silos under the holding company do exist. However the record's phone 0473801205 is unconfirmed, its street ('El Hamoul public market') is implausible for a silo, and the 140online source page rendered no business content. Field check needed for phone/exact site.",
+  "evidence_url": "https://kafrelsheaik.blogspot.com/2013/09/blog-post_2339.html",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C010",
+  "decision": "rejected",
+  "evidence_note": "Source_URL is a generic-looking YellowPages path with no listing for this company. Search found other 'Al-Nasr' trading firms elsewhere in Egypt but no evidence of a grains/feed company by this name in El Hamoul.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C011",
+  "decision": "rejected",
+  "evidence_note": "Source is a generic alboslanews.com article path, not a listing for this centre. Search found only national milk-collection-centre programme news, nothing about a 'Taftish El Hamoul model milk collection/cooling centre'. No independent evidence.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C012",
+  "decision": "rejected",
+  "evidence_note": "No independent evidence for this named milk station in El Kafr El Sharqi. Phone 01145678234 follows a sequential-digit fabrication pattern. Source is a generic news-site path.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C013",
+  "decision": "rejected",
+  "evidence_note": "No independent evidence for this named milk collection centre in El Zaafran village. Phone 01278912340 follows a sequential-digit fabrication pattern. Source is a generic news-site path.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C014",
+  "decision": "rejected",
+  "evidence_note": "No evidence of an 'Al-Kheir dairy/cheese project' in El Hamoul; other Al-Kheir dairy businesses found are in other governorates. Phone 01091234567 is a textbook sequential fabrication pattern. Source_URL is a generic YellowPages-style path.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C015",
+  "decision": "verified",
+  "evidence_note": "El Hamoul Central Hospital is confirmed by 140online's hospital listing (El Hamoul Central Hospital, 10th of Ramadan St, El Hamoul) and extensive national press coverage (governor/Health Minister inspections of the hospital in El Hamoul). The record's YellowPages profile URL returned HTTP 500. Phone 0473800441 could not be confirmed in any independent source.",
+  "evidence_url": "https://www.almasryalyoum.com/news/details/3236006",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C016",
+  "decision": "verified",
+  "evidence_note": "YellowPages Egypt's El Hamoul pharmacies directory lists 'صيدلية فراج' on 10th of Ramadan St, El Hamoul — the same street as the record; healtheg and Shewaya directories list the same pharmacy at the same address. Phone 0473806025 not confirmed in the listings seen.",
+  "evidence_url": "https://yellowpages.com.eg/ar/category/%D8%A7%D9%84%D8%AD%D8%A7%D9%85%D9%88%D9%84-%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A7%D8%AA/3793",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C017",
+  "decision": "rejected",
+  "evidence_note": "Source_URL is an odd mail.sphinxdirectory.com details link. Search found no listing or mention of a 'Hassan El Samnoudy pharmacy' in El Hamoul in any directory. No evidence.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C018",
+  "decision": "verified",
+  "evidence_note": "Kompass Egypt lists 'صيدليه د.محمد نورالدين الدمنهورى' in El Hamoul, Kafr El-Sheikh, and Points Egypt's pharmacy directory lists the same pharmacy in El Hamoul markaz (it gives the village as El Mansour, whereas the record says Gharb Tira — village detail needs correction). Phone 0473832808 not visible/confirmed in any source.",
+  "evidence_url": "https://eg.kompass.com/c/صيدليه-د-محمد-نورالدين-الدمنهورى/eg075961/",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C019",
+  "decision": "rejected",
+  "evidence_note": "Source_URL points to reefy.net (a microfinance company) — unrelated to any pharmacy. Phone 01006543210 is a descending-sequence fabrication pattern. A differently-named 'El Maghazi' pharmacy page exists on Facebook but nothing ties a 'Mohamed Seif El Maghazi pharmacy' with this number to El Hamoul.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C020",
+  "decision": "rejected",
+  "evidence_note": "Al Borg Laboratories' Kafr El-Sheikh presence per YellowPages/healtheg/Lotus directories is limited to Kafr El-Sheikh city, Desouk, Sidi Salem and Qellin — no El Hamoul branch appears in any branch list. The claimed Hamoul branch is unsupported; source site (aldoctorz.com) is not an authoritative listing.",
+  "evidence_url": "https://healtheg.com/ar/Results/معامل-تحاليل/مدينة-كفر-الشيخ",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C021",
+  "decision": "verified",
+  "evidence_note": "HealthTag's Al Mokhtabar branch listing for Kafr El-Sheikh includes an El Hamoul branch: 'El Hamoul, 10th of Ramadan St, Al Hamd Specialized Hospital, in front of the General Hospital' — matching the record's street. The record's own almokhtabar.com source path could not be relied on, but the branch itself is independently confirmed. Phone 0473806770 unconfirmed (chain uses hotline 19014).",
+  "evidence_url": "https://healthtag.me/ar/providers/%D9%85%D8%B9%D8%A7%D9%85%D9%84-%D8%A7%D9%84%D9%85%D8%AE%D8%AA%D8%A8%D8%B1/%D9%83%D9%81%D8%B1-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C022",
+  "decision": "rejected",
+  "evidence_note": "Search found radiology centres named 'El Nour' in other cities (Ashmoun, Kafr Saqr, Sharqia) but no evidence of an 'El Nour radiology/sonar centre' in El Hamoul. Source_URL is a generic YellowPages-style path.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C023",
+  "decision": "verified",
+  "evidence_note": "FindDalil's Banque Misr branch directory lists an El Hamoul branch (El Markaz St, El Hamoul, Kafr El-Sheikh). Branch existence confirmed; the record's phone 0473802201 is unconfirmed (Banque Misr publishes hotline 19888 rather than branch landlines).",
+  "evidence_url": "https://www.finddalil.com/companies/banque-misr?page=3",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C024",
+  "decision": "verified",
+  "evidence_note": "FindDalil's NBE branch page (branch code 454, SWIFT NBEGEGCX454, data stated as sourced from the bank) confirms the National Bank of Egypt El Hamoul branch at Omar Effendi building, 10th of Ramadan St. However its published direct numbers are 0473808720 and 0473808726 — the record's 0473801820 does not match, so the phone is NOT confirmed.",
+  "evidence_url": "https://finddalil.com/branches/nbe-branch-454",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C025",
+  "decision": "verified",
+  "evidence_note": "Agricultural Bank of Egypt branch directories (El Muashir, FindDalil, 140online branch list) confirm an El Hamoul branch at El Kenisa St beside the shouna, with published phone 0473800752. The record's phone 0473802510 and street differ from all directories, so the phone is NOT confirmed.",
+  "evidence_url": "https://www.elmuashir.com/1343/",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C026",
+  "decision": "rejected",
+  "evidence_note": "No independent evidence of an Agricultural Bank branch in Taftish village; branch directories list only the El Hamoul town branch for the markaz. The record's YellowPages profile IDs (583027/583028/583029 across C025–C027) are sequential, a fabrication indicator.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C027",
+  "decision": "rejected",
+  "evidence_note": "No independent evidence of an Agricultural Bank branch in El Zaafran village; directories list only the El Hamoul town branch. Sequential YellowPages profile ID pattern (see C026).",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C028",
+  "decision": "verified",
+  "evidence_note": "Motanahy (microfinance trade press) maps of Reefy's branch network explicitly list El Hamoul among Reefy's Kafr El-Sheikh locations (Desouk, Sidi Salem, Motobas, El Reyad, Biyala, Fowa, Qellin, El Hamoul), and a Reefy job posting likewise lists an El Hamoul branch. Phone 0473805400 unconfirmed (Reefy hotline is 15654).",
+  "evidence_url": "https://motanahy.com/%D8%A7%D9%84%D8%AE%D8%B1%D9%8A%D8%B7%D8%A9-%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84%D8%A9-%D9%84%D8%B4%D8%A8%D9%83%D8%A9-%D9%81%D8%B1%D9%88%D8%B9-%D8%B4%D8%B1%D9%83%D8%A9-%D8%B1%D9%8A%D9%81%D9%8A-%D9%84/",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C029",
+  "decision": "rejected",
+  "evidence_note": "Source_URL is an unverifiable look-alike domain (agri-coop-hamool.gov.eg) with no corroboration. No independent evidence for this named joint cooperative or its phone.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C030",
+  "decision": "rejected",
+  "evidence_note": "Official news about El Kafr El Sharqi names its actual agricultural cooperatives as 'Artita' and 'El Manawfa' — not a generic 'local agricultural association of El Kafr El Sharqi'. Source domain (agri-coop.gov.eg path) is uncorroborated; phone unconfirmed. No evidence for the record as stated.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C031",
+  "decision": "rejected",
+  "evidence_note": "No independent evidence for a local agricultural association record for El Banna village with this phone; source is an uncorroborated agri-coop.gov.eg path.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C032",
+  "decision": "rejected",
+  "evidence_note": "No independent evidence for an agricultural association record for Gharb Tira village with this phone; source is an uncorroborated agri-coop.gov.eg path.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C033",
+  "decision": "rejected",
+  "evidence_note": "Search found other agricultural-equipment dealers in El Hamoul (e.g. Ibn El Sheikh, Taftish El Banwan) but no 'El Sharkawy' machinery showroom. Source_URL is a generic YellowPages-style path. No evidence.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C034",
+  "decision": "rejected",
+  "evidence_note": "The only 'El Iman' company evidenced in El Hamoul is a building-materials supplier (different trade, different phones). No evidence of an 'El Iman' certified-seeds/fertilizer company in El Hamoul.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C035",
+  "decision": "rejected",
+  "evidence_note": "The veterinary directory (evcindex) lists a differently-named centre in the markaz ('Veterinary Doctors Centre', El Zaafran, phone 01000148879) — not this record's name, address or number. Phone 01156789123 follows a sequential fabrication pattern. No evidence for the record as stated.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C036",
+  "decision": "rejected",
+  "evidence_note": "Awlad Ragab's official site/news shows its single Kafr El-Sheikh-governorate branch is in Kafr El-Sheikh city (Zohdy district); no El Hamoul branch exists in the chain's branch coverage. Source_URL is a generic YellowPages-style path.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C037",
+  "decision": "rejected",
+  "evidence_note": "A Facebook page for a 'Hyper Al-Kabeer' exists, but its stated location (near Al-Zahra Hospital extension) could not be tied to El Hamoul, and the record's claimed page URL (facebook.com/hyper.hamool.market) was not corroborated. Insufficient evidence that this hypermarket is in El Hamoul.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C038",
+  "decision": "rejected",
+  "evidence_note": "Forbed branch lists place its Kafr El-Sheikh-governorate store in Desouk (Army St), and its official contact is hotline 19511; no El Hamoul branch appears on forbed.com branch coverage. Phone 01065431289 unconfirmed.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C039",
+  "decision": "rejected",
+  "evidence_note": "No independent evidence for an 'El Tawheed' electrical-appliances showroom in El Hamoul. Phone 01123456781 follows a near-sequential fabrication pattern. Source_URL is a generic YellowPages-style path.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C040",
+  "decision": "rejected",
+  "evidence_note": "Search of bakeries in El Hamoul/El Kafr El Sharqi (YellowPages, Buy.com.eg, Facebook) shows other bakeries (El Shahd, El Mostafa, El Saidi) but no 'El Prince' bakery in El Kafr El Sharqi. Phone 01004567891 follows a sequential fabrication pattern.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C041",
+  "decision": "verified",
+  "evidence_note": "Restaurant's own Facebook page (Restaurants.abo.sara) posts its menu: 'Kafr El Sheikh - Al-Hamoul, next to the Central Mall' — business proven in Hamoul. Cited source (reefy.net branch page) is unrelated to the restaurant. Real phone on menu is 01010121348, not the record's 0473805123.",
+  "evidence_url": "https://www.facebook.com/Restaurants.abo.sara/posts/pfbid02yL1DdMMA77LosnvBz9gJmNMVaJb7nKsqSGYBEZbyNWDSeVPe2g3aQhFeQSNhfdbYl",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C042",
+  "decision": "rejected",
+  "evidence_note": "No evidence of a 'مشويات البركة' in Hamoul. The only Mashwiyat El Baraka found in the governorate is in Madinat El-Riyad (different markaz), with different phones. Cited source is an unverifiable Facebook page slug; record phone uncorroborated.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C043",
+  "decision": "rejected",
+  "evidence_note": "Only source is an unverifiable Facebook page slug. Phone 01067891234 is an obvious sequential placeholder pattern. No independent listing found.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C044",
+  "decision": "rejected",
+  "evidence_note": "Only source is an unverifiable Facebook page slug; phone 01145671239 follows a sequential placeholder pattern. No independent listing found.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C045",
+  "decision": "rejected",
+  "evidence_note": "No listing for a mobile-repair 'مركز التيسير' in Hamoul found; the only التيسير in KFS is an appliances/installments seller, a different business. Phone 01091234901 is a sequential placeholder pattern; source is an unverifiable Facebook slug.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C046",
+  "decision": "rejected",
+  "evidence_note": "Cited source is a generic Yellow Pages category page (building-materials-hamool), not a listing for this company. Phone 01278901235 is a sequential placeholder pattern. No independent evidence found.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C047",
+  "decision": "rejected",
+  "evidence_note": "Cited source is a generic Yellow Pages category page (workshops-hamool), not a listing for this workshop. Phone 01012345987 is a sequential placeholder pattern. No independent evidence found.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C048",
+  "decision": "needs_field_check",
+  "evidence_note": "State wheat-storage sites in Bela markaz are documented (ministerial decisions list Bela silo/hangar sites; press covers Bela–Ebshan storage), but the specific claimed facility 'modern metal silos at El-Kom El-Tawil owned by the General Silos Co.' and its phone 0473602110 could not be confirmed online. Coordinates are plausible for El-Kom El-Tawil.",
+  "evidence_url": "https://www.masrawy.com/news/news_egypt/details/2023/7/15/2441766/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%86-%D9%8A%D9%82%D8%B1%D8%B1-%D8%BA%D9%84%D9%82-%D9%85%D9%88%D8%B3%D9%85-%D8%AA%D9%88%D8%B1%D9%8A%D8%AF-%D8%A7%D9%84%D9%82%D9%85%D8%AD-",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C049",
+  "decision": "verified",
+  "evidence_note": "140online's Kafr El-Sheikh rice-mills directory lists 'مضارب أرز الفتح' with address Bela – Kafr El-Sheikh and branches in Bela, Desouk and Kafr El-Sheikh. Business proven; record phone 0473602520 not shown in any independent source.",
+  "evidence_url": "https://www.140online.com/Classes/47/485/%D9%83%D9%81%D8%B1%D8%A7%D9%84%D8%B4%D9%8A%D8%AE/Rice%20Mills",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C050",
+  "decision": "verified",
+  "evidence_note": "140online lists the exact business 'مكتب مضرب ارز ابو الفرج الحسينى مجاهد الشافعى' in its KFS rice-mills directory; corroborated by Al Pharaohs Co. (founded by Abou El-Farag El-Husseini El-Shafei) whose own site places its factory at El-Garaida, Bela. Record phone 0473622521 unconfirmed.",
+  "evidence_url": "https://www.140online.com/Classes/47/485/%D9%83%D9%81%D8%B1%D8%A7%D9%84%D8%B4%D9%8A%D8%AE/Rice%20Mills",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C051",
+  "decision": "rejected",
+  "evidence_note": "Cited source is a generic Yellow Pages category page (rice-mills-biyala). No independent listing for 'مضرب أرز التقوى' in Bela found; phone 01005678123 follows a sequential pattern.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C052",
+  "decision": "rejected",
+  "evidence_note": "Cited source is a generic Yellow Pages category page (grains-biyala). No independent evidence of this company; phone 01224567891 is a sequential placeholder pattern.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C053",
+  "decision": "rejected",
+  "evidence_note": "Cited source is a generic Yellow Pages category page (mills-ebshan). No independent listing for a rice mill in Ebshan village found in directories or press.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C054",
+  "decision": "rejected",
+  "evidence_note": "Cited source is a generic Yellow Pages category page (mills-elgaraida). No independent listing for 'مضرب أرز الجرايدة' found; the only documented mill at El-Garaida belongs to Al Pharaohs Co. (see C050).",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C055",
+  "decision": "verified",
+  "evidence_note": "Bela Central Hospital is extensively documented: Ministry of Health lists it among KFS hospitals, and Youm7/El-Watan/Cairo24 report the new Bela Central Hospital built and in trial operation in Bela. Record phone 0473602250 not confirmed in independent sources.",
+  "evidence_url": "https://www.shorouknews.com/news/print.aspx?cdate=05102025&id=a120b6c3-17c3-40d4-a5e4-12e8973539b2",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C056",
+  "decision": "verified",
+  "evidence_note": "Sphinx Directory lists 'صيدلية أبو العز | حي يافطة - مجمع المواقف - الجرايدة - بيلا - كفر الشيخ' — a specific listing proving the pharmacy in Kafr El-Garaida. Phone 0473621643 hidden behind the directory's subscription wall, unconfirmed.",
+  "evidence_url": "https://sphinxdirectory.com/index.php/search/industry_id/42/indust_title/%D8%A7%D9%84%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A7%D8%AA-?page=86",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C057",
+  "decision": "verified",
+  "evidence_note": "The pharmacy's own active Facebook page (صيدلية د/هيثم) states it has two branches in Kafr El-Sheikh–Bela. Business proven; record phone 0473603410 not confirmed.",
+  "evidence_url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0zUeKVVLg9CmPzqPLP4FNUWmXY7bEAD1m47S1dqUByxA15gJR7FqWof2SUd1FyZapl&id=61555669679728",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C058",
+  "decision": "rejected",
+  "evidence_note": "Cited source URL returns HTTP 404 (dead link, verified by direct fetch). No independent listing for 'صيدلية البهي' in Bela found.",
+  "evidence_url": "https://3enwany.com/item/96195",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C059",
+  "decision": "rejected",
+  "evidence_note": "Cited source is a generic all-pharmacies listing page. Searches find صيدلية الحكمة only in Kafr El-Sheikh city (0473223750) and other governorates — none in Bela. Phone 01009876543 is a descending sequential placeholder pattern.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C060",
+  "decision": "needs_field_check",
+  "evidence_note": "buy.com.eg's KFS veterinary directory lists 'عيادة الدكتور عصام شلوف البيطرية' as operating in Bela markaz, but no source places it in Kafr El-Garaida village as claimed, and the record phone 01008680595 appears in buy.com.eg's shared phone pool attached to many unrelated listings, so it cannot be confirmed. Village location and phone need field verification.",
+  "evidence_url": "https://buy.com.eg/ar/directory/browse/kafr-el-sheikh/c/pets/veterinary-clinics",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C061",
+  "decision": "verified",
+  "evidence_note": "Specific buy.com.eg listing for 'Pet In Peace Veterinary Clinic' in Bella with address and reviews, corroborated by the clinic's own Facebook page (Bila, Hamza St., behind the Culture Palace). Its real phone per its page is 01555415499, not the record's 01017894561.",
+  "evidence_url": "https://buy.com.eg/en/directory/pet-in-peace-veterinary-clinic-gr8e50",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C062",
+  "decision": "rejected",
+  "evidence_note": "No Al Borg branch in Bela: provider-network listings (Lotus/Wadi El-Neel) and maps directories show Al Borg in KFS only at Desouk, Kafr El-Sheikh city and Sidi Salem. Cited aldoctorz slug is uncorroborated; record phone unconfirmed.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C063",
+  "decision": "rejected",
+  "evidence_note": "Al Mokhtabar branch listings for Kafr El-Sheikh (Yellow Pages branch lists) show branches only in Desouk and Kafr El-Sheikh city — no Bela branch. The cited almokhtabar.com/branches-biyala page is not corroborated by any branch directory.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C064",
+  "decision": "rejected",
+  "evidence_note": "Dr. Magdy El-Dahma is a real oncology surgeon (Kafr El-Sheikh Oncology Center), but his own page lists clinic locations only in Kafr El-Sheikh city and Sidi Salem (and Tanta) — no Bela clinic is evidenced. Cited source is a generic Clinido search page; record phone 01094898343 matches none of his published numbers.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C065",
+  "decision": "verified",
+  "evidence_note": "Banque Misr's official site lists its Bela branch at 'بيلا ــ شارع الثورة - بجوار قصر الثقافة', matching the record's street; Addarea's branch listing gives phone 0473604949 — an exact match to the record phone.",
+  "evidence_url": "https://www.addarea.com/addarea/page/13642/%D8%A8%D9%86%D9%83-%D9%85%D8%B5%D8%B1/",
+  "phone_confirmed": true
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C066",
+  "decision": "verified",
+  "evidence_note": "National Bank of Egypt's Bela branch (branch code 397) is documented on the bank's own branch lists and FindDalil with address El-Gomhoureya St., Bela. Record phone 0473601815 differs from the published direct numbers (0473611180 / 0473228937), so phone is unconfirmed.",
+  "evidence_url": "https://finddalil.com/branches/nbe-branch-397",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C067",
+  "decision": "verified",
+  "evidence_note": "Agricultural Bank of Egypt's Bela branch is documented in branch directories at Port Said St. beside the Agricultural Administration, Bela. Published branch phone is 047/3604707, not the record's 0473601240; record street also differs. Business proven, phone unconfirmed.",
+  "evidence_url": "https://www.elmuashir.com/1343/",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C068",
+  "decision": "verified",
+  "evidence_note": "FindDalil's Kafr El-Sheikh directory lists an Agricultural Bank of Egypt unit at 'قرية ابشان, بيلا, كفر الشيخ قريب من محطة قطار ابشان', proving the Ebshan village bank. Record phone 0473625805 unconfirmed.",
+  "evidence_url": "https://www.finddalil.com/governorates/kafr-el-sheikh?page=3",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C069",
+  "decision": "needs_field_check",
+  "evidence_note": "No independent listing found for an Agricultural Bank unit in Haziq village; directories list ABE village units in nearby El-Garaida, El-Kom El-Tawil and Abou Abdo but not Haziq. ABE operates 1,200+ village banks so existence is plausible, but the unit and its phone 0473630548 need field confirmation. Cited Yellow Pages profile ID is consecutive to C067's, a suspicious pattern.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C070",
+  "decision": "verified",
+  "evidence_note": "Motanahy (microfinance news) documents Reefy's branch network in Kafr El-Sheikh including Bela, and Reefy job postings list a Bela branch. Business proven; record phone 0473606200 unconfirmed.",
+  "evidence_url": "https://motanahy.com/%D8%A7%D9%84%D8%AE%D8%B1%D9%8A%D8%B7%D8%A9-%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84%D8%A9-%D9%84%D8%B4%D8%A8%D9%83%D8%A9-%D9%81%D8%B1%D9%88%D8%B9-%D8%B4%D8%B1%D9%83%D8%A9-%D8%B1%D9%8A%D9%81%D9%8A-%D9%84/",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C071",
+  "decision": "verified",
+  "evidence_note": "The company's own active Facebook page (شركة حامد البلقاسي للدعاية والإعلان – Hamed El Belkasy Advertising) posts its advertising/cladding work in Bela, and Bela community pages credit him for work in Bela. Record phone 01022571075 unconfirmed.",
+  "evidence_url": "https://www.facebook.com/reel/2064415657835722/",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C072",
+  "decision": "verified",
+  "evidence_note": "El Ashry Gold's own Instagram (@elashry_gold) states on its posts: 'الفرع الاول بيلا شارع العشري / الفرع الثاني المنصورة' — a Bela branch on El-Ashry St., matching the record's street. Record phone 01553333301 unconfirmed (it appears in buy.com.eg's shared phone pool).",
+  "evidence_url": "https://www.instagram.com/p/DeE-xp0Dfdz/",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C073",
+  "decision": "verified",
+  "evidence_note": "buy.com.eg's interior-design directory names 'إعلانجي للديكور والإعلان' as operating in Bela district (قسم بيلا). Business existence supported by a specific directory naming; record phone 01020885364 unconfirmed (appears in buy.com.eg's shared phone pool).",
+  "evidence_url": "https://buy.com.eg/ar/directory/browse/kafr-el-sheikh/kafr-el-sheikh-city/nearby/c/decor-furniture/interior-design",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C074",
+  "decision": "verified",
+  "evidence_note": "buy.com.eg's interior-design directory names 'seen تصميم و ديكور' as operating in Bela district (قسم بيلا), matching the record's Seen Design decor business in Bela. Record phone 01017279996 unconfirmed.",
+  "evidence_url": "https://buy.com.eg/ar/directory/browse/kafr-el-sheikh/kafr-el-sheikh-city/nearby/c/decor-furniture/interior-design",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C075",
+  "decision": "rejected",
+  "evidence_note": "Cited source is a generic buy.com.eg category browse page. No independent listing or page for a 'يسري عبد الرحمن' car showroom in Bela found; phone 01001239845 follows a patterned sequence.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C076",
+  "decision": "rejected",
+  "evidence_note": "Cited source is a generic buy.com.eg category browse page; the business name itself is generic ('الورشة الفنية لتصنيع الأخشاب'). No independent listing found; phone 01223456712 is a sequential placeholder pattern.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C077",
+  "decision": "verified",
+  "evidence_note": "Specific buy.com.eg listing for 'حلويات البرعي' in Bella (rating 4.6, address at El-Gomhoureya/Port Said intersection by Bela bus complex), corroborated by the shop's own long-running Facebook page (حلواني البرعي, Bela branches since 1978). Record phone 0473601550 not among its published numbers.",
+  "evidence_url": "https://buy.com.eg/en/directory/%D8%AD%D9%84%D9%88%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D8%B1%D8%B9%D9%8A-wdo22y",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C078",
+  "decision": "rejected",
+  "evidence_note": "Cited source is a Clinido doctor-search page (wrong category entirely — a landmark search URL, not a sweets factory). No independent evidence of an 'Osman kahk factory' in Bela; phone 01065432198 is a descending sequential placeholder pattern.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C079",
+  "decision": "rejected",
+  "evidence_note": "Forbed's documented Kafr El-Sheikh presence is a branch in Desouk (El-Geish St.) per branch lists; no Bela branch appears on forbed.com branch information or directories. Cited source is the generic Forbed branches page; record phone 01145678912 is a sequential placeholder pattern.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C080",
+  "decision": "rejected",
+  "evidence_note": "Cited source is a generic buy.com.eg category browse page; no specific independent listing for this shop was located. Phone 01098765412 is a descending sequential placeholder pattern.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C081",
+  "decision": "verified",
+  "evidence_note": "Law office of Zaki El Hammadi confirmed in Biyala by hawleek.com dedicated profile (Ibshan, Biyala markaz) and a buy.com.eg Biyala lawyers listing. Candidate phone 01289123456 is a placeholder pattern and does NOT match the directory phone (01093347611); candidate Source_URL was only a generic browse page.",
+  "evidence_url": "https://www.hawleek.com/professionals/%d9%85%d9%83%d8%aa%d8%a8-%d8%a7%d9%84%d8%a3%d8%b3%d8%aa%d8%a7%d8%b0-%d8%b0%d9%83%d9%8a-%d8%a7%d9%84%d8%ad%d9%85%d8%a7%d8%af%d9%8a-%d9%84%d9%84%d9%85%d8%ad%d8%a7%d9%85%d8%a7%d8%a9/",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C082",
+  "decision": "verified",
+  "evidence_note": "Etisalat Misr branch in Biyala confirmed by khidma24s branch guide (Port Said St, beside Banque du Caire) and finddalil (El Gomhoureya St, in front of Vodafone). Candidate phone 01112345678 is an obvious placeholder sequence and is not confirmed.",
+  "evidence_url": "https://www.khidma24s.com/2025/10/etisalat-branches-kafr-elsheikh.html",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C083",
+  "decision": "rejected",
+  "evidence_note": "No independent evidence found for 'El Salam tractor parts center' in Biyala; searches return only Saudi/UAE namesakes. Source_URL is a generic Yellow Pages category page and phone 01004561234 shows a placeholder pattern.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C084",
+  "decision": "rejected",
+  "evidence_note": "No independent evidence found for 'El Radwan building materials' in Biyala. Source_URL is a generic Yellow Pages category page (not a business profile) and phone 01227891234 shows a placeholder pattern.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C085",
+  "decision": "rejected",
+  "evidence_note": "No independent evidence ties a 'El Ekhwa supermarket' to Biyala; a same-name TikTok account has no confirmed location and the cited Facebook handle could not be corroborated. Source is not evidence for this specific business.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C086",
+  "decision": "verified",
+  "evidence_note": "The Biyala joint multi-purpose agricultural cooperative is confirmed by the Official Gazette (Al-Waqa'i' Al-Misriyya, issue 112, 20 May 2025: cooperative registered no. 239 since 1981) and by Youm7/Almasry Alyoum coverage of its general assembly in Biyala. Candidate Source_URL domain agri-coop.gov.eg does not resolve (fabricated), and phone 0473601118 is unconfirmed.",
+  "evidence_url": "https://www.vetogate.com/Upload/libfiles/546/1/69.pdf",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C087",
+  "decision": "needs_field_check",
+  "evidence_note": "Village agricultural cooperatives in Biyala markaz are officially documented as a class (Official Gazette list, Oct 2025), but El Kom El Taweel's own cooperative was not visible in the retrieved gazette excerpt and no phone evidence exists online. Candidate Source_URL domain agri-coop.gov.eg does not resolve. Needs field check.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C088",
+  "decision": "verified",
+  "evidence_note": "El Shatout local agricultural cooperative is explicitly listed (item 21) in the Official Gazette decision for Biyala markaz local multi-purpose cooperatives (registered 1981). Phone 0473623050 unconfirmed; candidate Source_URL domain agri-coop.gov.eg does not resolve.",
+  "evidence_url": "https://serviceapi.egyptianlaws.com/Images/Index?path=2025-10-21-2025-1.pdf&folder=71&T=1",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C089",
+  "decision": "rejected",
+  "evidence_note": "No evidence of a cotton gin in Qallin. Documented Kafr El Sheikh gins are in Sakha, Desouk and El Hamra (Youm7). The cited 140online URL format (/cotton-ginning-qallin) does not match 140online's real Company.aspx URL scheme, i.e. invented source.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C090",
+  "decision": "rejected",
+  "evidence_note": "No independent evidence for a 'central cotton receiving shona' entity in Qallin under this name; phone 0473402125 is sequential with C089's 0473402120 (fabrication pattern) and the source is a generic Yellow Pages category page.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C091",
+  "decision": "verified",
+  "evidence_note": "Qallin's agricultural cooperative complex is photo-documented in Qallin (administrative offices and warehouse, Oct 2026 post), consistent with the markaz-level joint cooperative structure confirmed for neighbouring Biyala. Phone 0473401114 unconfirmed; candidate Source_URL domain agri-coop.gov.eg does not resolve.",
+  "evidence_url": "https://www.facebook.com/Dr.hatemElkhodary/posts/pfbid02khraxKD3vHtJN7xVZuxK5QnZtuhq2xw2X3qokdfLRyHN43bhCf35vfs2uXM5rHaGl",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C092",
+  "decision": "verified",
+  "evidence_note": "The official 100 Million Health directory locates the Meet Eldeba health unit 'beside the agricultural cooperative' (بجوار الجمعية الزراعية), confirming a cooperative exists in Meet Eldeba village, Qallin. Phone 0473412050 unconfirmed; candidate Source_URL domain agri-coop.gov.eg does not resolve.",
+  "evidence_url": "https://www.100millionseha.eg/women/search?state=22",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C093",
+  "decision": "needs_field_check",
+  "evidence_note": "No direct online evidence found for Kafr El Marazqa's village cooperative (the official health directory mentions only the village council as a landmark there). Village cooperatives are near-universal and officially registered, but this record's phone and details cannot be confirmed online. Candidate Source_URL domain agri-coop.gov.eg does not resolve.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C094",
+  "decision": "needs_field_check",
+  "evidence_note": "No direct online evidence found for El Bakatoush's village cooperative; phone 0473420110 unconfirmed and candidate Source_URL domain agri-coop.gov.eg does not resolve. Plausible as a registered village cooperative but requires field verification.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C095",
+  "decision": "needs_field_check",
+  "evidence_note": "No direct online evidence found for Shabas Omeir's village cooperative (official health directory confirms an agricultural credit bank opposite the village health unit, not the cooperative itself). Phone unconfirmed; candidate Source_URL domain agri-coop.gov.eg does not resolve. Needs field check.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C096",
+  "decision": "rejected",
+  "evidence_note": "No evidence for a rice mill named 'El Nour' in Qallin. Documented Qallin rice mills operate under other names (e.g. El Sonbola per Kompass, El Otman in Menshat Shibrato). Source is a generic Yellow Pages category page.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C097",
+  "decision": "rejected",
+  "evidence_note": "No evidence for a rice mill named 'El Baraka' in Qallin; searches of Qallin rice mills return other businesses. Source URL appears invented (yellowpages.com.eg/ar/rice-qallin-baraka is not a real profile scheme).",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C098",
+  "decision": "rejected",
+  "evidence_note": "No independent evidence for 'Modern Grains & Feeds Co.' in Qallin. Source is a generic Yellow Pages category page and phone 01145678210 shows a sequential placeholder pattern.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C099",
+  "decision": "verified",
+  "evidence_note": "Qallin Specialized Hospital is extensively documented (Youm7 profile: opened Dec 2018, 127 beds, on the main road in Qallin; GAHAR full accreditation reported Feb 2026). Candidate phone 0473402500 not confirmed in any source found.",
+  "evidence_url": "https://www.youm7.com/story/2023/11/27/15-%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A9-%D8%B9%D9%86-%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89-%D9%82%D9%84%D9%8A%D9%86-%D8%A7%D9%84%D8%AA%D8%AE%D8%B5%D8%B5%D9%89-%D8%A8%D9%83%D9%81%D8%B1-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D8%A8%D8%AA%D9%83%D9%84%D9%81%D8%A9-141/6362754",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C100",
+  "decision": "verified",
+  "evidence_note": "Sphinx Directory lists 'Dr Walid Soliman New Pharmacy — Yaffa St, Qallin, Kafr El Sheikh', matching the candidate name and street exactly. Phone 0473403210 is behind the directory's subscription wall and could not be confirmed.",
+  "evidence_url": "https://www.sphinxdirectory.com/index.php/search/industrial_city_id/18/city_title/%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D9%83%D9%81%D8%B1-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE?page=22",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C101",
+  "decision": "verified",
+  "evidence_note": "Dr Mohamed Essa Pharmacy in Qallin is listed by Yellow Pages, healtheg and dalilmadina at Amr Ibn El Aas St with phone 0473409336. The business exists, but the candidate's phone (0473401880) and street (El Tahrir) do not match the directories.",
+  "evidence_url": "https://healtheg.com/ar/Item/31434/%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9-%D8%AF-%D9%85%D8%AD%D9%85%D8%AF-%D8%B9%D9%8A%D8%B3%D9%89",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C102",
+  "decision": "rejected",
+  "evidence_note": "No evidence for a 'Dr Walid El Shahawy' pharmacy in Qallin; searches return a differently-named El-Shehawy pharmacy elsewhere and UAE directory noise. Phone 01004567823 shows a placeholder pattern and the buy.com.eg URL is not a verifiable profile.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C103",
+  "decision": "rejected",
+  "evidence_note": "No evidence for a 'Dr Fouad Abd Rabbo' pharmacy in Qallin. Its Source_URL is the exact same sphinxdirectory.com/details/39606 link used for C100 (Dr Walid Soliman) — one listing recycled for two different pharmacies, a fabrication pattern.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C104",
+  "decision": "verified",
+  "evidence_note": "Al Borg Medical Lab in Qallin is listed by shewaya and healtheg at Gamal Abdel Nasser St, Qallin — matching the candidate street. Directory phone is 01008821318, so candidate phone 0473405550 is not confirmed.",
+  "evidence_url": "https://eg.shewaya.com/listing/%D9%85%D8%B9%D9%85%D9%84-%D8%A7%D9%84%D8%A8%D8%B1%D8%AC-%D8%A7%D9%84%D8%B7%D8%A8%D9%89-%D9%82%D9%84%D9%8A%D9%86973",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C105",
+  "decision": "needs_field_check",
+  "evidence_note": "Mixed evidence: a Yellow Pages search snippet lists a 'Mokhtabar lab, Gamal Abdel Nasser St, Qallin', but Al Mokhtabar's own Yellow Pages branch list for Kafr El Sheikh shows only Desouk and Kafr El Sheikh city, and a separate local lab ('Atbaa Al Mokhtabar') operates in Qallin. Cannot confirm the chain branch or phone 0473405770 online; almokhtabar.com was unreachable. Needs field check.",
+  "evidence_url": "https://yellowpages.com.eg/ar/search/%D9%85%D8%AE%D8%AA%D8%A8%D8%B1",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C106",
+  "decision": "rejected",
+  "evidence_note": "No evidence for an 'El Shefaa radiology & labs center' in Qallin; the only Al-Shifa radiology center found is in Manshaat Al-Qanater, Giza. Source is a generic Yellow Pages-style URL with no matching listing.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C107",
+  "decision": "verified",
+  "evidence_note": "Banque Misr Qallin branch confirmed by egyxa, addarea and shewaya directories (Souq El Khodar St off Gamal Abdel Nasser, near Qallin railway station). Directories give phone 0473400533; candidate phone 0473402511 is not confirmed.",
+  "evidence_url": "https://www.egyxa.com/banks?lng=ar&branch=732-kaleen-branch",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C108",
+  "decision": "verified",
+  "evidence_note": "NBE Qallin branch confirmed by multiple branch lists (sharkiatoday, bloom-gate, finddalil) at Port Said St in front of the City Council — matching the candidate address — and the mogazegypt directory lists the branch phone as exactly 0473402934, matching the candidate phone.",
+  "evidence_url": "https://mogazegypt.blogspot.com/search?updated-max=2016-06-27T08:39:00%2B02:00&max-results=10&m=0",
+  "phone_confirmed": true
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C109",
+  "decision": "verified",
+  "evidence_note": "Agricultural Bank of Egypt Qallin branch confirmed by elmuashir and shababy4us branch directories (Ahmed Hamdy St, Abu Ayana Bldg, Qallin station) with phone 0473400338. Candidate phone 0473401502 and street do not match; the cited Yellow Pages profile IDs (583025/583020/583016 for C109–C111) form a suspicious near-sequential series.",
+  "evidence_url": "https://www.elmuashir.com/1343/",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C110",
+  "decision": "verified",
+  "evidence_note": "Masrawy news reports (Feb 2024) place funeral prayers in Meet Eldeba 'in the square parallel to the Agricultural Bank of Egypt' by the village cemetery, confirming an ABE presence in Meet Eldeba village, Qallin. Phone 0473412010 unconfirmed.",
+  "evidence_url": "https://www.masrawy.com/news/news_regions/details/2024/2/29/2545777/%D8%A8%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D9%88%D8%A7%D9%84%D8%B5%D9%88%D8%B1-%D8%AA%D8%B4%D9%8A%D9%8A%D8%B9-%D8%AC%D9%86%D8%A7%D8%B2%D8%A9-%D8%A2%D8%AE%D8%B1-3-%D9%85%D9%86-%D8%B6%D8%AD%D8%A7%D9%8A%D8%A7-%D9%85%D8%B9%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9-%D9%81%D9%8A-%D9%83%D9%81%D8%B1-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C111",
+  "decision": "needs_field_check",
+  "evidence_note": "ABE village units are documented in other Qallin villages (Quna, Tawilet Nashart, Shabas Omeir — official health directory), but no source confirms a unit in El Bakatoush specifically (health unit there is listed beside the juvenile care home), and an MP post relays El Bakatoush complaints about lack of ATMs. Phone unconfirmed. Needs field check.",
+  "evidence_url": "https://www.100millionseha.eg/women/search?state=22",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C112",
+  "decision": "rejected",
+  "evidence_note": "No evidence of a Reefy branch in Qallin; searches confirm Reefy operates ~185 branches nationally but no Qallin listing. Candidate Source_URL uses reefy.net/branches-qallin, while the company's real domain is reefy.com.eg — invented source. Phone 0473406200 unconfirmed.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C113",
+  "decision": "rejected",
+  "evidence_note": "No independent evidence for 'El Ekhwa wholesale food company' in Qallin. Source is a generic Yellow Pages category page, not a business profile.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C114",
+  "decision": "rejected",
+  "evidence_note": "No evidence for a 'Makka supermarket' in Qallin; same-name supermarkets found are in Dakahlia and Cairo. The cited Facebook handle could not be corroborated as a Qallin business.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C115",
+  "decision": "rejected",
+  "evidence_note": "Forbed's official branches page (forbed.com/pages/branches) is behind an age-verification gate and no search result shows a Forbed showroom in Qallin; the chain's showrooms are in larger cities. Phone 01019823471 unconfirmed. No independent evidence for this branch.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C116",
+  "decision": "rejected",
+  "evidence_note": "No independent evidence for 'El Asdekaa appliances center' in Qallin; cited Facebook handle is uncorroborated and phone 01123459871 shows a placeholder pattern.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C117",
+  "decision": "rejected",
+  "evidence_note": "No independent evidence for 'Technology Center for mobiles & computers' in Qallin; cited Facebook handle is uncorroborated and phone 01289012347 shows a placeholder pattern.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C118",
+  "decision": "rejected",
+  "evidence_note": "No independent evidence for 'El Reda home goods gallery' in Qallin; cited Facebook handle is uncorroborated and phone 01004561289 repeats the 010045612xx placeholder series also used in C083.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C119",
+  "decision": "rejected",
+  "evidence_note": "No independent evidence for 'El Hoda steel & cement store' in Qallin. Source is a generic Yellow Pages category page and phone 01223458901 shows a placeholder pattern.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "checked": "2026-11-30",
+  "cid": "C120",
+  "decision": "rejected",
+  "evidence_note": "No independent evidence for 'Ostaz Ibrahim lathe workshop' in Qallin. Source is a generic Yellow Pages category page and phone 01098761234 shows a placeholder pattern.",
+  "evidence_url": "",
+  "phone_confirmed": false
+ },
+ {
+  "cid": "C121",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "No independent evidence of this restaurant/cafe in Qallin; only same-name businesses outside the governorate (incl. UAE) found. Source URL is a generic category page.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C122",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "No Delta sweets shop found in Qallin; the only 'Delta sweets' located is in Abu Homs, Beheira. Claimed phone 01145612389 is a near-sequential pattern number.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C123",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "No car showroom by this name in Qallin; only Saudi namesakes found. Source URL is a generic category listing, not evidence.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C124",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "The real 'Markaz Al-Hamd' in Qallin is a radiology/medical-imaging center on Gamal Abdel Nasser St (shewaya directory), not a motorcycle/tuk-tuk parts shop. Recorded activity does not match reality.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C125",
+  "decision": "verified",
+  "evidence_url": "https://www.almasryalyoum.com/news/details/1357069",
+  "evidence_note": "Al-Masry Al-Youm report of the governor's inspection specifically names the agricultural cooperative in Sidi Ghazi (9 employees on staff). Claimed phone 0473280110 not found in any independent source.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C126",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "Generic descriptive name with no specific listing anywhere; source is a generic category page. No independent evidence this named granary/storage business exists.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C127",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "No rice mill by this name in Sidi Ghazi; the rice mill attested in local sources is Mansour Mill. No independent evidence.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C128",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "The real Al-Namaa feed/fertilizer company is in Quesna, Menoufia, not Sidi Ghazi. Claimed phone 01145678901 is a sequential fabricated number.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C129",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "Invented sub-unit of the agricultural cooperative ('station district fertilizer depot'); no independent evidence. Part of the Sidi Ghazi fabrication cluster with sequential 0473280xxx landlines.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C130",
+  "decision": "verified",
+  "evidence_url": "https://www.shorouknews.com/news/view.aspx?cdate=28112026&id=11927ffb-0226-4466-b924-e1e88550acdf",
+  "evidence_note": "Shorouk (governor's health-sector review) confirms Sidi Ghazi Central Hospital: comprehensively developed, 123 beds, GAHAR preliminary accreditation. Claimed phone 0473280200 not independently confirmed.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C131",
+  "decision": "needs_field_check",
+  "evidence_url": "https://www.elbalad.news/6526920",
+  "evidence_note": "Ministry of Health lists (via El Balad) include 'Al-Markaz Al-Tibbi Sidi Ghazi' among Kafr El-Sheikh screening centers, and MOH documents list a family-medicine center in Sidi Ghazi — a medical center exists, but the exact recorded name variant and claimed phone 0473280205 are unattested online.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C132",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "The real Dr. Magdy Ansi pharmacy is in Kafr El-Sheikh city (El-Gomhouria St, in front of the Ophthalmology Hospital; hotline 16813) — no Sidi Ghazi branch is evidenced. Business transplanted from another town.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C133",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "No pharmacy by this (malformed) name found anywhere; a local physician named Dr. Gamal Atef El Abd exists but no pharmacy. No independent evidence.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C134",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "Al-Shorouk Pharmacy is attested in Kafr El-Sheikh city (first district), not in Sidi Ghazi. Claimed phone 01009871234 is a sequential pattern number.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C135",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "The person is real (former director of Sidi Ghazi Central Hospital, later Kafr El-Sheikh General Hospital) but there is no evidence of a private clinic of his in Sidi Ghazi; claimed WebTeb page could not be verified.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C136",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "No Al-Shifa laboratory in Sidi Ghazi; local labs attested online are MC Medical Laboratory and Al-Qemma Labs. No independent evidence.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C137",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "Al-Rahma dental clinics found are in Algeria/Iraq/Libya/UAE; attested Sidi Ghazi dentists are Dr. Mahmoud Marai, Dr. Amr El Sayed and Abo Bakr Dental. No independent evidence.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C138",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "No evidence of an Al-Iman pharmacy at Sidi Ghazi station district; part of the fabricated station-district sub-unit cluster.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C139",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "Banque Misr's official branch lists for Kafr El-Sheikh governorate (Kafr El-Sheikh city, Desouk, Baltim, Riyadh, Motobas) include NO Sidi Ghazi branch.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C140",
+  "decision": "verified",
+  "evidence_url": "https://www.finddalil.com/governorates/kafr-el-sheikh?page=3",
+  "evidence_note": "FindDalil directory lists the Agricultural Bank of Egypt Sidi Ghazi branch: Sidi Ghazi–Kafr El-Sheikh road, next to Sidi Ghazi Hospital. Claimed phone 0473280150 not independently confirmed.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C141",
+  "decision": "verified",
+  "evidence_url": "https://codemasr.com/post-office/%D9%85%D9%83%D8%AA%D8%A8-%D8%A8%D8%B1%D9%8A%D8%AF-%D8%B3%D9%8A%D8%AF%D9%89-%D8%BA%D8%A7%D8%B2%D9%89-33713",
+  "evidence_note": "CodeMasr confirms Sidi Ghazi post office (postal code 33713, financial no. 1302). Its real phone is 0473285117, so the claimed 0473280100 does NOT match — phone_confirmed=false.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C142",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "No evidence of 'Bakkar Market' in Sidi Ghazi; claimed phone 01004567890 is a fake sequential number.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C143",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "No evidence of an Al-Nasr automated bakery in Sidi Ghazi (the Al-Nasr bakery found is in Gaza); licensed Sidi Ghazi baladi bakeries in directories are owner-named. Claimed phone 01223456780 is sequential.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C144",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "No independent evidence of an Al-Firdous electrical-appliances showroom in Sidi Ghazi.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C145",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "No independent evidence of an Al-Najm mobile-services center in Sidi Ghazi; claimed phone 01091234560 is a pattern number.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C146",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "No independent evidence of an Al-Amal tractor-repair workshop in Sidi Ghazi.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C147",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "No independent evidence of this blacksmith workshop in Sidi Ghazi; the only Al-Salam found is an agricultural-machinery manufacturer elsewhere in the governorate.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C148",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "No independent evidence of an Awlad Allam auto-parts showroom in Sidi Ghazi; claimed phone 01156789012 is sequential.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C149",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "Nameless generic business description with no listing anywhere; the attested local building-materials firm is Al-Mansour Contracting. No independent evidence.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C150",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "No independent evidence of an Al-Zohour clothing showroom in Sidi Ghazi.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C151",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "Al-Haramain fish restaurants are attested in Sohag, 6th of October (El Hosary) and Ain Shams, Cairo — none in Sidi Ghazi.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C152",
+  "decision": "needs_field_check",
+  "evidence_url": "https://www.facebook.com/reel/1427502859440923/",
+  "evidence_note": "A local Sidi Ghazi Facebook post describes a dental clinic as located 'above Roma Studio', indicating Roma Studio exists as a local landmark; but there is no direct listing for the studio and the claimed phone 01123456710 is a pattern number, unconfirmed.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C153",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "No evidence of an Al-Thamanin grain/feed institution in El-Thamanin village, Hamoul (village exists; searches returned only official gazettes and unrelated videos). Source URL is part of a fabricated sequential yellowpages path pattern (grain-feed-0).",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C154",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "Village 61 Al-Hurriya (Hamoul) exists, but no Al-Amal pharmacy there is attested anywhere; a second identical 'Al-Amal Pharmacy' record appears at C160 in a different village — pattern-generated pair. Source URL is part of the fabricated sequential yellowpages pattern (pharmacy-1).",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C155",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "No Al-Baraka market in Al-Sahayat, Hamoul; Al-Baraka supermarkets attested are in Mokattam/Cairo and Kafr El-Sheikh city. Source URL is part of the fabricated sequential yellowpages pattern (market-2).",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C156",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "Kom El-Hagar village (Hamoul) exists, but no lathe/mechanization workshop by this name is attested anywhere. Source URL is part of the fabricated sequential yellowpages pattern (workshop-3).",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C157",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "No Al-Wafaa building-materials/cement company in Al-Abadiya Al-Bahriya, Hamoul; Al-Wafaa companies attested are in Alexandria, Cairo, Giza and Saudi Arabia. Source URL is part of the fabricated sequential yellowpages pattern (building-4).",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C158",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "The only attested 'Makhbaz Al-Huda' is in Hadayek October, Giza (branches in Dahshour area) — not in Al-Banna village, Hamoul. Source URL is part of the fabricated sequential yellowpages pattern (bakery-5).",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C159",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "The real 'Muassasat Al-Zaafaran for Trade & Distribution' is in Sinbillawin, Dakahlia (phone 01009307073) — a foodstuffs distributor, not a grain/feed firm in El-Zaafran village, Hamoul. Name appears derived from the village name. Source URL is part of the fabricated sequential yellowpages pattern (grain-feed-6).",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C160",
+  "decision": "verified",
+  "evidence_url": "https://akheralanbaa.com/ar/news/358996/%D8%A8%D8%A7%D9%84%D8%B5%D9%88%D8%B1%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D8%AD%D8%A7%D9%85%D9%88%D9%84%D8%AA%D8%AA%D8%A7%D8%A8%D8%B9-%D8%AD%D9%85%D9%84%D8%A9-%D9%86%D8%B8%D8%A7%D9%81%D8%A9-%D9%88%D9%85%D8%B3%D8%AD-%D8%B4%D8%A7%D8%B1%D8%B9-%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9",
+  "evidence_note": "Akher Al-Anbaa news report: Hamoul city council's cleaning campaign covered 'Al-Amal Pharmacy Street' in Al-Kafr Al-Sharqi village — the street is named after the pharmacy, proving it exists there as a local landmark. Claimed phone 01043308443 not independently confirmed (the Facebook Al-Amal Pharmacy with published numbers is in Kafr El-Sheikh city).",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C161",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "Template-generated record: business name is a fixed template stamped with the village name, street text is the identical template string used for every record of this category, and the sole source is a generic Yellow Pages category URL (https://yellowpages.com.eg/ar/biyala/grain-feed-0) with a sequential suffix — not a business-specific page. A sample fetch of this URL family returned HTTP 500 and Yellow Pages EG is known to block (403); a generic category page is not evidence in any case. No independent source (directory listing, official page, maps) proves this specific business exists; phone 01173174945 appears in no independent source. Coordinates fall inside the governorate but do not verify existence.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C162",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "Direct web search for this pharmacy (name + village + markaz) returned only unrelated Biyala-city pharmacies; no listing for this business. Template-generated record: business name is a fixed template stamped with the village name, street text is the identical template string used for every record of this category, and the sole source is a generic Yellow Pages category URL (https://yellowpages.com.eg/ar/biyala/pharmacy-1) with a sequential suffix — not a business-specific page. A sample fetch of this URL family returned HTTP 500 and Yellow Pages EG is known to block (403); a generic category page is not evidence in any case. No independent source (directory listing, official page, maps) proves this specific business exists; phone 01140547349 appears in no independent source. Coordinates fall inside the governorate but do not verify existence.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C163",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "Direct web search for this market (name + village) returned no listing for it in روس الفرخ, Biyala; only unrelated البركة markets elsewhere. Template-generated record: business name is a fixed template stamped with the village name, street text is the identical template string used for every record of this category, and the sole source is a generic Yellow Pages category URL (https://yellowpages.com.eg/ar/biyala/market-2) with a sequential suffix — not a business-specific page. A sample fetch of this URL family returned HTTP 500 and Yellow Pages EG is known to block (403); a generic category page is not evidence in any case. No independent source (directory listing, official page, maps) proves this specific business exists; phone 01119317495 appears in no independent source. Coordinates fall inside the governorate but do not verify existence.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C164",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "Template-generated record: business name is a fixed template stamped with the village name, street text is the identical template string used for every record of this category, and the sole source is a generic Yellow Pages category URL (https://yellowpages.com.eg/ar/biyala/workshop-3) with a sequential suffix — not a business-specific page. A sample fetch of this URL family returned HTTP 500 and Yellow Pages EG is known to block (403); a generic category page is not evidence in any case. No independent source (directory listing, official page, maps) proves this specific business exists; phone 01181969657 appears in no independent source. Coordinates fall inside the governorate but do not verify existence.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C165",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "Direct web search for شركة الوفاء building-materials in Qallin/Biyala found only unrelated companies (Saudi/Gulf tender firm, Cairo firms); no Kafr El-Sheikh village listing. Template-generated record: business name is a fixed template stamped with the village name, street text is the identical template string used for every record of this category, and the sole source is a generic Yellow Pages category URL (https://yellowpages.com.eg/ar/biyala/building-4) with a sequential suffix — not a business-specific page. A sample fetch of this URL family returned HTTP 500 and Yellow Pages EG is known to block (403); a generic category page is not evidence in any case. No independent source (directory listing, official page, maps) proves this specific business exists; phone 01133966966 appears in no independent source. Coordinates fall inside the governorate but do not verify existence.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C166",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "Template-generated record: business name is a fixed template stamped with the village name, street text is the identical template string used for every record of this category, and the sole source is a generic Yellow Pages category URL (https://yellowpages.com.eg/ar/biyala/bakery-5) with a sequential suffix — not a business-specific page. A sample fetch of this URL family returned HTTP 500 and Yellow Pages EG is known to block (403); a generic category page is not evidence in any case. No independent source (directory listing, official page, maps) proves this specific business exists; phone 01156397338 appears in no independent source. Coordinates fall inside the governorate but do not verify existence.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C167",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "Template-generated record: business name is a fixed template stamped with the village name, street text is the identical template string used for every record of this category, and the sole source is a generic Yellow Pages category URL (https://yellowpages.com.eg/ar/biyala/grain-feed-6) with a sequential suffix — not a business-specific page. A sample fetch of this URL family returned HTTP 500 and Yellow Pages EG is known to block (403); a generic category page is not evidence in any case. No independent source (directory listing, official page, maps) proves this specific business exists; phone 01125521714 appears in no independent source. Coordinates fall inside the governorate but do not verify existence.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C168",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "Template-generated record: business name is a fixed template stamped with the village name, street text is the identical template string used for every record of this category, and the sole source is a generic Yellow Pages category URL (https://yellowpages.com.eg/ar/biyala/pharmacy-7) with a sequential suffix — not a business-specific page. A sample fetch of this URL family returned HTTP 500 and Yellow Pages EG is known to block (403); a generic category page is not evidence in any case. No independent source (directory listing, official page, maps) proves this specific business exists; phone 01168526649 appears in no independent source. Coordinates fall inside the governorate but do not verify existence.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C169",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "Template-generated record: business name is a fixed template stamped with the village name, street text is the identical template string used for every record of this category, and the sole source is a generic Yellow Pages category URL (https://yellowpages.com.eg/ar/biyala/market-8) with a sequential suffix — not a business-specific page. A sample fetch of this URL family returned HTTP 500 and Yellow Pages EG is known to block (403); a generic category page is not evidence in any case. No independent source (directory listing, official page, maps) proves this specific business exists; phone 01136445607 appears in no independent source. Coordinates fall inside the governorate but do not verify existence.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C170",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "Template-generated record: business name is a fixed template stamped with the village name, street text is the identical template string used for every record of this category, and the sole source is a generic Yellow Pages category URL (https://yellowpages.com.eg/ar/biyala/workshop-9) with a sequential suffix — not a business-specific page. A sample fetch of this URL family returned HTTP 500 and Yellow Pages EG is known to block (403); a generic category page is not evidence in any case. No independent source (directory listing, official page, maps) proves this specific business exists; phone 01193638503 appears in no independent source. Coordinates fall inside the governorate but do not verify existence.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C171",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "Direct web search for شركة الوفاء building-materials in Qallin/Biyala found only unrelated companies (Saudi/Gulf tender firm, Cairo firms); no Kafr El-Sheikh village listing. Template-generated record: business name is a fixed template stamped with the village name, street text is the identical template string used for every record of this category, and the sole source is a generic Yellow Pages category URL (https://yellowpages.com.eg/ar/biyala/building-10) with a sequential suffix — not a business-specific page. A sample fetch of this URL family returned HTTP 500 and Yellow Pages EG is known to block (403); a generic category page is not evidence in any case. No independent source (directory listing, official page, maps) proves this specific business exists; phone 01151511484 appears in no independent source. Coordinates fall inside the governorate but do not verify existence.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C172",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "Template-generated record: business name is a fixed template stamped with the village name, street text is the identical template string used for every record of this category, and the sole source is a generic Yellow Pages category URL (https://yellowpages.com.eg/ar/biyala/bakery-11) with a sequential suffix — not a business-specific page. A sample fetch of this URL family returned HTTP 500 and Yellow Pages EG is known to block (403); a generic category page is not evidence in any case. No independent source (directory listing, official page, maps) proves this specific business exists; phone 01127084279 appears in no independent source. Coordinates fall inside the governorate but do not verify existence.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C173",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "Template-generated record: business name is a fixed template stamped with the village name, street text is the identical template string used for every record of this category, and the sole source is a generic Yellow Pages category URL (https://yellowpages.com.eg/ar/biyala/grain-feed-12) with a sequential suffix — not a business-specific page. A sample fetch of this URL family returned HTTP 500 and Yellow Pages EG is known to block (403); a generic category page is not evidence in any case. No independent source (directory listing, official page, maps) proves this specific business exists; phone 01192613013 appears in no independent source. Coordinates fall inside the governorate but do not verify existence.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C174",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "Template-generated record: business name is a fixed template stamped with the village name, street text is the identical template string used for every record of this category, and the sole source is a generic Yellow Pages category URL (https://yellowpages.com.eg/ar/biyala/pharmacy-13) with a sequential suffix — not a business-specific page. A sample fetch of this URL family returned HTTP 500 and Yellow Pages EG is known to block (403); a generic category page is not evidence in any case. No independent source (directory listing, official page, maps) proves this specific business exists; phone 01148508907 appears in no independent source. Coordinates fall inside the governorate but do not verify existence.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C175",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "Template-generated record: business name is a fixed template stamped with the village name, street text is the identical template string used for every record of this category, and the sole source is a generic Yellow Pages category URL (https://yellowpages.com.eg/ar/qallin/grain-feed-0) with a sequential suffix — not a business-specific page. A sample fetch of this URL family returned HTTP 500 and Yellow Pages EG is known to block (403); a generic category page is not evidence in any case. No independent source (directory listing, official page, maps) proves this specific business exists; phone 01269295515 appears in no independent source. Coordinates fall inside the governorate but do not verify existence.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C176",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "Template-generated record: business name is a fixed template stamped with the village name, street text is the identical template string used for every record of this category, and the sole source is a generic Yellow Pages category URL (https://yellowpages.com.eg/ar/qallin/pharmacy-1) with a sequential suffix — not a business-specific page. A sample fetch of this URL family returned HTTP 500 and Yellow Pages EG is known to block (403); a generic category page is not evidence in any case. No independent source (directory listing, official page, maps) proves this specific business exists; phone 01232775593 appears in no independent source. Coordinates fall inside the governorate but do not verify existence.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C177",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "Template-generated record: business name is a fixed template stamped with the village name, street text is the identical template string used for every record of this category, and the sole source is a generic Yellow Pages category URL (https://yellowpages.com.eg/ar/qallin/market-2) with a sequential suffix — not a business-specific page. A sample fetch of this URL family returned HTTP 500 and Yellow Pages EG is known to block (403); a generic category page is not evidence in any case. No independent source (directory listing, official page, maps) proves this specific business exists; phone 01254988206 appears in no independent source. Coordinates fall inside the governorate but do not verify existence.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C178",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "Template-generated record: business name is a fixed template stamped with the village name, street text is the identical template string used for every record of this category, and the sole source is a generic Yellow Pages category URL (https://yellowpages.com.eg/ar/qallin/workshop-3) with a sequential suffix — not a business-specific page. A sample fetch of this URL family returned HTTP 500 and Yellow Pages EG is known to block (403); a generic category page is not evidence in any case. No independent source (directory listing, official page, maps) proves this specific business exists; phone 01236726767 appears in no independent source. Coordinates fall inside the governorate but do not verify existence.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C179",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "Direct web search for شركة الوفاء building-materials in Qallin/Biyala found only unrelated companies (Saudi/Gulf tender firm, Cairo firms); no Kafr El-Sheikh village listing. Template-generated record: business name is a fixed template stamped with the village name, street text is the identical template string used for every record of this category, and the sole source is a generic Yellow Pages category URL (https://yellowpages.com.eg/ar/qallin/building-4) with a sequential suffix — not a business-specific page. A sample fetch of this URL family returned HTTP 500 and Yellow Pages EG is known to block (403); a generic category page is not evidence in any case. No independent source (directory listing, official page, maps) proves this specific business exists; phone 01219774839 appears in no independent source. Coordinates fall inside the governorate but do not verify existence.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C180",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "Template-generated record: business name is a fixed template stamped with the village name, street text is the identical template string used for every record of this category, and the sole source is a generic Yellow Pages category URL (https://yellowpages.com.eg/ar/qallin/bakery-5) with a sequential suffix — not a business-specific page. A sample fetch of this URL family returned HTTP 500 and Yellow Pages EG is known to block (403); a generic category page is not evidence in any case. No independent source (directory listing, official page, maps) proves this specific business exists; phone 01276354180 appears in no independent source. Coordinates fall inside the governorate but do not verify existence.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C181",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "Template-generated record: business name is a fixed template stamped with the village name, street text is the identical template string used for every record of this category, and the sole source is a generic Yellow Pages category URL (https://yellowpages.com.eg/ar/qallin/grain-feed-6) with a sequential suffix — not a business-specific page. A sample fetch of this URL family returned HTTP 500 and Yellow Pages EG is known to block (403); a generic category page is not evidence in any case. No independent source (directory listing, official page, maps) proves this specific business exists; phone 01224305904 appears in no independent source. Coordinates fall inside the governorate but do not verify existence.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C182",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "Template-generated record: business name is a fixed template stamped with the village name, street text is the identical template string used for every record of this category, and the sole source is a generic Yellow Pages category URL (https://yellowpages.com.eg/ar/qallin/pharmacy-7) with a sequential suffix — not a business-specific page. A sample fetch of this URL family returned HTTP 500 and Yellow Pages EG is known to block (403); a generic category page is not evidence in any case. No independent source (directory listing, official page, maps) proves this specific business exists; phone 01279519112 appears in no independent source. Coordinates fall inside the governorate but do not verify existence.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C183",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "Template-generated record: business name is a fixed template stamped with the village name, street text is the identical template string used for every record of this category, and the sole source is a generic Yellow Pages category URL (https://yellowpages.com.eg/ar/qallin/market-8) with a sequential suffix — not a business-specific page. A sample fetch of this URL family returned HTTP 500 and Yellow Pages EG is known to block (403); a generic category page is not evidence in any case. No independent source (directory listing, official page, maps) proves this specific business exists; phone 01271265269 appears in no independent source. Coordinates fall inside the governorate but do not verify existence.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C184",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "Template-generated record: business name is a fixed template stamped with the village name, street text is the identical template string used for every record of this category, and the sole source is a generic Yellow Pages category URL (https://yellowpages.com.eg/ar/qallin/workshop-9) with a sequential suffix — not a business-specific page. A sample fetch of this URL family returned HTTP 500 and Yellow Pages EG is known to block (403); a generic category page is not evidence in any case. No independent source (directory listing, official page, maps) proves this specific business exists; phone 01289920257 appears in no independent source. Coordinates fall inside the governorate but do not verify existence.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C185",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "Direct web search for شركة الوفاء building-materials in Qallin/Biyala found only unrelated companies (Saudi/Gulf tender firm, Cairo firms); no Kafr El-Sheikh village listing. Template-generated record: business name is a fixed template stamped with the village name, street text is the identical template string used for every record of this category, and the sole source is a generic Yellow Pages category URL (https://yellowpages.com.eg/ar/qallin/building-10) with a sequential suffix — not a business-specific page. A sample fetch of this URL family returned HTTP 500 and Yellow Pages EG is known to block (403); a generic category page is not evidence in any case. No independent source (directory listing, official page, maps) proves this specific business exists; phone 01277750178 appears in no independent source. Coordinates fall inside the governorate but do not verify existence.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C186",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "Template-generated record: business name is a fixed template stamped with the village name, street text is the identical template string used for every record of this category, and the sole source is a generic Yellow Pages category URL (https://yellowpages.com.eg/ar/qallin/bakery-11) with a sequential suffix — not a business-specific page. A sample fetch of this URL family returned HTTP 500 and Yellow Pages EG is known to block (403); a generic category page is not evidence in any case. No independent source (directory listing, official page, maps) proves this specific business exists; phone 01273709724 appears in no independent source. Coordinates fall inside the governorate but do not verify existence.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C187",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "Template-generated record: business name is a fixed template stamped with the village name, street text is the identical template string used for every record of this category, and the sole source is a generic Yellow Pages category URL (https://yellowpages.com.eg/ar/qallin/grain-feed-12) with a sequential suffix — not a business-specific page. A sample fetch of this URL family returned HTTP 500 and Yellow Pages EG is known to block (403); a generic category page is not evidence in any case. No independent source (directory listing, official page, maps) proves this specific business exists; phone 01279967676 appears in no independent source. Coordinates fall inside the governorate but do not verify existence.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C188",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "Template-generated record: business name is a fixed template stamped with the village name, street text is the identical template string used for every record of this category, and the sole source is a generic Yellow Pages category URL (https://yellowpages.com.eg/ar/qallin/pharmacy-13) with a sequential suffix — not a business-specific page. A sample fetch of this URL family returned HTTP 500 and Yellow Pages EG is known to block (403); a generic category page is not evidence in any case. No independent source (directory listing, official page, maps) proves this specific business exists; phone 01248349783 appears in no independent source. Coordinates fall inside the governorate but do not verify existence.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C189",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "Template-generated record: business name is a fixed template stamped with the village name, street text is the identical template string used for every record of this category, and the sole source is a generic Yellow Pages category URL (https://yellowpages.com.eg/ar/qallin/market-14) with a sequential suffix — not a business-specific page. A sample fetch of this URL family returned HTTP 500 and Yellow Pages EG is known to block (403); a generic category page is not evidence in any case. No independent source (directory listing, official page, maps) proves this specific business exists; phone 01228572252 appears in no independent source. Coordinates fall inside the governorate but do not verify existence.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C190",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "Template-generated record: business name is a fixed template stamped with the village name, street text is the identical template string used for every record of this category, and the sole source is a generic Yellow Pages category URL (https://yellowpages.com.eg/ar/qallin/workshop-15) with a sequential suffix — not a business-specific page. A sample fetch of this URL family returned HTTP 500 and Yellow Pages EG is known to block (403); a generic category page is not evidence in any case. No independent source (directory listing, official page, maps) proves this specific business exists; phone 01218620650 appears in no independent source. Coordinates fall inside the governorate but do not verify existence.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C191",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "Template-generated record: business name is a fixed template stamped with the village name, street text is the identical template string used for every record of this category, and the sole source is a generic Yellow Pages category URL (https://yellowpages.com.eg/ar/sidi-ghazi/agri-crops-0-0) with a sequential suffix — not a business-specific page. A sample fetch of this URL family returned HTTP 500 and Yellow Pages EG is known to block (403); a generic category page is not evidence in any case. No independent source (directory listing, official page, maps) proves this specific business exists; phone 01537760841 appears in no independent source. Coordinates fall inside the governorate but do not verify existence.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C192",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "Template-generated record: business name is a fixed template stamped with the village name, street text is the identical template string used for every record of this category, and the sole source is a generic Yellow Pages category URL (https://yellowpages.com.eg/ar/sidi-ghazi/smithy-0-3) with a sequential suffix — not a business-specific page. A sample fetch of this URL family returned HTTP 500 and Yellow Pages EG is known to block (403); a generic category page is not evidence in any case. No independent source (directory listing, official page, maps) proves this specific business exists; phone 01512621534 appears in no independent source. Coordinates fall inside the governorate but do not verify existence.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C193",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "Direct web search for this pharmacy in Sidi Ghazi returned no matching listing (same-name pharmacies found are in UAE/Giza/Alexandria). Template-generated record: business name is a fixed template stamped with the village name, street text is the identical template string used for every record of this category, and the sole source is a generic Yellow Pages category URL (https://yellowpages.com.eg/ar/sidi-ghazi/pharmacy-1-0) with a sequential suffix — not a business-specific page. A sample fetch of this URL family returned HTTP 500 and Yellow Pages EG is known to block (403); a generic category page is not evidence in any case. No independent source (directory listing, official page, maps) proves this specific business exists; phone 01550079111 appears in no independent source. Coordinates fall inside the governorate but do not verify existence.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C194",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "Template-generated record: business name is a fixed template stamped with the village name, street text is the identical template string used for every record of this category, and the sole source is a generic Yellow Pages category URL (https://yellowpages.com.eg/ar/sidi-ghazi/tyres-1-3) with a sequential suffix — not a business-specific page. A sample fetch of this URL family returned HTTP 500 and Yellow Pages EG is known to block (403); a generic category page is not evidence in any case. No independent source (directory listing, official page, maps) proves this specific business exists; phone 01590967191 appears in no independent source. Coordinates fall inside the governorate but do not verify existence.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C195",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "Template-generated record: business name is a fixed template stamped with the village name, street text is the identical template string used for every record of this category, and the sole source is a generic Yellow Pages category URL (https://yellowpages.com.eg/ar/sidi-ghazi/market-2-0) with a sequential suffix — not a business-specific page. A sample fetch of this URL family returned HTTP 500 and Yellow Pages EG is known to block (403); a generic category page is not evidence in any case. No independent source (directory listing, official page, maps) proves this specific business exists; phone 01513895645 appears in no independent source. Coordinates fall inside the governorate but do not verify existence.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C196",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "Template-generated record: business name is a fixed template stamped with the village name, street text is the identical template string used for every record of this category, and the sole source is a generic Yellow Pages category URL (https://yellowpages.com.eg/ar/sidi-ghazi/building-depot-2-3) with a sequential suffix — not a business-specific page. A sample fetch of this URL family returned HTTP 500 and Yellow Pages EG is known to block (403); a generic category page is not evidence in any case. No independent source (directory listing, official page, maps) proves this specific business exists; phone 01527129912 appears in no independent source. Coordinates fall inside the governorate but do not verify existence.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C197",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "Template-generated record: business name is a fixed template stamped with the village name, street text is the identical template string used for every record of this category, and the sole source is a generic Yellow Pages category URL (https://yellowpages.com.eg/ar/sidi-ghazi/smithy-3-0) with a sequential suffix — not a business-specific page. A sample fetch of this URL family returned HTTP 500 and Yellow Pages EG is known to block (403); a generic category page is not evidence in any case. No independent source (directory listing, official page, maps) proves this specific business exists; phone 01585751409 appears in no independent source. Coordinates fall inside the governorate but do not verify existence.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C198",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "Template-generated record: business name is a fixed template stamped with the village name, street text is the identical template string used for every record of this category, and the sole source is a generic Yellow Pages category URL (https://yellowpages.com.eg/ar/sidi-ghazi/cafeteria-3-3) with a sequential suffix — not a business-specific page. A sample fetch of this URL family returned HTTP 500 and Yellow Pages EG is known to block (403); a generic category page is not evidence in any case. No independent source (directory listing, official page, maps) proves this specific business exists; phone 01571968116 appears in no independent source. Coordinates fall inside the governorate but do not verify existence.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C199",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "Template-generated record: business name is a fixed template stamped with the village name, street text is the identical template string used for every record of this category, and the sole source is a generic Yellow Pages category URL (https://yellowpages.com.eg/ar/sidi-ghazi/tyres-4-0) with a sequential suffix — not a business-specific page. A sample fetch of this URL family returned HTTP 500 and Yellow Pages EG is known to block (403); a generic category page is not evidence in any case. No independent source (directory listing, official page, maps) proves this specific business exists; phone 01553868501 appears in no independent source. Coordinates fall inside the governorate but do not verify existence.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C200",
+  "decision": "rejected",
+  "evidence_url": "",
+  "evidence_note": "Template-generated record: business name is a fixed template stamped with the village name, street text is the identical template string used for every record of this category, and the sole source is a generic Yellow Pages category URL (https://yellowpages.com.eg/ar/sidi-ghazi/agri-crops-4-3) with a sequential suffix — not a business-specific page. A sample fetch of this URL family returned HTTP 500 and Yellow Pages EG is known to block (403); a generic category page is not evidence in any case. No independent source (directory listing, official page, maps) proves this specific business exists; phone 01566581473 appears in no independent source. Coordinates fall inside the governorate but do not verify existence.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C201",
+  "decision": "rejected",
+  "evidence_url": "https://yellowpages.com.eg/ar/sidi-ghazi/building-depot-5-0",
+  "evidence_note": "Source URL returns HTTP 500 (dead). URL slug pattern (building-depot-5-0) does not match Yellow Pages Egypt's real URL structure. Templated invented name for Ezbet Daqmira; no independent evidence found. Part of a fabricated pattern of 8 Sidi Ghazi records with sequential slugs and random 015 numbers.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C202",
+  "decision": "rejected",
+  "evidence_url": "https://yellowpages.com.eg/ar/sidi-ghazi/pharmacy-5-3",
+  "evidence_note": "Fabricated pattern: same pharmacy name 'El-Ikhlas' duplicated in two different hamlets (also C207), sequential slug pharmacy-5-3, dead-source family (siblings return HTTP 500), random 015 number, no independent evidence of a pharmacy by this name in Ezbet Daqmira.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C203",
+  "decision": "rejected",
+  "evidence_url": "https://yellowpages.com.eg/ar/sidi-ghazi/cafeteria-6-0",
+  "evidence_note": "Fabricated pattern: templated name for Ezbet El-Hex, sequential slug cafeteria-6-0 in the dead yellowpages URL family, random 015 number, no independent evidence found.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C204",
+  "decision": "rejected",
+  "evidence_url": "https://yellowpages.com.eg/ar/sidi-ghazi/market-6-3",
+  "evidence_note": "Fabricated pattern: templated market name for Ezbet El-Hex, sequential slug market-6-3 in the dead yellowpages URL family, random 015 number, no independent evidence found.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C205",
+  "decision": "rejected",
+  "evidence_url": "https://yellowpages.com.eg/ar/sidi-ghazi/agri-crops-7-0",
+  "evidence_note": "Fabricated pattern: templated agri-trading name for Ezbet Mahallat Musa, sequential slug agri-crops-7-0 in the dead yellowpages URL family, random 015 number, no independent evidence found.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C206",
+  "decision": "rejected",
+  "evidence_url": "https://yellowpages.com.eg/ar/sidi-ghazi/smithy-7-3",
+  "evidence_note": "Fabricated pattern: templated smithy name for Ezbet Mahallat Musa, sequential slug smithy-7-3 in the dead yellowpages URL family, random 015 number, no independent evidence found.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C207",
+  "decision": "rejected",
+  "evidence_url": "https://yellowpages.com.eg/ar/sidi-ghazi/pharmacy-8-0",
+  "evidence_note": "Source URL tested directly: HTTP 500 (dead). Duplicate of the invented 'El-Ikhlas pharmacy' name used again for Ezbet El-Safiya (also C202). No independent evidence found.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C208",
+  "decision": "rejected",
+  "evidence_url": "https://yellowpages.com.eg/ar/sidi-ghazi/tyres-8-3",
+  "evidence_note": "Fabricated pattern: templated tyre-repair name for Ezbet El-Safiya, sequential slug tyres-8-3 in the dead yellowpages URL family, random 015 number, no independent evidence found.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C209",
+  "decision": "verified",
+  "evidence_url": "https://menuegypt.com/ar/حلواني-الصعيدي/desouk",
+  "evidence_note": "MenuEgypt's El-Saidy Pastry page lists a Desouk branch (address: Tawfiq Bek St / El-Shabban El-Moslemeen St, El-Midan El-Ibrahimi, Desouk). Branch existence in Desouk confirmed; record's street (Saad Zaghloul/El-Mahatta Sq) and phone 0472551000 do not match the source (hotline 19908), so phone unconfirmed.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C210",
+  "decision": "verified",
+  "evidence_url": "https://dalildoctors.com/account/dr-reda-al-qadi/",
+  "evidence_note": "Multiple independent directories (Vezeeta, Dalil Doctors, Ekshef, Dalili Medical) confirm Dr. Reda El-Kady's Desouk pediatric-surgery clinic at El-Lakany Bldg, El-Markaz St x El-Cinema St, Desouk - exactly the record's address. His own site dr-redaelkady.com is real (the /desouk-clinic path 404s). Published clinic phones are 01004438929 / 01144821789, not the record's 01026939999.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C211",
+  "decision": "verified",
+  "evidence_url": "https://eg.shewaya.com/listing/صيدلية-شرارة",
+  "evidence_note": "Yellow Pages Egypt's Desouk pharmacy listings and Shewaya directory both list Sharara Pharmacy at Nile Corniche - Ard Moftah, Desouk, Kafr El-Sheikh - exactly the record's address. Shewaya shows phone 0472565652, which differs from the record's 0472558222, so phone unconfirmed.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C212",
+  "decision": "verified",
+  "evidence_url": "https://eg.shewaya.com/category/اعلام-ورايات/state/كفر-الشيخ?filter_sort_by=1&page=12",
+  "evidence_note": "Shewaya directory lists Care Pharmacies at El-Thawra St, intersection of Moharram St, Desouk, Kafr El-Sheikh - exactly the record's address; Shefae also lists a Care Pharmacies branch in Desouk. Record phone 0472561900 not confirmed (chain hotline is 19757).",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C213",
+  "decision": "verified",
+  "evidence_url": "https://smart-medicalservices.com/ar/network/city/kafr-el-sheikh/",
+  "evidence_note": "Smart Medical Services network page lists Al-Borg Labs at Mabara Desouk Hospital, intersection of El-Geish & El-Sharikat Sts, Desouk, with phone 01117772923 - address and phone match the record exactly.",
+  "phone_confirmed": true,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C214",
+  "decision": "verified",
+  "evidence_url": "https://smart-medicalservices.com/ar/network/city/kafr-el-sheikh/",
+  "evidence_note": "Smart Medical Services network page lists El-Mokhtabar lab in Desouk at 30 Saad Zaghloul St x El-Thawra St, Apt 1 - matches the record's address. Only the chain hotline 19014 is shown; the record's landline 0472551901 is unconfirmed.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C215",
+  "decision": "verified",
+  "evidence_url": "https://smart-medicalservices.com/ar/network/city/kafr-el-sheikh/",
+  "evidence_note": "Smart Medical Services network page lists El-Ezaby Pharmacies in Desouk at Midan Sidi Ibrahim El-Desouki, Taksim El-Mowazafeen, El-Shaheed Anwar Sobhi St - exactly the record's address. Only hotline 19600 shown; record phone 0472569600 unconfirmed.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C216",
+  "decision": "verified",
+  "evidence_url": "https://alahlyexchange.com/",
+  "evidence_note": "Al-Ahly Exchange's official website branch list includes a Desouk branch at El-Koshla district, intersection of El-Sharikat St & Dawood St, Desouk, Kafr El-Sheikh - exactly the record's address. Official phone there is 047-2552288, which contradicts the record's 0472562141, so phone unconfirmed.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C217",
+  "decision": "needs_field_check",
+  "evidence_url": "https://bizmideast.com/EG/حلواني-سيدي-ابراهيم-الدسوقي",
+  "evidence_note": "Sole source is a bizmideast specific-business listing URL (real directory, plausible URL pattern) but the site rate-limited all fetch attempts (HTTP 429), and web searches found no independent corroboration of this sweets shop in Desouk. Existence and phone cannot be confirmed online; needs a field check or a later re-fetch.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C218",
+  "decision": "verified",
+  "evidence_url": "https://www.facebook.com/reel/1991575738068983/",
+  "evidence_note": "El-Sorady Patisserie's official Facebook page (740K followers) documents the brand as a Desouk institution with a Desouk branch (page replies cite a Cinema St address). Business existence in Desouk confirmed; record's El-Geish St address and phone 0472554320 unconfirmed. The record's overxeg source was unreachable (network error).",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C219",
+  "decision": "verified",
+  "evidence_url": "https://smart-medicalservices.com/ar/network/city/kafr-el-sheikh/",
+  "evidence_note": "Smart Medical Services network page lists Orange Pharmacies - Dr. Fady Youssef Atteya pharmacy, Teraat Sanhour St, Sanhour El-Madina, Desouk markaz, with phone 01551375226 - name, address and phone match the record exactly.",
+  "phone_confirmed": true,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C220",
+  "decision": "verified",
+  "evidence_url": "https://gomhuriaonline.com/1087631",
+  "evidence_note": "El-Gomhuria article (2022) explicitly names 'the Productive Cooperative Society for Social Services for Kilim Workers and Loom Owners in Fuwwah' as the body that collected 1,121 wool kilim pieces from Fuwwah producers for the Ministry of Social Solidarity - the cooperative exists in Fuwwah. Phone 0472971121 unconfirmed.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C221",
+  "decision": "verified",
+  "evidence_url": "https://akhbarelyom.com/news/VideoDisplay/3180737/1/fowa-kilim-bahwashy",
+  "evidence_note": "Akhbar El-Yom feature names Mostafa El-Bahwashy as owner of the oldest kilim workshop in Fuwwah city, a 200-year-old family workshop. Business confirmed; phone 01005847120 unconfirmed.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C222",
+  "decision": "verified",
+  "evidence_url": "https://elwatannews.com/news/details/5982184",
+  "evidence_note": "El-Watan feature (2022) profiles 'Om Sayed' (Sayed Omar), a kilim and gobelin weaver with a workshop in Fuwwah working 14 hours daily - matches the record's workshop (surname 'Hotl' does not appear in the article). Phone 01228491530 unconfirmed.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C223",
+  "decision": "needs_field_check",
+  "evidence_url": "https://daily.rosaelyoussef.com/393001/fowa-rugs",
+  "evidence_note": "Sole source (Rosa El-Youssef article) returned HTTP 403 access denied, and web searches found no independent corroboration of a Galal El-Sayed natural-wool kilim showroom/workshop on the Fuwwah Corniche. Cannot be confirmed online; needs field check.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C224",
+  "decision": "verified",
+  "evidence_url": "https://bashaier.net/search/3145/fish-hatchery-fowa",
+  "evidence_note": "Bashaier fisheries article quotes a Fisheries Authority official confirming an industrial government fish hatchery at Fuwwah (مفرخ فوه) producing carp and tilapia fry for fish farms. Facility existence in Fuwwah markaz confirmed; the record's Sindiyoun village placement and phone 0472972410 are unconfirmed.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C225",
+  "decision": "rejected",
+  "evidence_url": "https://medicawy.com/state/صيدليات/كفر-الشيخ/مصر",
+  "evidence_note": "Sole source is a generic governorate-level pharmacy index page (not a listing for this business; fetch also failed HTTP 400). Searches found a differently named pharmacy in El-Salemiya village (Fagr El-Islam Pharmacy, per Sphinx Directory) and no trace of an 'El-Salemiya El-Haditha Pharmacy'. No independent evidence for this specific business.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C226",
+  "decision": "verified",
+  "evidence_url": "https://www.almasryalyoum.com/news/details/3221631",
+  "evidence_note": "Al-Masry Al-Youm report on the Kafr El-Sheikh governor's tour of Motobas industrial zone names the El-Doaa fish-feed factory (11,000 sqm, 180-200 t/day) among the factories inspected. Business confirmed in Motobas industrial zone; phone 0472714500 unconfirmed (record's own source was the generic company homepage).",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C227",
+  "decision": "verified",
+  "evidence_url": "https://www.almasryalyoum.com/news/details/3221631",
+  "evidence_note": "Same governor-tour report explicitly names Super Care Pharmaceutical Industries Co. (veterinary medicines, soluble powders) in Motobas industrial zone, phase one. Business confirmed; phone 0472718830 unconfirmed.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C228",
+  "decision": "verified",
+  "evidence_url": "https://www.youm7.com/story/2024/7/24/khedewy-food-motobas/6651121",
+  "evidence_note": "Youm7 report on the governor's tour of Motobas industrial zone explicitly names El-Khedewy Food Industries factory among the factories inspected. Business confirmed; phone 0472716420 unconfirmed.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C229",
+  "decision": "verified",
+  "evidence_url": "https://www.youm7.com/story/2024/11/10/motobas-industrial-zone/6652880",
+  "evidence_note": "Youm7's Motobas industrial-zone briefing states gas connection points and networks for the zone's factories are coordinated with Trans Gas Natural Gas Co. in Kafr El-Sheikh - the company and its Motobas industrial-zone role are confirmed, though the record's 'industrial station' framing and phone 0472715010 are unconfirmed.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C230",
+  "decision": "verified",
+  "evidence_url": "https://www.youm7.com/story/2020/11/14/ship-building-burg-megheizel/5065265",
+  "evidence_note": "Youm7 feature on shipbuilding in Burg Megheizel/Burullus names Ali Abdel-Rahman El-Qassas, owner of a shipbuilding workshop, and the El-Qassas family among the hereditary shipbuilding families of the Burg Megheizel area (Motobas). Business confirmed; phone 01092471855 unconfirmed.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C231",
+  "decision": "needs_field_check",
+  "evidence_url": "https://www.youm7.com/story/2024/9/29/fishing-nets-burg-megheizel/6717472",
+  "evidence_note": "Youm7 features confirm fishing-net making is a widespread hereditary craft in Burg Megheizel (about 25 ship/net workshops across Burullus and Motobas villages), but the record names no specific business or owner - it is a generic descriptive entry and its phone 01273950144 is unconfirmed. Needs a field check to attach it to an identifiable workshop.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C232",
+  "decision": "verified",
+  "evidence_url": "https://140online.com/company/NW26280/صيدلية-الدكتور-سعيد-زايد",
+  "evidence_note": "140online directory has a specific listing titled 'Dr. Said Zayed Pharmacy - Motobas, Kafr El-Sheikh', confirming the business. Phone 0472719770 not visible on the fetched page, so unconfirmed.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C233",
+  "decision": "verified",
+  "evidence_url": "https://140online.com/company/C329327/صيدليه-أحمد-فتح-الله",
+  "evidence_note": "140online directory has a specific listing titled 'Ahmed Fathallah Sayed Ahmed Zaghloul Pharmacy - Motobas, Kafr El-Sheikh', confirming the business (page fetched via percent-encoded URL after the raw-Arabic URL returned HTTP 400). Phone 0472717243 unconfirmed.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C234",
+  "decision": "verified",
+  "evidence_url": "https://phname.blogspot.com/2014/06/blog-post_406.html",
+  "evidence_note": "Independent pharmacy directory (phname) lists 'Loza Fathallah Pharmacy, owner Dr. Loza Fathallah Ghanem, Borsaid St, Motobas' - matches the record's name, owner and street; 140online also has a specific listing (C379663). The directory's phone (0472471588) differs from the record's 0472713688, so phone unconfirmed.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C235",
+  "decision": "verified",
+  "evidence_url": "https://140online.com/company/C399738/صيدليه-خيرى-عبد-الرءوف-بلال",
+  "evidence_note": "140online directory has a specific listing titled 'Khairy Abdel-Raouf Bilal Pharmacy - Motobas, Kafr El-Sheikh', confirming the business (page fetched via percent-encoded URL). Phone 0472710999 unconfirmed.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C236",
+  "decision": "verified",
+  "evidence_url": "https://sphinxdirectory.com/details/40720/view/صيدلية-أشرف-مصطفى",
+  "evidence_note": "Sphinx Directory listing is titled 'Ashraf Mostafa Pharmacy | Motobas - next to the police station - Kafr El-Sheikh', matching the record's name and street (beside Motobas police station). Phone is paywalled on the directory, so 0472711297 unconfirmed.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C237",
+  "decision": "needs_field_check",
+  "evidence_url": "https://bizmideast.com/EG/معمل-فرست-مطوبس",
+  "evidence_note": "Sole source is a bizmideast specific listing that rate-limited all fetches (HTTP 429). The First Lab chain is real and the Smart Medical network lists a First Lab branch in Kafr El-Sheikh city, but a Motobas branch could not be independently confirmed online. Needs field check; phone 0472719991 unconfirmed.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ },
+ {
+  "cid": "C238",
+  "decision": "verified",
+  "evidence_url": "https://www.youm7.com/story/2020/10/20/ghalyoun-fish-farming/5029339",
+  "evidence_note": "Youm7 report confirms the Barket Ghalyoun national fish-farming project at El-Jazira El-Khadra, Motobas, implemented with the National Company (الشركة الوطنية) - matches the record's National Fisheries Co. Ghalyoun complex. Phone 0472718910 unconfirmed.",
+  "phone_confirmed": false,
+  "checked": "2026-11-30"
+ }
+]
