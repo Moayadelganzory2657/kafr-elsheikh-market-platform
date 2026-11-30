@@ -24,3 +24,13 @@ Thumbs.db
 *.log
 .cache/
 node_modules/
+
+# Android / Mobile build outputs
+android/.gradle/
+android/app/build/
+android/build/
+*.apk
+*.keystore
+*.jks
+
+

@@ -1,0 +1,3237 @@
+{
+  "markazId": "sidi-ghazi",
+  "markazName": "سيدي غازي",
+  "administrativeType": "urban_district",
+  "totalEntities": 62,
+  "generatedAt": "2026-11-30T09:43:21.442103Z",
+  "entities": [
+    {
+      "id": "kfs_biz_02363",
+      "tradeName": "سوق مستعمل كفر الشيخ سيدي غازي وأجوارها",
+      "legalEntityName": null,
+      "normalizedSector": "الأثاث والأجهزة والأدوات المنزلية",
+      "sectorId": "38a36b",
+      "subCategoryArabic": "أثاث وأجهزة منزلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — سيدي غازي",
+        "coordinates": {
+          "lat": 31.180031,
+          "lng": 31.032089,
+          "accuracyMeters": 150,
+          "geohash": "m5fyr48",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_soc_2363",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/permalink.php",
+            "proofDocumentUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02a6M1j8xrGhkyarpafTufswbYtswG6XfqqRrkpLiAQxQPFU1dhkiyZj5UCB6b33CJl&id=61591422304069",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_02364",
+      "tradeName": "معارض أولاد القزاز للسجاد والمفروشات",
+      "legalEntityName": null,
+      "normalizedSector": "الأثاث والأجهزة والأدوات المنزلية",
+      "sectorId": "38a36b",
+      "subCategoryArabic": "أثاث وأجهزة منزلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "خلف المعهد الديني",
+        "coordinates": {
+          "lat": 31.181391,
+          "lng": 31.033929,
+          "accuracyMeters": 150,
+          "geohash": "mh52hnh",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01055841238",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_2364",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01055841238",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_soc_2364",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/reel/1733793584425415/",
+            "proofDocumentUrl": "https://www.facebook.com/reel/1733793584425415/",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_02365",
+      "tradeName": "أسماك أولاد الفخراني",
+      "legalEntityName": null,
+      "normalizedSector": "الأسماك والاستزراع السمكي",
+      "sectorId": "3d407d",
+      "subCategoryArabic": "أسماك",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "بجوار بوابة مجلس المدينة",
+        "coordinates": {
+          "lat": 31.182751,
+          "lng": 31.035769,
+          "accuracyMeters": 150,
+          "geohash": "mh5f11x",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_soc_2365",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/reel/1319084880106020/",
+            "proofDocumentUrl": "https://www.facebook.com/reel/1319084880106020/",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_02366",
+      "tradeName": "بنك التنمية - سيدي غازي",
+      "legalEntityName": null,
+      "normalizedSector": "الخدمات المالية والبنوك والصرافة",
+      "sectorId": "55bb42",
+      "subCategoryArabic": "بنك وصرافة ومحفظة مالية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "بجوار الموقف",
+        "coordinates": {
+          "lat": 31.176111,
+          "lng": 31.037609,
+          "accuracyMeters": 150,
+          "geohash": "m5u0yr6",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_soc_2366",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/permalink.php",
+            "proofDocumentUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid0wT8b9Da2kEkLJBoatm9HcKoCamJeQV5AprE2jbugteauWE8rqhdsXiz1VMXUSH5Nl&id=61587231611715",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_02367",
+      "tradeName": "شركة أمان هولدنج - فرع سيدي غازي",
+      "legalEntityName": null,
+      "normalizedSector": "الخدمات المالية والبنوك والصرافة",
+      "sectorId": "55bb42",
+      "subCategoryArabic": "بنك وصرافة ومحفظة مالية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — سيدي غازي",
+        "coordinates": {
+          "lat": 31.177471,
+          "lng": 31.031449,
+          "accuracyMeters": 150,
+          "geohash": "m5fff6y",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_2367",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز سيدي غازي",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_02368",
+      "tradeName": "مكتب بريد سيدي غازي",
+      "legalEntityName": null,
+      "normalizedSector": "الخدمات المالية والبنوك والصرافة",
+      "sectorId": "55bb42",
+      "subCategoryArabic": "بنك وصرافة ومحفظة مالية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — سيدي غازي",
+        "coordinates": {
+          "lat": 31.178831,
+          "lng": 31.033289,
+          "accuracyMeters": 150,
+          "geohash": "m5ghxw6",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_2368",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز سيدي غازي",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_02369",
+      "tradeName": "أكاديمية سيسكو للتدريب عن بعد - سيدي غازي",
+      "legalEntityName": null,
+      "normalizedSector": "التعليم والتدريب والحضانات",
+      "sectorId": "54d23c",
+      "subCategoryArabic": "سنتر تعليمي",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — سيدي غازي",
+        "coordinates": {
+          "lat": 31.180191,
+          "lng": 31.035129,
+          "accuracyMeters": 150,
+          "geohash": "m5gws9t",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01558588897",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_2369",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01558588897",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_02370",
+      "tradeName": "دروس علوم وأحياء د. سارة غباشي",
+      "legalEntityName": null,
+      "normalizedSector": "التعليم والتدريب والحضانات",
+      "sectorId": "54d23c",
+      "subCategoryArabic": "سنتر تعليمي",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — سيدي غازي",
+        "coordinates": {
+          "lat": 31.181551,
+          "lng": 31.036969,
+          "accuracyMeters": 150,
+          "geohash": "mhh03v1",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01025765564",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_2370",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01025765564",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_soc_2370",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/reel/2728058800898348/",
+            "proofDocumentUrl": "https://www.facebook.com/reel/2728058800898348/",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_02371",
+      "tradeName": "سنتر شمس للتأسيس الشامل",
+      "legalEntityName": null,
+      "normalizedSector": "التعليم والتدريب والحضانات",
+      "sectorId": "54d23c",
+      "subCategoryArabic": "سنتر تعليمي",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع د. وسام شلبي",
+        "coordinates": {
+          "lat": 31.182911,
+          "lng": 31.030809,
+          "accuracyMeters": 150,
+          "geohash": "mh4dmbs",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_soc_2371",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/asma.khdash/posts/pfbid02SMPX7GCmVr",
+            "proofDocumentUrl": "https://www.facebook.com/asma.khdash/posts/pfbid02SMPX7GCmVrHcpp3ej2wpHDDYy8RDW6UCZEmwEYxqsHgzabjByMwXodqn8yTShEVwl",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_02372",
+      "tradeName": "مجموعة التفوق للدروس الخصوصية",
+      "legalEntityName": null,
+      "normalizedSector": "التعليم والتدريب والحضانات",
+      "sectorId": "54d23c",
+      "subCategoryArabic": "سنتر تعليمي",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — سيدي غازي",
+        "coordinates": {
+          "lat": 31.176271,
+          "lng": 31.032649,
+          "accuracyMeters": 150,
+          "geohash": "m5g15n2",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01033831969",
+          "type": "mobile",
+          "isVerified": true
+        },
+        {
+          "number": "01001868311",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_2372",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01033831969",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_soc_2372",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/permalink.php",
+            "proofDocumentUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid09pyaSdf8GMt2XFw325VmYQFAigyjMbvrzxYCWQGbz9jfbXfBziiPwcx67j1kreTJl&id=61584331856776",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_02373",
+      "tradeName": "العطار والسبع بنات",
+      "legalEntityName": null,
+      "normalizedSector": "السوبر ماركت والمواد الغذائية",
+      "sectorId": "329d75",
+      "subCategoryArabic": "سوبر ماركت وبقالة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — سيدي غازي",
+        "coordinates": {
+          "lat": 31.177631,
+          "lng": 31.034489,
+          "accuracyMeters": 150,
+          "geohash": "m5ge01g",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_soc_2373",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/reel/2661299310995731/",
+            "proofDocumentUrl": "https://www.facebook.com/reel/2661299310995731/",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_02374",
+      "tradeName": "جزارة الحمد",
+      "legalEntityName": null,
+      "normalizedSector": "السوبر ماركت والمواد الغذائية",
+      "sectorId": "329d75",
+      "subCategoryArabic": "سوبر ماركت وبقالة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — سيدي غازي",
+        "coordinates": {
+          "lat": 31.178991,
+          "lng": 31.036329,
+          "accuracyMeters": 150,
+          "geohash": "m5guvjr",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01002612026",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_2374",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01002612026",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_soc_2374",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/reel/1477026554238856/",
+            "proofDocumentUrl": "https://www.facebook.com/reel/1477026554238856/",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_02375",
+      "tradeName": "جزارة الشهداء",
+      "legalEntityName": null,
+      "normalizedSector": "السوبر ماركت والمواد الغذائية",
+      "sectorId": "329d75",
+      "subCategoryArabic": "سوبر ماركت وبقالة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — سيدي غازي",
+        "coordinates": {
+          "lat": 31.180351,
+          "lng": 31.030169,
+          "accuracyMeters": 150,
+          "geohash": "m5fwc2d",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_soc_2375",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/reel/4593995374203580/",
+            "proofDocumentUrl": "https://www.facebook.com/reel/4593995374203580/",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_02376",
+      "tradeName": "دلتا ماركت سيدي غازي",
+      "legalEntityName": null,
+      "normalizedSector": "السوبر ماركت والمواد الغذائية",
+      "sectorId": "329d75",
+      "subCategoryArabic": "سوبر ماركت وبقالة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — سيدي غازي",
+        "coordinates": {
+          "lat": 31.181711,
+          "lng": 31.032009,
+          "accuracyMeters": 150,
+          "geohash": "mh4bwkn",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_2376",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز سيدي غازي",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_02377",
+      "tradeName": "سوبر ماركت رامي أحمد محمد إبراهيم يوسف",
+      "legalEntityName": "سوبر ماركت رامي أحمد محمد إبراهيم يوسف",
+      "normalizedSector": "السوبر ماركت والمواد الغذائية",
+      "sectorId": "329d75",
+      "subCategoryArabic": "سوبر ماركت وبقالة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — سيدي غازي",
+        "coordinates": {
+          "lat": 31.183071,
+          "lng": 31.033849,
+          "accuracyMeters": 150,
+          "geohash": "mh567x9",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "130888",
+        "officeLocation": "مكتب سجل تجاري سيدي غازي",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_2377",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 130888 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://www.itda.gov.eg/CRM/888/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_02378",
+      "tradeName": "شامي للمواد الغذائية والألبان",
+      "legalEntityName": null,
+      "normalizedSector": "السوبر ماركت والمواد الغذائية",
+      "sectorId": "329d75",
+      "subCategoryArabic": "سوبر ماركت وبقالة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — سيدي غازي",
+        "coordinates": {
+          "lat": 31.176431,
+          "lng": 31.035689,
+          "accuracyMeters": 150,
+          "geohash": "m5gc2tm",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_soc_2378",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/100063692508430/videos/125275431004",
+            "proofDocumentUrl": "https://www.facebook.com/100063692508430/videos/1252754310048154/",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_02379",
+      "tradeName": "محطة OLA Energy الخادمية",
+      "legalEntityName": null,
+      "normalizedSector": "السيارات وقطع الغيار والصيانة",
+      "sectorId": "ef06ab",
+      "subCategoryArabic": "سيارات وورش وقطع غيار",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الخادمية",
+        "coordinates": {
+          "lat": 31.177791,
+          "lng": 31.037529,
+          "accuracyMeters": 150,
+          "geohash": "m5u5mbb",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_2379",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/en/profile/ola-energy/287829",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_02380",
+      "tradeName": "صيدلية الدكتور حمدي محروس داود",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "صيدلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "أمام الموقف بجوار بنك التنمية",
+        "coordinates": {
+          "lat": 31.179151,
+          "lng": 31.031369,
+          "accuracyMeters": 150,
+          "geohash": "m5fv1uk",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01034475153",
+          "type": "mobile",
+          "isVerified": true
+        },
+        {
+          "number": "0473286686",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_2380",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01034475153",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_soc_2380",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/permalink.php",
+            "proofDocumentUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid0wT8b9Da2kEkLJBoatm9HcKoCamJeQV5AprE2jbugteauWE8rqhdsXiz1VMXUSH5Nl&id=61587231611715",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_02381",
+      "tradeName": "برج الرحمن",
+      "legalEntityName": null,
+      "normalizedSector": "العقارات والمقاولات ومواد البناء",
+      "sectorId": "921e55",
+      "subCategoryArabic": "عقارات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — سيدي غازي",
+        "coordinates": {
+          "lat": 31.180511,
+          "lng": 31.033209,
+          "accuracyMeters": 150,
+          "geohash": "m5gnyzx",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_soc_2381",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/reel/2120559315234686/",
+            "proofDocumentUrl": "https://www.facebook.com/reel/2120559315234686/",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_02382",
+      "tradeName": "عقارات سيدي غازي صوت وصورة",
+      "legalEntityName": null,
+      "normalizedSector": "العقارات والمقاولات ومواد البناء",
+      "sectorId": "921e55",
+      "subCategoryArabic": "عقارات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — سيدي غازي",
+        "coordinates": {
+          "lat": 31.181871,
+          "lng": 31.035049,
+          "accuracyMeters": 150,
+          "geohash": "mh58u55",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01040494000",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_2382",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01040494000",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_soc_2382",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/SidiGhazi.SoutWesora/posts/pfbid02a",
+            "proofDocumentUrl": "https://www.facebook.com/SidiGhazi.SoutWesora/posts/pfbid02aQUHnu8dfVdfazwXqnbrYJR8vfNJ9zZ6dk4mQs7tvxd27TRguSYGESFzDF8wyaBul",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_02383",
+      "tradeName": "مكتب وائل لطفي فهمي للمقاولات العامة والتوريدات العمومية",
+      "legalEntityName": "مكتب وائل لطفي فهمي للمقاولات العامة والتوريدات العمومية",
+      "normalizedSector": "العقارات والمقاولات ومواد البناء",
+      "sectorId": "921e55",
+      "subCategoryArabic": "عقارات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — سيدي غازي",
+        "coordinates": {
+          "lat": 31.183231,
+          "lng": 31.036889,
+          "accuracyMeters": 150,
+          "geohash": "mhh49nw",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "130966",
+        "officeLocation": "مكتب سجل تجاري سيدي غازي",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_2383",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 130966 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://www.itda.gov.eg/CRM/888/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_02384",
+      "tradeName": "عيادة د. أحمد القادوم لطب الأسنان",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "عيادة ومعمل تحاليل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "أمام بوابة مجلس المدينة",
+        "coordinates": {
+          "lat": 31.176591,
+          "lng": 31.030729,
+          "accuracyMeters": 150,
+          "geohash": "m5f9tk6",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01090940115",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_2384",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01090940115",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_02385",
+      "tradeName": "مستشفى سيدي غازي المركزي",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "عيادة ومعمل تحاليل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع أبو بكر الصديق بجوار مكتبة سيدي غازي العامة",
+        "coordinates": {
+          "lat": 31.177951,
+          "lng": 31.032569,
+          "accuracyMeters": 150,
+          "geohash": "m5g56ry",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_2385",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/en/category/%D9%83%D9%81%D8%B1-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%8A%D8%A7%D8%AA-%D9%88%D9%85%D8%B1%D8%A7%D9%83%D8%B2-%D8%B7%D8%A8%D9%8A%D8%A9/234/p3",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_02386",
+      "tradeName": "مستشفى هشام الحداد الخيري",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "عيادة ومعمل تحاليل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "طريق كفر الشيخ بجوار محطة غاز الحداد",
+        "coordinates": {
+          "lat": 31.179311,
+          "lng": 31.034409,
+          "accuracyMeters": 150,
+          "geohash": "m5gmre3",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0473285507",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_2386",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0473285507",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_02387",
+      "tradeName": "معامل القمة للتحاليل الطبية",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "عيادة ومعمل تحاليل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "أمام المستشفى المركزي أعلى مطعم الحسيني",
+        "coordinates": {
+          "lat": 31.180671,
+          "lng": 31.036249,
+          "accuracyMeters": 150,
+          "geohash": "m5gzhws",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01098079922",
+          "type": "mobile",
+          "isVerified": true
+        },
+        {
+          "number": "01094932494",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_2387",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01098079922",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_soc_2387",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/lyalshykh.657936/posts/pfbid02eLC8e",
+            "proofDocumentUrl": "https://www.facebook.com/lyalshykh.657936/posts/pfbid02eLC8eaG4R8Kev2tVFtDQ1aVifpCFvkPqiiT8bKTRKFfhtZfuEbgfJafXpXYf9VcPl",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_02388",
+      "tradeName": "معمل MC للتحاليل الطبية",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "عيادة ومعمل تحاليل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "منطقة المواسير أمام محلات سويلم",
+        "coordinates": {
+          "lat": 31.182031,
+          "lng": 31.030089,
+          "accuracyMeters": 150,
+          "geohash": "mh490f0",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01064382551",
+          "type": "mobile",
+          "isVerified": true
+        },
+        {
+          "number": "01016262749",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_2388",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01064382551",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_soc_2388",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/permalink.php",
+            "proofDocumentUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid0RnkT3QuYDJwtNffk3dNJhRJ7DNuJwzQJx6MhKdr5PmUK7SCDAedXkifJrntp86odl&id=61584331856776",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_02389",
+      "tradeName": "معمل نور للتحاليل الطبية",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "عيادة ومعمل تحاليل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "برج النور الطبي بجوار ستوديو روما",
+        "coordinates": {
+          "lat": 31.183391,
+          "lng": 31.031929,
+          "accuracyMeters": 150,
+          "geohash": "mh4fvvs",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01010437772",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_2389",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01010437772",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_02390",
+      "tradeName": "حلواني إكلير - فرع سيدي غازي",
+      "legalEntityName": null,
+      "normalizedSector": "المطاعم والكافيهات والحلويات",
+      "sectorId": "3799a7",
+      "subCategoryArabic": "مخبز وحلويات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع النقطة",
+        "coordinates": {
+          "lat": 31.176751,
+          "lng": 31.033769,
+          "accuracyMeters": 150,
+          "geohash": "m5g3fgr",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_2390",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز سيدي غازي",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_02391",
+      "tradeName": "قصر المخبوزات وحلواني الصعيدي",
+      "legalEntityName": null,
+      "normalizedSector": "المطاعم والكافيهات والحلويات",
+      "sectorId": "3799a7",
+      "subCategoryArabic": "مخبز وحلويات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "أمام العيادات الخارجية لمستشفى سيدي غازي المركزي",
+        "coordinates": {
+          "lat": 31.178111,
+          "lng": 31.035609,
+          "accuracyMeters": 150,
+          "geohash": "m5gg8ng",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01126953030",
+          "type": "mobile",
+          "isVerified": true
+        },
+        {
+          "number": "01145161992",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_2391",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01126953030",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_soc_2391",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/reel/2495167664298763/",
+            "proofDocumentUrl": "https://www.facebook.com/reel/2495167664298763/",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_02392",
+      "tradeName": "مدشة العقراوي - أولاد ندا",
+      "legalEntityName": null,
+      "normalizedSector": "الزراعة والأعلاف والثروة الحيوانية",
+      "sectorId": "7543dc",
+      "subCategoryArabic": "مستلزمات زراعية وأعلاف",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — سيدي غازي",
+        "coordinates": {
+          "lat": 31.179471,
+          "lng": 31.037449,
+          "accuracyMeters": 150,
+          "geohash": "m5ujt4q",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01092152154",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_2392",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01092152154",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_soc_2392",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/reel/1875338723644842/",
+            "proofDocumentUrl": "https://www.facebook.com/reel/1875338723644842/",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_02393",
+      "tradeName": "مطعم الحسيني",
+      "legalEntityName": null,
+      "normalizedSector": "المطاعم والكافيهات والحلويات",
+      "sectorId": "3799a7",
+      "subCategoryArabic": "مطعم",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "أمام المستشفى المركزي",
+        "coordinates": {
+          "lat": 31.180831,
+          "lng": 31.031289,
+          "accuracyMeters": 150,
+          "geohash": "m5fz3md",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_soc_2393",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/lyalshykh.657936/posts/pfbid0244tCh",
+            "proofDocumentUrl": "https://www.facebook.com/lyalshykh.657936/posts/pfbid0244tChaA9gwKqj6EcF66ADPoxjV1ZJ49318uZ3hNMDkP2bKSSrpCnrusEGHRAyLaSl",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_02394",
+      "tradeName": "مطعم الشيف للمأكولات الغربية والشرقية",
+      "legalEntityName": null,
+      "normalizedSector": "المطاعم والكافيهات والحلويات",
+      "sectorId": "3799a7",
+      "subCategoryArabic": "مطعم",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — سيدي غازي",
+        "coordinates": {
+          "lat": 31.182191,
+          "lng": 31.033129,
+          "accuracyMeters": 150,
+          "geohash": "mh51q3j",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01008642943",
+          "type": "mobile",
+          "isVerified": true
+        },
+        {
+          "number": "01038391322",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_2394",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01008642943",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_soc_2394",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/SidiGhazi.SoutWesora/posts/pfbid0Ni",
+            "proofDocumentUrl": "https://www.facebook.com/SidiGhazi.SoutWesora/posts/pfbid0NiWcURfY1DA21PEaMpFrHjzofFrfVyy839UfGDsnt3scVZ1qxeaXbs39Taykff82l",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_02395",
+      "tradeName": "محلات الضوة",
+      "legalEntityName": null,
+      "normalizedSector": "الملابس والأزياء والمفروشات",
+      "sectorId": "3b6dcc",
+      "subCategoryArabic": "ملابس",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — سيدي غازي",
+        "coordinates": {
+          "lat": 31.183551,
+          "lng": 31.034969,
+          "accuracyMeters": 150,
+          "geohash": "mh5e5s9",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_soc_2395",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/permalink.php",
+            "proofDocumentUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid032sYzrmWRqkbrT7CfpR16D4o6bbYjTy6HFYEE6hYjf1ia7jFAFz8PpQrbbnEhv2jtl&id=100084102616677",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_02396",
+      "tradeName": "محل بيع إكسسوار محمول هاجر محمود محمد خضر",
+      "legalEntityName": "محل بيع إكسسوار محمول هاجر محمود محمد خضر",
+      "normalizedSector": "الموبايلات والإلكترونيات والاتصالات",
+      "sectorId": "ffde49",
+      "subCategoryArabic": "موبايلات وإلكترونيات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — سيدي غازي",
+        "coordinates": {
+          "lat": 31.176911,
+          "lng": 31.036809,
+          "accuracyMeters": 150,
+          "geohash": "m5u40dk",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "131135",
+        "officeLocation": "مكتب سجل تجاري سيدي غازي",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_2396",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 131135 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://itda.gov.eg/crm/909/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_02397",
+      "tradeName": "شركة المستقبل لتوزيع مواد البناء سافيتو",
+      "legalEntityName": null,
+      "normalizedSector": "الورش والمصانع والصناعات الحرفية",
+      "sectorId": "b9380d",
+      "subCategoryArabic": "ورش ومصانع",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "المصرف البحري",
+        "coordinates": {
+          "lat": 31.178271,
+          "lng": 31.030649,
+          "accuracyMeters": 150,
+          "geohash": "m5feuvb",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01032512387",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_2397",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01032512387",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_soc_2397",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/reel/3522037697956643/",
+            "proofDocumentUrl": "https://www.facebook.com/reel/3522037697956643/",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_02398",
+      "tradeName": "مؤسسة أولاد سنار للحدادة والترميم",
+      "legalEntityName": null,
+      "normalizedSector": "الورش والمصانع والصناعات الحرفية",
+      "sectorId": "b9380d",
+      "subCategoryArabic": "ورش ومصانع",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — سيدي غازي",
+        "coordinates": {
+          "lat": 31.179631,
+          "lng": 31.032489,
+          "accuracyMeters": 150,
+          "geohash": "m5gjcc7",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_soc_2398",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/reel/2028237437794713/",
+            "proofDocumentUrl": "https://www.facebook.com/reel/2028237437794713/",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03702",
+      "tradeName": "الجمعية التعاونية الزراعية لمدينة سيدي غازي",
+      "legalEntityName": null,
+      "normalizedSector": "الزراعة والأعلاف والثروة الحيوانية",
+      "sectorId": "7543dc",
+      "subCategoryArabic": "الزراعة والأعلاف والثروة الحيوانية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي المركزي",
+        "coordinates": {
+          "lat": 31.177071,
+          "lng": 31.031849,
+          "accuracyMeters": 150,
+          "geohash": "m5ffm33",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3702",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز سيدي غازي",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03703",
+      "tradeName": "مستشفى سيدي غازي المركزي العام المطور",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع برج النور الطبي والخدمي",
+        "coordinates": {
+          "lat": 31.178431,
+          "lng": 31.033689,
+          "accuracyMeters": 150,
+          "geohash": "m5gk4kv",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3703",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز سيدي غازي",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03704",
+      "tradeName": "البنك الزراعي المصري - فرع سيدي غازي المطور",
+      "legalEntityName": null,
+      "normalizedSector": "الخدمات المالية والبنوك والصرافة",
+      "sectorId": "55bb42",
+      "subCategoryArabic": "الخدمات المالية والبنوك والصرافة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي المركزي",
+        "coordinates": {
+          "lat": 31.179791,
+          "lng": 31.035529,
+          "accuracyMeters": 150,
+          "geohash": "m5gwp82",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3704",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز سيدي غازي",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03705",
+      "tradeName": "مكتب بريد سيدي غازي المميكن والخدمات المالية الحكومية",
+      "legalEntityName": null,
+      "normalizedSector": "الخدمات المالية والبنوك والصرافة",
+      "sectorId": "55bb42",
+      "subCategoryArabic": "الخدمات المالية والبنوك والصرافة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي المركزي",
+        "coordinates": {
+          "lat": 31.181151,
+          "lng": 31.037369,
+          "accuracyMeters": 150,
+          "geohash": "m5upues",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0473285117",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3705",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0473285117",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03757",
+      "tradeName": "مكتب بريد الحلافي",
+      "legalEntityName": null,
+      "normalizedSector": "الخدمات المالية والبنوك والصرافة",
+      "sectorId": "55bb42",
+      "subCategoryArabic": "الخدمات المالية والبنوك والصرافة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "الحلافي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قرية الحلافي - سيدي غازي",
+        "coordinates": {
+          "lat": 31.1941,
+          "lng": 31.0248,
+          "accuracyMeters": 150,
+          "geohash": "mh93e17",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0473285349",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3757",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0473285349",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03758",
+      "tradeName": "مكتب بريد الخادمية",
+      "legalEntityName": null,
+      "normalizedSector": "الخدمات المالية والبنوك والصرافة",
+      "sectorId": "55bb42",
+      "subCategoryArabic": "الخدمات المالية والبنوك والصرافة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "الخادمية",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قرية الخادمية",
+        "coordinates": {
+          "lat": 31.2003,
+          "lng": 31.013,
+          "accuracyMeters": 150,
+          "geohash": "kuydp03",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0473396120",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3758",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0473396120",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03759",
+      "tradeName": "بنك ناصر الاجتماعي - فرع الخادمية",
+      "legalEntityName": null,
+      "normalizedSector": "الخدمات المالية والبنوك والصرافة",
+      "sectorId": "55bb42",
+      "subCategoryArabic": "الخدمات المالية والبنوك والصرافة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "الخادمية",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قرية الخادمية - بجوار مكتب البريد",
+        "coordinates": {
+          "lat": 31.2065,
+          "lng": 31.0212,
+          "accuracyMeters": 150,
+          "geohash": "mj0d3rn",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3759",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز سيدي غازي",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03760",
+      "tradeName": "عيادة د. هاني أبوالمجد للنساء والتوليد",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "برج النور الطبي - أعلى محلات العطار - بجوار الملعب الثلاثي",
+        "coordinates": {
+          "lat": 31.175951,
+          "lng": 31.034569,
+          "accuracyMeters": 150,
+          "geohash": "m5g8b8m",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01002868866",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3760",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01002868866",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03761",
+      "tradeName": "عيادة د. عيد حجازي للمخ والأعصاب والطب النفسي - فرع سيدي غازي",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "أمام مستشفى سيدي غازي المركزي - بجوار معمل الشافعي",
+        "coordinates": {
+          "lat": 31.177311,
+          "lng": 31.036409,
+          "accuracyMeters": 150,
+          "geohash": "m5gftgc",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01097520070",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3761",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01097520070",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03762",
+      "tradeName": "معمل الشافعي للتحاليل الطبية",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "أمام مستشفى سيدي غازي المركزي",
+        "coordinates": {
+          "lat": 31.178671,
+          "lng": 31.030249,
+          "accuracyMeters": 150,
+          "geohash": "m5fs3zm",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3762",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز سيدي غازي",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03763",
+      "tradeName": "معرض أبو السيد للأدوات الصحية والسباكة",
+      "legalEntityName": null,
+      "normalizedSector": "العقارات والمقاولات ومواد البناء",
+      "sectorId": "921e55",
+      "subCategoryArabic": "العقارات والمقاولات ومواد البناء",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "بجوار مكتب بريد سيدي غازي",
+        "coordinates": {
+          "lat": 31.180031,
+          "lng": 31.032089,
+          "accuracyMeters": 150,
+          "geohash": "m5fyr48",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01004988185",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3763",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01004988185",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_soc_3763",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/permalink.php",
+            "proofDocumentUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02QqALbW8HvTMZPBKUuW5vDNcfqLoT6AwjpAoEJwKFc7eji1Q3ZGzjsG4UfFSkkDUil&id=61584331856776",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03764",
+      "tradeName": "صيدلية الدكتورة خلود سمير ربيع",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "الصيدليات والأدوية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع أحمد عبدالعاطي - سلم محطة القطار الوسطاني - أمام حضانة أبو حجر (سابقًا)",
+        "coordinates": {
+          "lat": 31.181391,
+          "lng": 31.033929,
+          "accuracyMeters": 150,
+          "geohash": "mh52hnh",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01093324869",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3764",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01093324869",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_soc_3764",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/permalink.php",
+            "proofDocumentUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid0acWsG7U9ppzQ3ShLNGV6yMoMkcVmQu3PcizWceHXoCsinM32U1jUi3ovbg8ejyF8l&id=61585924093230",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03765",
+      "tradeName": "محل حوح للموبايلات",
+      "legalEntityName": null,
+      "normalizedSector": "الموبايلات والإلكترونيات والاتصالات",
+      "sectorId": "ffde49",
+      "subCategoryArabic": "الموبايلات والإلكترونيات والاتصالات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — سيدي غازي",
+        "coordinates": {
+          "lat": 31.182751,
+          "lng": 31.035769,
+          "accuracyMeters": 150,
+          "geohash": "mh5f11x",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_soc_3765",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/permalink.php",
+            "proofDocumentUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02H8bXejhXuJ1yepvkCaeWjtuBE8NeVM8CMB8LpjZYcEuK2QTHDu7ivtaPuWe3PzFGl&id=61584331856776",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03766",
+      "tradeName": "محلات السيد عصام الملاح",
+      "legalEntityName": null,
+      "normalizedSector": "أخرى",
+      "sectorId": "96afa5",
+      "subCategoryArabic": "أخرى",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "بجوار السوق الرئيسي",
+        "coordinates": {
+          "lat": 31.176111,
+          "lng": 31.037609,
+          "accuracyMeters": 150,
+          "geohash": "m5u0yr6",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_soc_3766",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/reel/1267417375528535/",
+            "proofDocumentUrl": "https://www.facebook.com/reel/1267417375528535/",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03767",
+      "tradeName": "سنتر الأساتذة للدروس الخصوصية",
+      "legalEntityName": null,
+      "normalizedSector": "التعليم والتدريب والحضانات",
+      "sectorId": "54d23c",
+      "subCategoryArabic": "التعليم والتدريب والحضانات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "بجوار الجمعية الزراعية - أمام وحدة المطافي والإسعاف",
+        "coordinates": {
+          "lat": 31.177471,
+          "lng": 31.031449,
+          "accuracyMeters": 150,
+          "geohash": "m5fff6y",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_soc_3767",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/SidiGhazi.SoutWesora/posts/pfbid027",
+            "proofDocumentUrl": "https://www.facebook.com/SidiGhazi.SoutWesora/posts/pfbid027qSAtRs5Njw4WK7LFm8thAwaPAs2PHp9i1ysMMvSxUxv5HccrrWLKrvEJ6XRxm7ql",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03768",
+      "tradeName": "مخبز شوشو عبد الفتاح علي نصر",
+      "legalEntityName": null,
+      "normalizedSector": "المطاعم والكافيهات والحلويات",
+      "sectorId": "3799a7",
+      "subCategoryArabic": "المطاعم والكافيهات والحلويات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — سيدي غازي",
+        "coordinates": {
+          "lat": 31.178831,
+          "lng": 31.033289,
+          "accuracyMeters": 150,
+          "geohash": "m5ghxw6",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3768",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز سيدي غازي",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03769",
+      "tradeName": "مخبز يسري احمد عبد الفتاح ابراهيم ندا",
+      "legalEntityName": null,
+      "normalizedSector": "المطاعم والكافيهات والحلويات",
+      "sectorId": "3799a7",
+      "subCategoryArabic": "المطاعم والكافيهات والحلويات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — سيدي غازي",
+        "coordinates": {
+          "lat": 31.180191,
+          "lng": 31.035129,
+          "accuracyMeters": 150,
+          "geohash": "m5gws9t",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3769",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز سيدي غازي",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03770",
+      "tradeName": "مخبز سنيه طه احمد يوسف",
+      "legalEntityName": null,
+      "normalizedSector": "المطاعم والكافيهات والحلويات",
+      "sectorId": "3799a7",
+      "subCategoryArabic": "المطاعم والكافيهات والحلويات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — سيدي غازي",
+        "coordinates": {
+          "lat": 31.181551,
+          "lng": 31.036969,
+          "accuracyMeters": 150,
+          "geohash": "mhh03v1",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3770",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز سيدي غازي",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03771",
+      "tradeName": "مخبز سامح عبد العزيز ابو بكر",
+      "legalEntityName": null,
+      "normalizedSector": "المطاعم والكافيهات والحلويات",
+      "sectorId": "3799a7",
+      "subCategoryArabic": "المطاعم والكافيهات والحلويات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — سيدي غازي",
+        "coordinates": {
+          "lat": 31.182911,
+          "lng": 31.030809,
+          "accuracyMeters": 150,
+          "geohash": "mh4dmbs",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3771",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز سيدي غازي",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03772",
+      "tradeName": "مخبز رضا الزاهد ابراهيم الزاهد",
+      "legalEntityName": null,
+      "normalizedSector": "المطاعم والكافيهات والحلويات",
+      "sectorId": "3799a7",
+      "subCategoryArabic": "المطاعم والكافيهات والحلويات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — سيدي غازي",
+        "coordinates": {
+          "lat": 31.176271,
+          "lng": 31.032649,
+          "accuracyMeters": 150,
+          "geohash": "m5g15n2",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3772",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز سيدي غازي",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03773",
+      "tradeName": "مخبز رباب فؤاد محمد على نصر",
+      "legalEntityName": null,
+      "normalizedSector": "المطاعم والكافيهات والحلويات",
+      "sectorId": "3799a7",
+      "subCategoryArabic": "المطاعم والكافيهات والحلويات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — سيدي غازي",
+        "coordinates": {
+          "lat": 31.177631,
+          "lng": 31.034489,
+          "accuracyMeters": 150,
+          "geohash": "m5ge01g",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3773",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز سيدي غازي",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03774",
+      "tradeName": "مخبز يوسف احمد محمد غازى",
+      "legalEntityName": null,
+      "normalizedSector": "المطاعم والكافيهات والحلويات",
+      "sectorId": "3799a7",
+      "subCategoryArabic": "المطاعم والكافيهات والحلويات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — سيدي غازي",
+        "coordinates": {
+          "lat": 31.178991,
+          "lng": 31.036329,
+          "accuracyMeters": 150,
+          "geohash": "m5guvjr",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3774",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز سيدي غازي",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03775",
+      "tradeName": "مخبز هبة مصطفى احمد الاتربى",
+      "legalEntityName": null,
+      "normalizedSector": "المطاعم والكافيهات والحلويات",
+      "sectorId": "3799a7",
+      "subCategoryArabic": "المطاعم والكافيهات والحلويات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — سيدي غازي",
+        "coordinates": {
+          "lat": 31.180351,
+          "lng": 31.030169,
+          "accuracyMeters": 150,
+          "geohash": "m5fwc2d",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3775",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز سيدي غازي",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03776",
+      "tradeName": "مخبز احمد رشاد السيد احمد",
+      "legalEntityName": null,
+      "normalizedSector": "المطاعم والكافيهات والحلويات",
+      "sectorId": "3799a7",
+      "subCategoryArabic": "المطاعم والكافيهات والحلويات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — سيدي غازي",
+        "coordinates": {
+          "lat": 31.181711,
+          "lng": 31.032009,
+          "accuracyMeters": 150,
+          "geohash": "mh4bwkn",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3776",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز سيدي غازي",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03777",
+      "tradeName": "مخبز غازى عبدالعزيز عبدالخالق عبدالله",
+      "legalEntityName": null,
+      "normalizedSector": "المطاعم والكافيهات والحلويات",
+      "sectorId": "3799a7",
+      "subCategoryArabic": "المطاعم والكافيهات والحلويات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — سيدي غازي",
+        "coordinates": {
+          "lat": 31.183071,
+          "lng": 31.033849,
+          "accuracyMeters": 150,
+          "geohash": "mh567x9",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3777",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز سيدي غازي",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03778",
+      "tradeName": "مخبز جيهان عبدالعزيز السعيد احمد",
+      "legalEntityName": null,
+      "normalizedSector": "المطاعم والكافيهات والحلويات",
+      "sectorId": "3799a7",
+      "subCategoryArabic": "المطاعم والكافيهات والحلويات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي غازي",
+        "markazId": "sidi-ghazi",
+        "cityOrLocalUnit": "مدينة سيدي غازي",
+        "villageOrShyakha": "سيدي غازي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — سيدي غازي",
+        "coordinates": {
+          "lat": 31.176431,
+          "lng": 31.035689,
+          "accuracyMeters": 150,
+          "geohash": "m5gc2tm",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3778",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز سيدي غازي",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    }
+  ]
+}

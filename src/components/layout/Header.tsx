@@ -1,5 +1,6 @@
 import React from 'react';
 import { PageRoute } from '../../types/index';
+import { ThemeToggle } from '../common/ThemeToggle';
 import { 
   LayoutDashboard, 
   MapPin, 
@@ -8,9 +9,7 @@ import {
   Calculator, 
   Building2, 
   Smartphone,
-  ChevronDown,
-  User,
-  ExternalLink
+  User
 } from 'lucide-react';
 
 interface HeaderProps {
@@ -54,14 +53,20 @@ export const Header: React.FC<HeaderProps> = ({ currentPage, onNavigate }) => {
           </div>
         </div>
 
-        {/* User profile badge matching prototype */}
-        <div className="hidden lg:flex items-center gap-3 bg-[#0d1a3c] border border-[#24427f] px-3.5 py-1.5 rounded-xl text-xs text-[#cfd9f3]">
-          <div className="w-7 h-7 rounded-lg bg-emerald-500/20 border border-emerald-500/30 flex items-center justify-center text-emerald-400">
-            <User className="w-4 h-4" />
-          </div>
-          <div className="text-right">
-            <div className="font-semibold text-[#e8eefc]">م. مؤيد الجنزوري</div>
-            <div className="text-[10px] text-emerald-400 font-medium">مدير المشروع</div>
+        {/* Right Header Controls: Theme Toggle & User profile badge */}
+        <div className="flex items-center gap-3">
+          {/* Dual Luxury Theme Toggle */}
+          <ThemeToggle />
+
+          {/* User profile badge matching prototype */}
+          <div className="hidden lg:flex items-center gap-3 bg-[#0d1a3c] border border-[#24427f] px-3.5 py-1.5 rounded-xl text-xs text-[#cfd9f3]">
+            <div className="w-7 h-7 rounded-lg bg-emerald-500/20 border border-emerald-500/30 flex items-center justify-center text-emerald-400">
+              <User className="w-4 h-4" />
+            </div>
+            <div className="text-right">
+              <div className="font-semibold text-[#e8eefc]">م. مؤيد الجنزوري</div>
+              <div className="text-[10px] text-emerald-400 font-medium">مدير المشروع</div>
+            </div>
           </div>
         </div>
       </div>

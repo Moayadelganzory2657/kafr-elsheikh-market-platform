@@ -1,0 +1,5657 @@
+{
+  "markazId": "baltim",
+  "markazName": "بلطيم",
+  "administrativeType": "rural_markaz",
+  "totalEntities": 109,
+  "generatedAt": "2026-11-30T09:43:21.295532Z",
+  "entities": [
+    {
+      "id": "kfs_biz_00035",
+      "tradeName": "سامح سليت للأسماك المملحة — Sameh Slit",
+      "legalEntityName": null,
+      "normalizedSector": "الأسماك والاستزراع السمكي",
+      "sectorId": "3d407d",
+      "subCategoryArabic": "**Salted fish specialist**",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "Baltim",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — بلطيم",
+        "coordinates": {
+          "lat": 31.555,
+          "lng": 31.0982,
+          "accuracyMeters": 150,
+          "geohash": "vecwmcq",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_soc_35",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/permalink.php",
+            "proofDocumentUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02HAmSpB79F6Zd6rxgJnLFowF4duCxp3PYLiHzFkWCfCSBgyaFimTgih2Qgi89NWeDl&id=61571197874511",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00036",
+      "tradeName": "الحبة الكاملة — Al-Habba Al-Kamela",
+      "legalEntityName": null,
+      "normalizedSector": "المطاعم والكافيهات والحلويات",
+      "sectorId": "3799a7",
+      "subCategoryArabic": "Bread shop / bakery, Baltim (large round loaves",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "Baltim",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — بلطيم",
+        "coordinates": {
+          "lat": 31.5612,
+          "lng": 31.0864,
+          "accuracyMeters": 150,
+          "geohash": "vkpncbk",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_soc_36",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/reel/1612222057580659/",
+            "proofDocumentUrl": "https://www.facebook.com/reel/1612222057580659/",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00037",
+      "tradeName": "LIPG.LOSS بلطيم",
+      "legalEntityName": null,
+      "normalizedSector": "أخرى",
+      "sectorId": "96afa5",
+      "subCategoryArabic": "Cosmetics - Lip Gloss (online seller)",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "Baltim",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — بلطيم",
+        "coordinates": {
+          "lat": 31.5474,
+          "lng": 31.0946,
+          "accuracyMeters": 150,
+          "geohash": "ve8gum6",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_soc_37",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.instagram.com/lipg.losscompany/",
+            "proofDocumentUrl": "https://www.instagram.com/lipg.losscompany/",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00038",
+      "tradeName": "الصعيدي — Al-Saeedi Feteer, Baltim",
+      "legalEntityName": null,
+      "normalizedSector": "أخرى",
+      "sectorId": "96afa5",
+      "subCategoryArabic": "Feteer (flatbread) street stall/shop with wood-fired oven, Baltim",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "Baltim",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — بلطيم",
+        "coordinates": {
+          "lat": 31.5536,
+          "lng": 31.0828,
+          "accuracyMeters": 150,
+          "geohash": "v7yk2k0",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_soc_38",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/reel/3126433517547444/",
+            "proofDocumentUrl": "https://www.facebook.com/reel/3126433517547444/",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00039",
+      "tradeName": "ملوك الأسماك — Molouk El-Asmak (Kings of Fish)",
+      "legalEntityName": null,
+      "normalizedSector": "الأسماك والاستزراع السمكي",
+      "sectorId": "3d407d",
+      "subCategoryArabic": "Fresh fish & seafood, grilled/fried preparation",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "Baltim",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — بلطيم",
+        "coordinates": {
+          "lat": 31.5598,
+          "lng": 31.091,
+          "accuracyMeters": 150,
+          "geohash": "vs0hfej",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01080763314",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_39",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01080763314",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_soc_39",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/permalink.php",
+            "proofDocumentUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02wgevsFPhAq8qz9kYr4tktH4pLPECc1veyqyaMW4Lhu8YA1TaacBfizoRY1tLFGu2l&id=61591168846927",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00040",
+      "tradeName": "العالمية للأسماك — Al-Alamiya Fish",
+      "legalEntityName": null,
+      "normalizedSector": "الأسماك والاستزراع السمكي",
+      "sectorId": "3d407d",
+      "subCategoryArabic": "Fresh fish retail",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "Baltim",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — بلطيم",
+        "coordinates": {
+          "lat": 31.546,
+          "lng": 31.0992,
+          "accuracyMeters": 150,
+          "geohash": "ve9fj04",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01098775907",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_40",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01098775907",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_soc_40",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/permalink.php",
+            "proofDocumentUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid0FLC7AD59p86oUvprcojzn1SqvdwkFrdVyKGg8oWLxVVk84gW1faaZz7iWL8pDpkvl&id=61591694183941",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00041",
+      "tradeName": "صيدلية الشرنوبي – بلطيم (El Sharnouby Pharmacy)",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "Pharmacies",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "Baltim",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع التحرير – خلف بنك مصر، بلطيم (فرع صيفي: مصيف بلطيم – ميدان الزهراء)",
+        "coordinates": {
+          "lat": 31.5522,
+          "lng": 31.0874,
+          "accuracyMeters": 150,
+          "geohash": "v7z63p0",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01010646481",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_41",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01010646481",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_soc_41",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.instagram.com/sharnouby_pharmacy/",
+            "proofDocumentUrl": "https://www.instagram.com/sharnouby_pharmacy/",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00042",
+      "tradeName": "محل كل جديد",
+      "legalEntityName": null,
+      "normalizedSector": "أخرى",
+      "sectorId": "96afa5",
+      "subCategoryArabic": "Sweets / Curtains & Furnishings",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "Baltim",
+        "ezbaOrHamlet": null,
+        "streetAddress": "Bank Misr St - behind El Shobban Mosque",
+        "coordinates": {
+          "lat": 31.5584,
+          "lng": 31.0956,
+          "accuracyMeters": 150,
+          "geohash": "vs14gmy",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01066559552",
+          "type": "mobile",
+          "isVerified": true
+        },
+        {
+          "number": "01013303773",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_42",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01066559552",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_soc_42",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.tiktok.com/@kolgaded/video/7600466486418771218",
+            "proofDocumentUrl": "https://www.tiktok.com/@kolgaded/video/7600466486418771218",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00043",
+      "tradeName": "صيدلية د. محمد العتريس",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "صيدلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "Baltim",
+        "ezbaOrHamlet": null,
+        "streetAddress": "طريق المصيف",
+        "coordinates": {
+          "lat": 31.5446,
+          "lng": 31.0838,
+          "accuracyMeters": 150,
+          "geohash": "v7w2p7h",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_43",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/category/%D9%83%D9%81%D8%B1-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A7%D8%AA/234/p1/ld",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00044",
+      "tradeName": "مستشفى الجمعية الشرعية للاطفال المبتسرين",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "مستشفى ومركز طبي",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "Baltim",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش صلاح دعدور",
+        "coordinates": {
+          "lat": 31.5508,
+          "lng": 31.092,
+          "accuracyMeters": 150,
+          "geohash": "veb29cc",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_44",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/search/%D9%83%D9%81%D8%B1-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%8A-%D8%A8%D8%B1%D8%AC-%D8%A7%D9%84%D8%A8%D8%B1%D9%84%D8%B3-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A/234",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00045",
+      "tradeName": "مستشفى بلطيم المركزى",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "مستشفى ومركز طبي",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "Baltim",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش المستشفى",
+        "coordinates": {
+          "lat": 31.557,
+          "lng": 31.0802,
+          "accuracyMeters": 150,
+          "geohash": "vkj9j8z",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_45",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/search/%D9%83%D9%81%D8%B1-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%8A-%D8%A8%D8%B1%D8%AC-%D8%A7%D9%84%D8%A8%D8%B1%D9%84%D8%B3-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A/234",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00047",
+      "tradeName": "الين هوم",
+      "legalEntityName": null,
+      "normalizedSector": "الأثاث والأجهزة والأدوات المنزلية",
+      "sectorId": "38a36b",
+      "subCategoryArabic": "أثاث وأجهزة منزلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "البنائين — El Banaeen",
+        "ezbaOrHamlet": null,
+        "streetAddress": "البنائين، البرلس (H2J6+QC)",
+        "coordinates": {
+          "lat": 31.581959,
+          "lng": 31.011081,
+          "accuracyMeters": 10,
+          "geohash": "uvn7175",
+          "source": "gps_field"
+        }
+      },
+      "phones": [
+        {
+          "number": "01095292681",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": 4.5,
+        "reviewCount": 22,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_gps_47",
+            "proofType": "gps_field_survey",
+            "proofValue": "إحداثيات رصد ميداني مؤكدة: 31.581959, 31.011081",
+            "proofDocumentUrl": "https://www.google.com/maps/search/?api=1&query=31.5819591,31.0110807",
+            "verifiedAt": "2026-09-01T12:00:00Z",
+            "verifiedBy": "KFS Geospatial Field Survey"
+          },
+          {
+            "proofId": "prf_tel_47",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01095292681",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00058",
+      "tradeName": "السمكنجي ملك العروض",
+      "legalEntityName": null,
+      "normalizedSector": "الأسماك والاستزراع السمكي",
+      "sectorId": "3d407d",
+      "subCategoryArabic": "أسماك وفسيخ وتجار سمك ومصانع ثلج",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "الحماد — El Hammad",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قرية الحماد مقابل قرية مارينا دلتا",
+        "coordinates": {
+          "lat": 31.539397,
+          "lng": 31.049396,
+          "accuracyMeters": 150,
+          "geohash": "v5qbfr9",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_soc_58",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/permalink.php",
+            "proofDocumentUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid0Ek5SXAYhj1rC7Mtx8WGRzAQvmAXtY3vczrXyjYWBr8MF9XsiLmvP4fYqspB8CJCql&id=61557868926781",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00059",
+      "tradeName": "محمد مصطفى رجب سلمه",
+      "legalEntityName": "محمد مصطفى رجب سلمه",
+      "normalizedSector": "السيارات وقطع الغيار والصيانة",
+      "sectorId": "ef06ab",
+      "subCategoryArabic": "تجارة سيارات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "الحماد — El Hammad",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قيد ITDA رقم 106409",
+        "coordinates": {
+          "lat": 31.540757,
+          "lng": 31.051236,
+          "accuracyMeters": 150,
+          "geohash": "v5r4z7j",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "106409",
+        "officeLocation": "مكتب سجل تجاري بلطيم",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_59",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 106409 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://www.itda.gov.eg/CRM/884/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00060",
+      "tradeName": "OLA مظهر",
+      "legalEntityName": null,
+      "normalizedSector": "السيارات وقطع الغيار والصيانة",
+      "sectorId": "ef06ab",
+      "subCategoryArabic": "سيارات وورش وقطع غيار",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "الحماد — El Hammad",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قرية الحماد زمام الشهابية",
+        "coordinates": {
+          "lat": 31.534117,
+          "lng": 31.053076,
+          "accuracyMeters": 150,
+          "geohash": "v5p9u8b",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_60",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز بلطيم",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00061",
+      "tradeName": "سعد العيسوى الشناوى محرم",
+      "legalEntityName": "سعد العيسوى الشناوى محرم",
+      "normalizedSector": "المطاعم والكافيهات والحلويات",
+      "sectorId": "3799a7",
+      "subCategoryArabic": "كافيه",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "الحماد — El Hammad",
+        "ezbaOrHamlet": null,
+        "streetAddress": "مارينا دلتا - الطريق الدولى - الشهابية — قيد ITDA رقم 108645",
+        "coordinates": {
+          "lat": 31.535477,
+          "lng": 31.054916,
+          "accuracyMeters": 150,
+          "geohash": "v7059sk",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "108645",
+        "officeLocation": "مكتب سجل تجاري بلطيم",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_61",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 108645 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://itda.gov.eg/crm/906/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00062",
+      "tradeName": "عبدالرحمن قاسم محمد احمد الديب",
+      "legalEntityName": "عبدالرحمن قاسم محمد احمد الديب",
+      "normalizedSector": "أخرى",
+      "sectorId": "96afa5",
+      "subCategoryArabic": "مكتب توريدات عمومية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "الحماد — El Hammad",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قيد ITDA رقم 104355",
+        "coordinates": {
+          "lat": 31.536837,
+          "lng": 31.048756,
+          "accuracyMeters": 150,
+          "geohash": "v5ntmxz",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "104355",
+        "officeLocation": "مكتب سجل تجاري بلطيم",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_62",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 104355 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://itda.gov.eg/crm/875/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00063",
+      "tradeName": "ان واي ام",
+      "legalEntityName": null,
+      "normalizedSector": "الورش والمصانع والصناعات الحرفية",
+      "sectorId": "b9380d",
+      "subCategoryArabic": "ورش ومصانع",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "الحماد — El Hammad",
+        "ezbaOrHamlet": null,
+        "streetAddress": "طريق الحماد - قرية الحماد",
+        "coordinates": {
+          "lat": 31.538197,
+          "lng": 31.050596,
+          "accuracyMeters": 150,
+          "geohash": "v5pp6g7",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_63",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز بلطيم",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00065",
+      "tradeName": "حضانة سنابل كيدز",
+      "legalEntityName": null,
+      "normalizedSector": "التعليم والتدريب والحضانات",
+      "sectorId": "54d23c",
+      "subCategoryArabic": "سنتر تعليمي",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "الربع — El Rabaa",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قرية الربع",
+        "coordinates": {
+          "lat": 31.525327,
+          "lng": 31.084535,
+          "accuracyMeters": 150,
+          "geohash": "v6wtu8g",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01025033785",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_65",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01025033785",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00066",
+      "tradeName": "مكتبة محمد ابراهيم عبدربه سودان",
+      "legalEntityName": "مكتبة محمد ابراهيم عبدربه سودان",
+      "normalizedSector": "التعليم والتدريب والحضانات",
+      "sectorId": "54d23c",
+      "subCategoryArabic": "سنتر تعليمي",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "الربع — El Rabaa",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — بلطيم",
+        "coordinates": {
+          "lat": 31.518687,
+          "lng": 31.086375,
+          "accuracyMeters": 150,
+          "geohash": "v6rh9wz",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "100845",
+        "officeLocation": "مكتب سجل تجاري بلطيم",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_66",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 100845 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "http://itda.gov.eg/CRM/884/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00067",
+      "tradeName": "طاهر محمد عبدالوكيل غالى لتجارة الكاوتش والبطاريات وزيوت السيارات",
+      "legalEntityName": "طاهر محمد عبدالوكيل غالى لتجارة الكاوتش والبطاريات وزيوت السيارات",
+      "normalizedSector": "السيارات وقطع الغيار والصيانة",
+      "sectorId": "ef06ab",
+      "subCategoryArabic": "سيارات وورش وقطع غيار",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "الربع — El Rabaa",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الكوم الأحمر",
+        "coordinates": {
+          "lat": 31.520047,
+          "lng": 31.080215,
+          "accuracyMeters": 150,
+          "geohash": "v6mwtf7",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "100858",
+        "officeLocation": "مكتب سجل تجاري بلطيم",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_67",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 100858 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://itda.gov.eg/crm/805/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00068",
+      "tradeName": "صيدلية الدكتورة حمدية سالم",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "صيدلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "الربع — El Rabaa",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — بلطيم",
+        "coordinates": {
+          "lat": 31.521407,
+          "lng": 31.082055,
+          "accuracyMeters": 150,
+          "geohash": "v6w06vw",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_soc_68",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/muneeze.roshdy/posts/pfbid032zS2YJR",
+            "proofDocumentUrl": "https://www.facebook.com/muneeze.roshdy/posts/pfbid032zS2YJR8VQuZmVdDkb1T8nAraaaA1j9wUEpoXi9HMwPeopQR8i9tXFqSrv3NNiZ3l",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00069",
+      "tradeName": "عيادات جمعية تنمية المجتمع بسوق الثلاثاء",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "عيادة ومعمل تحاليل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "الربع — El Rabaa",
+        "ezbaOrHamlet": null,
+        "streetAddress": "سوق الثلاثاء - بجوار المعهد الأزهري ومدرسة الخنساء الثانوية",
+        "coordinates": {
+          "lat": 31.522767,
+          "lng": 31.083895,
+          "accuracyMeters": 150,
+          "geohash": "v6wd211",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_soc_69",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/permalink.php",
+            "proofDocumentUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02M5HDWBZCYuoQ8DmzpkJdBn9ueKcLa1E32r2FkNaQx6c3VUraYAHard4qQGEzV5n1l&id=100091646603859",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00070",
+      "tradeName": "عيادة الدكتورة منى رشدي للعلاج الطبيعي",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "عيادة ومعمل تحاليل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "الربع — El Rabaa",
+        "ezbaOrHamlet": null,
+        "streetAddress": "بجوار صيدلية الدكتورة حمدية سالم",
+        "coordinates": {
+          "lat": 31.524127,
+          "lng": 31.085735,
+          "accuracyMeters": 150,
+          "geohash": "v6wujht",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_soc_70",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/muneeze.roshdy/posts/pfbid032zS2YJR",
+            "proofDocumentUrl": "https://www.facebook.com/muneeze.roshdy/posts/pfbid032zS2YJR8VQuZmVdDkb1T8nAraaaA1j9wUEpoXi9HMwPeopQR8i9tXFqSrv3NNiZ3l",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00071",
+      "tradeName": "مكتب تصدير رجب احمد ابراهيم سودان",
+      "legalEntityName": "مكتب تصدير رجب احمد ابراهيم سودان",
+      "normalizedSector": "الاستيراد والتصدير والتجارة العامة",
+      "sectorId": "8a3777",
+      "subCategoryArabic": "مكتب تصدير",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "الربع — El Rabaa",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — بلطيم",
+        "coordinates": {
+          "lat": 31.525487,
+          "lng": 31.079575,
+          "accuracyMeters": 150,
+          "geohash": "v6ttcrc",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "100910",
+        "officeLocation": "مكتب سجل تجاري بلطيم",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_71",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 100910 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://www.itda.gov.eg/CRM/887/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00072",
+      "tradeName": "ورشة دهان موبيليا عبدالمحسن محمد رجب ابراهيم النحراوى",
+      "legalEntityName": "ورشة دهان موبيليا عبدالمحسن محمد رجب ابراهيم النحراوى",
+      "normalizedSector": "الورش والمصانع والصناعات الحرفية",
+      "sectorId": "b9380d",
+      "subCategoryArabic": "ورش ومصانع",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "الربع — El Rabaa",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع النحراوى",
+        "coordinates": {
+          "lat": 31.518847,
+          "lng": 31.081415,
+          "accuracyMeters": 150,
+          "geohash": "v6muymu",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "100923",
+        "officeLocation": "مكتب سجل تجاري بلطيم",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_72",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 100923 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://itda.gov.eg/crm/805/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00073",
+      "tradeName": "محمد فوزى احمد السيد وهبه - مكتب تصدير",
+      "legalEntityName": "محمد فوزى احمد السيد وهبه - مكتب تصدير",
+      "normalizedSector": "الاستيراد والتصدير والتجارة العامة",
+      "sectorId": "8a3777",
+      "subCategoryArabic": "مكتب تصدير",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "الزهراء — El Zahraa",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قرية الزهراء",
+        "coordinates": {
+          "lat": 31.518334,
+          "lng": 31.0669,
+          "accuracyMeters": 150,
+          "geohash": "v66snzr",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "100936",
+        "officeLocation": "مكتب سجل تجاري بلطيم",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_73",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 100936 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://itda.gov.eg/crm/881/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00074",
+      "tradeName": "صيدلية الهلال",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "صيدلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "الساحل البحري — El Sahel El Bahari",
+        "ezbaOrHamlet": null,
+        "streetAddress": "near Masjid Al Salam",
+        "coordinates": {
+          "lat": 31.592224,
+          "lng": 31.081727,
+          "accuracyMeters": 150,
+          "geohash": "vmw10ee",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_soc_74",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/permalink.php",
+            "proofDocumentUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02Zq54vm3pr5USgM3nfZRixGBcxWo7wdyYfGdn4tCFDAbc69skWMxBSvYLVW7uMUtQl&id=61580198452707",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00075",
+      "tradeName": "محمد فاروق على محمد دحروج",
+      "legalEntityName": "محمد فاروق على محمد دحروج",
+      "normalizedSector": "الاستيراد والتصدير والتجارة العامة",
+      "sectorId": "8a3777",
+      "subCategoryArabic": "استيراد وتصدير",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "الساحل القبلي — El Sahel El Qebli",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قيد ITDA رقم 100881",
+        "coordinates": {
+          "lat": 31.583133,
+          "lng": 31.06444,
+          "accuracyMeters": 150,
+          "geohash": "vm4htqx",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "100881",
+        "officeLocation": "مكتب سجل تجاري بلطيم",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_75",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 100881 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://itda.gov.eg/crm/858/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00076",
+      "tradeName": "السعيد ابوالسعود طه عجيزو",
+      "legalEntityName": "السعيد ابوالسعود طه عجيزو",
+      "normalizedSector": "السيارات وقطع الغيار والصيانة",
+      "sectorId": "ef06ab",
+      "subCategoryArabic": "استيراد وتصدير وقطع غيار سيارات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "الساحل القبلي — El Sahel El Qebli",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قيد ITDA رقم 99198 - الشرفا",
+        "coordinates": {
+          "lat": 31.584493,
+          "lng": 31.06628,
+          "accuracyMeters": 150,
+          "geohash": "vm4wd9f",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "99198",
+        "officeLocation": "مكتب سجل تجاري بلطيم",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_76",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 99198 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://itda.gov.eg/crm/854/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00077",
+      "tradeName": "اليسر للنتاج الداجني",
+      "legalEntityName": "اليسر للنتاج الداجني",
+      "normalizedSector": "أخرى",
+      "sectorId": "96afa5",
+      "subCategoryArabic": "انتاج داجني",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "الساحل القبلي — El Sahel El Qebli",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قيد ITDA رقم 6001",
+        "coordinates": {
+          "lat": 31.585853,
+          "lng": 31.06812,
+          "accuracyMeters": 150,
+          "geohash": "vm6brtm",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "6001",
+        "officeLocation": "مكتب سجل تجاري بلطيم",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_77",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 6001 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "http://itda.gov.eg/CRM/876/CRA109.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00078",
+      "tradeName": "الربيع للصناعه و التصدير",
+      "legalEntityName": "الربيع للصناعه و التصدير",
+      "normalizedSector": "الزراعة والأعلاف والثروة الحيوانية",
+      "sectorId": "7543dc",
+      "subCategoryArabic": "تصنيع وتعبئة محاصيل زراعية وتصدير",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "الساحل القبلي — El Sahel El Qebli",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قيد ITDA رقم 6034 - السبايعه - بجوار المسجد الكبير",
+        "coordinates": {
+          "lat": 31.579213,
+          "lng": 31.06996,
+          "accuracyMeters": 150,
+          "geohash": "vkgrkg3",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "6034",
+        "officeLocation": "مكتب سجل تجاري بلطيم",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_78",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 6034 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "http://itda.gov.eg/CRM/876/CRA109.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00079",
+      "tradeName": "فتحي النونو كامل الجباوى",
+      "legalEntityName": null,
+      "normalizedSector": "المطاعم والكافيهات والحلويات",
+      "sectorId": "3799a7",
+      "subCategoryArabic": "مخبز",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "الساحل القبلي — El Sahel El Qebli",
+        "ezbaOrHamlet": null,
+        "streetAddress": "العمرية",
+        "coordinates": {
+          "lat": 31.580573,
+          "lng": 31.0718,
+          "accuracyMeters": 150,
+          "geohash": "vm5c1ys",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_79",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز بلطيم",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00080",
+      "tradeName": "عصام فرحات احمد احمد الحجر",
+      "legalEntityName": "عصام فرحات احمد احمد الحجر",
+      "normalizedSector": "الزراعة والأعلاف والثروة الحيوانية",
+      "sectorId": "7543dc",
+      "subCategoryArabic": "مزرعة دواجن",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "الساحل القبلي — El Sahel El Qebli",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قيد ITDA رقم 98919 - الخشوعى",
+        "coordinates": {
+          "lat": 31.581933,
+          "lng": 31.06564,
+          "accuracyMeters": 150,
+          "geohash": "vm47n40",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "98919",
+        "officeLocation": "مكتب سجل تجاري بلطيم",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_80",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 98919 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://itda.gov.eg/crm/854/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00081",
+      "tradeName": "وليد طلعت عبدالعزيز جمعه",
+      "legalEntityName": "وليد طلعت عبدالعزيز جمعه",
+      "normalizedSector": "السيارات وقطع الغيار والصيانة",
+      "sectorId": "ef06ab",
+      "subCategoryArabic": "معرض سيارات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "الساحل القبلي — El Sahel El Qebli",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قيد ITDA رقم 107096 - طريق البرج بلطيم",
+        "coordinates": {
+          "lat": 31.583293,
+          "lng": 31.06748,
+          "accuracyMeters": 150,
+          "geohash": "vm4ugjs",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "107096",
+        "officeLocation": "مكتب سجل تجاري بلطيم",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_81",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 107096 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://www.itda.gov.eg/CRM/888/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00082",
+      "tradeName": "اسراء شبل نبيل محمد العباسى",
+      "legalEntityName": "اسراء شبل نبيل محمد العباسى",
+      "normalizedSector": "العقارات والمقاولات ومواد البناء",
+      "sectorId": "921e55",
+      "subCategoryArabic": "مقاولات وتوريدات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "الساحل القبلي — El Sahel El Qebli",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قيد ITDA رقم 107842 - السبايعة",
+        "coordinates": {
+          "lat": 31.584653,
+          "lng": 31.06932,
+          "accuracyMeters": 150,
+          "geohash": "vm5qb0z",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "107842",
+        "officeLocation": "مكتب سجل تجاري بلطيم",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_82",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 107842 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "http://itda.gov.eg/CRM/902/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00083",
+      "tradeName": "شيماء عبدالحميد عبدالفتاح حماده",
+      "legalEntityName": "شيماء عبدالحميد عبدالفتاح حماده",
+      "normalizedSector": "الملابس والأزياء والمفروشات",
+      "sectorId": "3b6dcc",
+      "subCategoryArabic": "ملابس جاهزة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "الساحل القبلي — El Sahel El Qebli",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قيد ITDA رقم 100612 - الوهابية",
+        "coordinates": {
+          "lat": 31.586013,
+          "lng": 31.07116,
+          "accuracyMeters": 150,
+          "geohash": "vm78tk6",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "100612",
+        "officeLocation": "مكتب سجل تجاري بلطيم",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_83",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 100612 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://itda.gov.eg/crm/858/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00084",
+      "tradeName": "طه محمد طه عبدالجليل السلهبي",
+      "legalEntityName": "طه محمد طه عبدالجليل السلهبي",
+      "normalizedSector": "العقارات والمقاولات ومواد البناء",
+      "sectorId": "921e55",
+      "subCategoryArabic": "استثمار عقاري",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "الشهابية — El Shahabiya",
+        "ezbaOrHamlet": null,
+        "streetAddress": "بلطيم - الشهابيه — قيد ITDA رقم 109233",
+        "coordinates": {
+          "lat": 31.585119,
+          "lng": 31.10071,
+          "accuracyMeters": 150,
+          "geohash": "vt4prv6",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "109233",
+        "officeLocation": "مكتب سجل تجاري بلطيم",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_84",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 109233 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://itda.gov.eg/crm/909/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00085",
+      "tradeName": "عبد الجليل محمد عبدالجليل يحي نصر الدين",
+      "legalEntityName": "عبد الجليل محمد عبدالجليل يحي نصر الدين",
+      "normalizedSector": "العقارات والمقاولات ومواد البناء",
+      "sectorId": "921e55",
+      "subCategoryArabic": "تسويق عقاري",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "الشهابية — El Shahabiya",
+        "ezbaOrHamlet": null,
+        "streetAddress": "بجوار مسجد النور — قيد ITDA رقم 102666",
+        "coordinates": {
+          "lat": 31.586479,
+          "lng": 31.10255,
+          "accuracyMeters": 150,
+          "geohash": "vt69kbw",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "102666",
+        "officeLocation": "مكتب سجل تجاري بلطيم",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_85",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 102666 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://www.itda.gov.eg/CRM/867/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00086",
+      "tradeName": "محمد احمد متولى عبدالخالق",
+      "legalEntityName": "محمد احمد متولى عبدالخالق",
+      "normalizedSector": "الزراعة والأعلاف والثروة الحيوانية",
+      "sectorId": "7543dc",
+      "subCategoryArabic": "مزرعة دواجن",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "الشهابية — El Shahabiya",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قيد ITDA رقم 105576",
+        "coordinates": {
+          "lat": 31.587839,
+          "lng": 31.10439,
+          "accuracyMeters": 150,
+          "geohash": "vt754h1",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "105576",
+        "officeLocation": "مكتب سجل تجاري بلطيم",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_86",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 105576 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://www.itda.gov.eg/CRM/881/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00087",
+      "tradeName": "محمد يوسف السيد ابوالفتوح درويش",
+      "legalEntityName": "محمد يوسف السيد ابوالفتوح درويش",
+      "normalizedSector": "الزراعة والأعلاف والثروة الحيوانية",
+      "sectorId": "7543dc",
+      "subCategoryArabic": "مزرعة دواجن",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "الشهابية — El Shahabiya",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الخاشعة — قيد ITDA رقم 105592",
+        "coordinates": {
+          "lat": 31.589199,
+          "lng": 31.10623,
+          "accuracyMeters": 150,
+          "geohash": "vt7kzpt",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "105592",
+        "officeLocation": "مكتب سجل تجاري بلطيم",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_87",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 105592 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://www.itda.gov.eg/CRM/881/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00088",
+      "tradeName": "محمد هاشم محمد احمدى",
+      "legalEntityName": "محمد هاشم محمد احمدى",
+      "normalizedSector": "الاستيراد والتصدير والتجارة العامة",
+      "sectorId": "8a3777",
+      "subCategoryArabic": "مكتب تصدير",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "الشهابية — El Shahabiya",
+        "ezbaOrHamlet": null,
+        "streetAddress": "بلطيم - طريق الشهابيه - ابوسليمان — قيد ITDA رقم 86744",
+        "coordinates": {
+          "lat": 31.590559,
+          "lng": 31.10007,
+          "accuracyMeters": 150,
+          "geohash": "vt6ng6c",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "86744",
+        "officeLocation": "مكتب سجل تجاري بلطيم",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_88",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 86744 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://itda.gov.eg/crm/875/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00089",
+      "tradeName": "فادى شعبان محمد ابوزيد عبدالوهاب",
+      "legalEntityName": "فادى شعبان محمد ابوزيد عبدالوهاب",
+      "normalizedSector": "الاستيراد والتصدير والتجارة العامة",
+      "sectorId": "8a3777",
+      "subCategoryArabic": "استيراد وتصدير",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "الشيخ مبارك — Sheikh Mubarak",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قيد ITDA رقم 104394",
+        "coordinates": {
+          "lat": 31.569372,
+          "lng": 31.130322,
+          "accuracyMeters": 150,
+          "geohash": "vu8cfv2",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "104394",
+        "officeLocation": "مكتب سجل تجاري بلطيم",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_89",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 104394 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://itda.gov.eg/crm/875/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00090",
+      "tradeName": "على محسن على سيداحمد ابو زيد",
+      "legalEntityName": "على محسن على سيداحمد ابو زيد",
+      "normalizedSector": "الاستيراد والتصدير والتجارة العامة",
+      "sectorId": "8a3777",
+      "subCategoryArabic": "مكتب تصدير",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "الشيخ مبارك — Sheikh Mubarak",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قيد ITDA رقم 106396",
+        "coordinates": {
+          "lat": 31.562732,
+          "lng": 31.132162,
+          "accuracyMeters": 150,
+          "geohash": "vu30zgh",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "106396",
+        "officeLocation": "مكتب سجل تجاري بلطيم",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_90",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 106396 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://www.itda.gov.eg/CRM/884/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00091",
+      "tradeName": "مكتب بريد العياش الغربى",
+      "legalEntityName": null,
+      "normalizedSector": "الخدمات المالية والبنوك والصرافة",
+      "sectorId": "55bb42",
+      "subCategoryArabic": "بنك وصرافة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "العياش — El Ayyash",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قرية العياشي الغربي",
+        "coordinates": {
+          "lat": 31.56859,
+          "lng": 31.050905,
+          "accuracyMeters": 150,
+          "geohash": "vhx0v51",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0472475289",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_91",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0472475289",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00092",
+      "tradeName": "العياش الغربى لرياض الاطفال",
+      "legalEntityName": null,
+      "normalizedSector": "التعليم والتدريب والحضانات",
+      "sectorId": "54d23c",
+      "subCategoryArabic": "سنتر تعليمي",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "العياش — El Ayyash",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — بلطيم",
+        "coordinates": {
+          "lat": 31.56995,
+          "lng": 31.052745,
+          "accuracyMeters": 150,
+          "geohash": "vhxddnt",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_92",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز بلطيم",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00093",
+      "tradeName": "راضى سماره ابراهيم عبدالجواد",
+      "legalEntityName": "راضى سماره ابراهيم عبدالجواد",
+      "normalizedSector": "الزراعة والأعلاف والثروة الحيوانية",
+      "sectorId": "7543dc",
+      "subCategoryArabic": "مستلزمات زراعية وأعلاف",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "العياش — El Ayyash",
+        "ezbaOrHamlet": null,
+        "streetAddress": "العياش الغربى",
+        "coordinates": {
+          "lat": 31.57131,
+          "lng": 31.046585,
+          "accuracyMeters": 150,
+          "geohash": "vhwhw3c",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "101196",
+        "officeLocation": "مكتب سجل تجاري بلطيم",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_93",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 101196 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://itda.gov.eg/crm/907/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00094",
+      "tradeName": "الجمعية التعاونية لصائدي الأسماك بالمقصبة ومسطروة (بر بحري)",
+      "legalEntityName": null,
+      "normalizedSector": "الأسماك والاستزراع السمكي",
+      "sectorId": "3d407d",
+      "subCategoryArabic": "أسماك وفسيخ وتجار سمك ومصانع ثلج",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "بر بحري — Barr Bahari",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — بلطيم",
+        "coordinates": {
+          "lat": 31.559245,
+          "lng": 31.05422,
+          "accuracyMeters": 150,
+          "geohash": "vhpuhdv",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_94",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز بلطيم",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00095",
+      "tradeName": "ممدوح محمد عبدالمنعم محمد السبيعى",
+      "legalEntityName": "ممدوح محمد عبدالمنعم محمد السبيعى",
+      "normalizedSector": "الأسماك والاستزراع السمكي",
+      "sectorId": "3d407d",
+      "subCategoryArabic": "تجارة أسماك",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "بر بحري — Barr Bahari",
+        "ezbaOrHamlet": null,
+        "streetAddress": "البنائين الشرقية — قيد ITDA رقم 107987",
+        "coordinates": {
+          "lat": 31.560605,
+          "lng": 31.05606,
+          "accuracyMeters": 150,
+          "geohash": "vk0mcy2",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "107987",
+        "officeLocation": "مكتب سجل تجاري بلطيم",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_95",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 107987 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "http://itda.gov.eg/CRM/902/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00096",
+      "tradeName": "رشدى عبدالحميد طه مهنا",
+      "legalEntityName": "رشدى عبدالحميد طه مهنا",
+      "normalizedSector": "العقارات والمقاولات ومواد البناء",
+      "sectorId": "921e55",
+      "subCategoryArabic": "تجارة مواد بناء",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "بر بحري — Barr Bahari",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ارض عماد عقار رقم 1 — قيد ITDA رقم 103628",
+        "coordinates": {
+          "lat": 31.553965,
+          "lng": 31.0579,
+          "accuracyMeters": 150,
+          "geohash": "v7bsyuh",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "103628",
+        "officeLocation": "مكتب سجل تجاري بلطيم",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_96",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 103628 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://itda.gov.eg/crm/871/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00098",
+      "tradeName": "السيد عبدالفتاح ابوزيد عفيفى",
+      "legalEntityName": "السيد عبدالفتاح ابوزيد عفيفى",
+      "normalizedSector": "الأسماك والاستزراع السمكي",
+      "sectorId": "3d407d",
+      "subCategoryArabic": "مزرعة استزراع سمكي",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "بر بحري — Barr Bahari",
+        "ezbaOrHamlet": null,
+        "streetAddress": "مسطروه — قيد ITDA رقم 95869",
+        "coordinates": {
+          "lat": 31.556685,
+          "lng": 31.05358,
+          "accuracyMeters": 150,
+          "geohash": "vhpb855",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "95869",
+        "officeLocation": "مكتب سجل تجاري بلطيم",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_98",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 95869 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://itda.gov.eg/crm/902/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00099",
+      "tradeName": "عادل سيد احمد عبدالحميد مصطفى",
+      "legalEntityName": "عادل سيد احمد عبدالحميد مصطفى",
+      "normalizedSector": "الزراعة والأعلاف والثروة الحيوانية",
+      "sectorId": "7543dc",
+      "subCategoryArabic": "مزرعة دواجن",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "بر بحري — Barr Bahari",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قريه عماد — قيد ITDA رقم 109169",
+        "coordinates": {
+          "lat": 31.558045,
+          "lng": 31.05542,
+          "accuracyMeters": 150,
+          "geohash": "vk04mnq",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "109169",
+        "officeLocation": "مكتب سجل تجاري بلطيم",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_99",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 109169 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://itda.gov.eg/crm/909/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00100",
+      "tradeName": "محمد محمد ابراهيم عطيه",
+      "legalEntityName": "محمد محمد ابراهيم عطيه",
+      "normalizedSector": "الزراعة والأعلاف والثروة الحيوانية",
+      "sectorId": "7543dc",
+      "subCategoryArabic": "مزرعة دواجن",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "بر بحري — Barr Bahari",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قضاعه — قيد ITDA رقم 103634",
+        "coordinates": {
+          "lat": 31.559405,
+          "lng": 31.05726,
+          "accuracyMeters": 150,
+          "geohash": "vk0s63f",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "103634",
+        "officeLocation": "مكتب سجل تجاري بلطيم",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_100",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 103634 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://itda.gov.eg/crm/871/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00101",
+      "tradeName": "السيد عبدا عبدالعليم محمد صلح",
+      "legalEntityName": "السيد عبدا عبدالعليم محمد صلح",
+      "normalizedSector": "الأسماك والاستزراع السمكي",
+      "sectorId": "3d407d",
+      "subCategoryArabic": "مزرعة سمكية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "بر بحري — Barr Bahari",
+        "ezbaOrHamlet": "عزبة صلح — قيد ITDA رقم 107866",
+        "streetAddress": "عزبة صلح — قيد ITDA رقم 107866",
+        "coordinates": {
+          "lat": 31.552765,
+          "lng": 31.0511,
+          "accuracyMeters": 150,
+          "geohash": "v5z5nrw",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "107866",
+        "officeLocation": "مكتب سجل تجاري بلطيم",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_101",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 107866 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "http://itda.gov.eg/CRM/902/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00102",
+      "tradeName": "خالد محمد عبدالعليم صلح",
+      "legalEntityName": "خالد محمد عبدالعليم صلح",
+      "normalizedSector": "الأسماك والاستزراع السمكي",
+      "sectorId": "3d407d",
+      "subCategoryArabic": "مزرعة سمكية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "بر بحري — Barr Bahari",
+        "ezbaOrHamlet": "عزبة صلح — قيد ITDA رقم 107853",
+        "streetAddress": "عزبة صلح — قيد ITDA رقم 107853",
+        "coordinates": {
+          "lat": 31.554125,
+          "lng": 31.05294,
+          "accuracyMeters": 150,
+          "geohash": "v5zt5e1",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "107853",
+        "officeLocation": "مكتب سجل تجاري بلطيم",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_102",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 107853 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "http://itda.gov.eg/CRM/902/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00103",
+      "tradeName": "عبدالعليم صلح عبدالعليم محمد صلح",
+      "legalEntityName": "عبدالعليم صلح عبدالعليم محمد صلح",
+      "normalizedSector": "الأسماك والاستزراع السمكي",
+      "sectorId": "3d407d",
+      "subCategoryArabic": "مزرعة سمكية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "بر بحري — Barr Bahari",
+        "ezbaOrHamlet": "عزبة صلح — قيد ITDA رقم 107864",
+        "streetAddress": "عزبة صلح — قيد ITDA رقم 107864",
+        "coordinates": {
+          "lat": 31.555485,
+          "lng": 31.05478,
+          "accuracyMeters": 150,
+          "geohash": "v7bnbwt",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "107864",
+        "officeLocation": "مكتب سجل تجاري بلطيم",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_103",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 107864 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "http://itda.gov.eg/CRM/902/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00104",
+      "tradeName": "محمد حسن حسن عبدالحليم صلح",
+      "legalEntityName": "محمد حسن حسن عبدالحليم صلح",
+      "normalizedSector": "الأسماك والاستزراع السمكي",
+      "sectorId": "3d407d",
+      "subCategoryArabic": "مزرعة سمكية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "بر بحري — Barr Bahari",
+        "ezbaOrHamlet": "عزبة صلح — قيد ITDA رقم 107854",
+        "streetAddress": "عزبة صلح — قيد ITDA رقم 107854",
+        "coordinates": {
+          "lat": 31.556845,
+          "lng": 31.05662,
+          "accuracyMeters": 150,
+          "geohash": "vk02vcb",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "107854",
+        "officeLocation": "مكتب سجل تجاري بلطيم",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_104",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 107854 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "http://itda.gov.eg/CRM/902/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00105",
+      "tradeName": "يوسف عاطف محمد صلح",
+      "legalEntityName": "يوسف عاطف محمد صلح",
+      "normalizedSector": "الأسماك والاستزراع السمكي",
+      "sectorId": "3d407d",
+      "subCategoryArabic": "مزرعة سمكية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "بر بحري — Barr Bahari",
+        "ezbaOrHamlet": null,
+        "streetAddress": "اولاد صلح — قيد ITDA رقم 107867",
+        "coordinates": {
+          "lat": 31.558205,
+          "lng": 31.05846,
+          "accuracyMeters": 150,
+          "geohash": "vk0fdv7",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "107867",
+        "officeLocation": "مكتب سجل تجاري بلطيم",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_105",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 107867 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "http://itda.gov.eg/CRM/902/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00106",
+      "tradeName": "السيد علي مرسي محمد مرزه",
+      "legalEntityName": "السيد علي مرسي محمد مرزه",
+      "normalizedSector": "الورش والمصانع والصناعات الحرفية",
+      "sectorId": "b9380d",
+      "subCategoryArabic": "ورشة رخام",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "بر بحري — Barr Bahari",
+        "ezbaOrHamlet": null,
+        "streetAddress": "عزبه الشامي شمال الطريق الدولي — قيد ITDA رقم 103680",
+        "coordinates": {
+          "lat": 31.559565,
+          "lng": 31.0523,
+          "accuracyMeters": 150,
+          "geohash": "vhpkwbz",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "103680",
+        "officeLocation": "مكتب سجل تجاري بلطيم",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_106",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 103680 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://itda.gov.eg/crm/871/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00111",
+      "tradeName": "زاداكس",
+      "legalEntityName": "زاداكس",
+      "normalizedSector": "أخرى",
+      "sectorId": "96afa5",
+      "subCategoryArabic": "إنتاج برامج وتطبيقات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "بلطيم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع حمدين صباحي — قيد ITDA رقم 9191",
+        "coordinates": {
+          "lat": 31.537256,
+          "lng": 31.107735,
+          "accuracyMeters": 150,
+          "geohash": "ve5y1fh",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "9191",
+        "officeLocation": "مكتب سجل تجاري بلطيم",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_111",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 9191 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://itda.gov.eg/crm/908/CRA109.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00112",
+      "tradeName": "اصول للاستثمار العقاري",
+      "legalEntityName": "اصول للاستثمار العقاري",
+      "normalizedSector": "العقارات والمقاولات ومواد البناء",
+      "sectorId": "921e55",
+      "subCategoryArabic": "عقارات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "بلطيم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "برج اسكندريه - شارع جمال عبدالناصر — قيد ITDA رقم 7195",
+        "coordinates": {
+          "lat": 31.538616,
+          "lng": 31.109575,
+          "accuracyMeters": 150,
+          "geohash": "vehpyvx",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "7195",
+        "officeLocation": "مكتب سجل تجاري بلطيم",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_112",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 7195 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "http://www.itda.gov.eg/CRM/883/CRA109.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00113",
+      "tradeName": "احمد عبدالعزيز عبدالجيد عطيه",
+      "legalEntityName": "احمد عبدالعزيز عبدالجيد عطيه",
+      "normalizedSector": "الزراعة والأعلاف والثروة الحيوانية",
+      "sectorId": "7543dc",
+      "subCategoryArabic": "مزرعة دواجن",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "بلطيم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قيد ITDA رقم 104411",
+        "coordinates": {
+          "lat": 31.531976,
+          "lng": 31.111415,
+          "accuracyMeters": 150,
+          "geohash": "vduwu57",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "104411",
+        "officeLocation": "مكتب سجل تجاري بلطيم",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_113",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 104411 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://itda.gov.eg/crm/875/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00114",
+      "tradeName": "احمد محمد احمد على",
+      "legalEntityName": "احمد محمد احمد على",
+      "normalizedSector": "الزراعة والأعلاف والثروة الحيوانية",
+      "sectorId": "7543dc",
+      "subCategoryArabic": "مزرعة دواجن",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "بلطيم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قيد ITDA رقم 104313",
+        "coordinates": {
+          "lat": 31.533336,
+          "lng": 31.113255,
+          "accuracyMeters": 150,
+          "geohash": "vej09ny",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "104313",
+        "officeLocation": "مكتب سجل تجاري بلطيم",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_114",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 104313 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://itda.gov.eg/crm/875/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00115",
+      "tradeName": "ممدوح عبدالونيس ابو العباس عيد صباحى",
+      "legalEntityName": "ممدوح عبدالونيس ابو العباس عيد صباحى",
+      "normalizedSector": "أخرى",
+      "sectorId": "96afa5",
+      "subCategoryArabic": "معرض دهانات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "بلطيم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قيد ITDA رقم 104399",
+        "coordinates": {
+          "lat": 31.534696,
+          "lng": 31.107095,
+          "accuracyMeters": 150,
+          "geohash": "ve5dt66",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "104399",
+        "officeLocation": "مكتب سجل تجاري بلطيم",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_115",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 104399 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://itda.gov.eg/crm/875/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00116",
+      "tradeName": "كريم سعد مسعد احمد الدعدر",
+      "legalEntityName": "كريم سعد مسعد احمد الدعدر",
+      "normalizedSector": "العقارات والمقاولات ومواد البناء",
+      "sectorId": "921e55",
+      "subCategoryArabic": "مقاولات عامة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "بلطيم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قيد ITDA رقم 104325",
+        "coordinates": {
+          "lat": 31.536056,
+          "lng": 31.108935,
+          "accuracyMeters": 150,
+          "geohash": "vehh6mt",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "104325",
+        "officeLocation": "مكتب سجل تجاري بلطيم",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_116",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 104325 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://itda.gov.eg/crm/875/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00728",
+      "tradeName": "موافي (Mowafy Home Furniture)",
+      "legalEntityName": null,
+      "normalizedSector": "الأثاث والأجهزة والأدوات المنزلية",
+      "sectorId": "38a36b",
+      "subCategoryArabic": "أثاث وأجهزة منزلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "بلطيم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع التحرير - برج موافي",
+        "coordinates": {
+          "lat": 31.536376,
+          "lng": 31.107015,
+          "accuracyMeters": 150,
+          "geohash": "ve5sug8",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01055230420",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_728",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01055230420",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_soc_728",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.tiktok.com/@mowafygallary/video/7612368298759490",
+            "proofDocumentUrl": "https://www.tiktok.com/@mowafygallary/video/7612368298759490836?_r=1&_d=secCgYIASAHKAESPgo8b4H6r4cMGyf5WWGhax44vXyy6aBVrIA%2FayGJIX6vKAiDTBS4JD5ZHSoVi4R7usSH7jP%2FsAptv6PftY8mGgA%3D&_svg=1&checksum=d743fd09803fdb9092c4e260ecd34572be9c9f6eb87efd157398101663026c31&enable_card_refactor=1&item_author_type=2&link_re",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00729",
+      "tradeName": "الشركة المصرية لتصنيع الشباك وأدوات الصيد",
+      "legalEntityName": null,
+      "normalizedSector": "أخرى",
+      "sectorId": "96afa5",
+      "subCategoryArabic": "أخرى",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "بلطيم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "المنطقة الصناعية ببلطيم",
+        "coordinates": {
+          "lat": 31.537736,
+          "lng": 31.108855,
+          "accuracyMeters": 150,
+          "geohash": "vehn9z5",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_729",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز بلطيم",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00730",
+      "tradeName": "الشركة الوطنية للصناعات البلاستيكية",
+      "legalEntityName": null,
+      "normalizedSector": "أخرى",
+      "sectorId": "96afa5",
+      "subCategoryArabic": "أخرى",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "بلطيم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "المنطقة الصناعية ببلطيم",
+        "coordinates": {
+          "lat": 31.539096,
+          "lng": 31.110695,
+          "accuracyMeters": 150,
+          "geohash": "vek2wfw",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_730",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز بلطيم",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00731",
+      "tradeName": "البنك الأهلي المصري - فرع بلطيم",
+      "legalEntityName": null,
+      "normalizedSector": "الخدمات المالية والبنوك والصرافة",
+      "sectorId": "55bb42",
+      "subCategoryArabic": "بنك وصرافة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "بلطيم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع جمال عبد الناصر",
+        "coordinates": {
+          "lat": 31.532456,
+          "lng": 31.112535,
+          "accuracyMeters": 150,
+          "geohash": "vduzs06",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "2510421",
+          "type": "mobile",
+          "isVerified": false
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_731",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 2510421",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00732",
+      "tradeName": "مركز الأمير للتعليم الخاص والتكامل الحسي",
+      "legalEntityName": null,
+      "normalizedSector": "التعليم والتدريب والحضانات",
+      "sectorId": "54d23c",
+      "subCategoryArabic": "سنتر تعليمي",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "بلطيم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع التحرير – الموقف الشرقي – برج ضيف الله – الدور الثاني",
+        "coordinates": {
+          "lat": 31.533816,
+          "lng": 31.106375,
+          "accuracyMeters": 150,
+          "geohash": "ve5925y",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_732",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز بلطيم",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00733",
+      "tradeName": "صيدلية الرحمة",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "صيدلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "بلطيم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع التحرير",
+        "coordinates": {
+          "lat": 31.535176,
+          "lng": 31.108215,
+          "accuracyMeters": 150,
+          "geohash": "ve5gjr3",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_733",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز بلطيم",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00734",
+      "tradeName": "صيدلية فهمي",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "صيدلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "بلطيم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — بلطيم",
+        "coordinates": {
+          "lat": 31.536536,
+          "lng": 31.110055,
+          "accuracyMeters": 150,
+          "geohash": "vehm46t",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_734",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز بلطيم",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00735",
+      "tradeName": "صيدلية محب عطية",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "صيدلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "بلطيم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع التحرير",
+        "coordinates": {
+          "lat": 31.537896,
+          "lng": 31.111895,
+          "accuracyMeters": 150,
+          "geohash": "vehwzw0",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_735",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز بلطيم",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00736",
+      "tradeName": "عيادة الدكتور محمد عبدالحليم الششتاوى إستشارى الأطفال وحديثى الولادة",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "عيادة ومعمل تحاليل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "بلطيم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — بلطيم",
+        "coordinates": {
+          "lat": 31.539256,
+          "lng": 31.105735,
+          "accuracyMeters": 150,
+          "geohash": "ve72g9s",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_736",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز بلطيم",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00737",
+      "tradeName": "عيادة الدكتور محمد فايد",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "عيادة ومعمل تحاليل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "بلطيم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — بلطيم",
+        "coordinates": {
+          "lat": 31.532616,
+          "lng": 31.107575,
+          "accuracyMeters": 150,
+          "geohash": "vdgz8xr",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_737",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز بلطيم",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00738",
+      "tradeName": "عيادة دكتور أحمد شرف للعيون",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "عيادة ومعمل تحاليل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "بلطيم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "١٦ شارع التحرير",
+        "coordinates": {
+          "lat": 31.533976,
+          "lng": 31.109415,
+          "accuracyMeters": 150,
+          "geohash": "veh1tfg",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01015196196",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_738",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01015196196",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00739",
+      "tradeName": "عيادة دكتور محمد الجالي",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "عيادة ومعمل تحاليل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "بلطيم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — بلطيم",
+        "coordinates": {
+          "lat": 31.535336,
+          "lng": 31.111255,
+          "accuracyMeters": 150,
+          "geohash": "vehe6yq",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_739",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز بلطيم",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00740",
+      "tradeName": "مركز الدكتور سيد عاشور للأذن والأنف والحنجرة وجراحات الراس والرقبة",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "عيادة ومعمل تحاليل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "بلطيم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — بلطيم",
+        "coordinates": {
+          "lat": 31.536696,
+          "lng": 31.113095,
+          "accuracyMeters": 150,
+          "geohash": "vejj21d",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_740",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز بلطيم",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00741",
+      "tradeName": "مركز الدكتور محمد الفقي للعلاج الطبيعي",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "عيادة ومعمل تحاليل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "بلطيم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — بلطيم",
+        "coordinates": {
+          "lat": 31.538056,
+          "lng": 31.106935,
+          "accuracyMeters": 150,
+          "geohash": "ve5xhjj",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_741",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز بلطيم",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00742",
+      "tradeName": "مركز الفتح الطبى - El-Fath Medical Center",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "عيادة ومعمل تحاليل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "بلطيم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — بلطيم",
+        "coordinates": {
+          "lat": 31.539416,
+          "lng": 31.108775,
+          "accuracyMeters": 150,
+          "geohash": "vek1129",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_742",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز بلطيم",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00743",
+      "tradeName": "مركز دكتور شاكر ماهر لتقويم الأسنان - Dr. Shaker Maher Orthodontist",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "عيادة ومعمل تحاليل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "بلطيم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — بلطيم",
+        "coordinates": {
+          "lat": 31.532776,
+          "lng": 31.110615,
+          "accuracyMeters": 150,
+          "geohash": "vduryqk",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_743",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز بلطيم",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00744",
+      "tradeName": "محل كل جديد",
+      "legalEntityName": null,
+      "normalizedSector": "المطاعم والكافيهات والحلويات",
+      "sectorId": "3799a7",
+      "subCategoryArabic": "مخبز وحلويات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "بلطيم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع بنك مصر خلف مسجد الشبان",
+        "coordinates": {
+          "lat": 31.534136,
+          "lng": 31.112455,
+          "accuracyMeters": 150,
+          "geohash": "vehcg9b",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01066559552",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_744",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01066559552",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_soc_744",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.tiktok.com/@kolgaded/video/7600466486418771218",
+            "proofDocumentUrl": "https://www.tiktok.com/@kolgaded/video/7600466486418771218",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00745",
+      "tradeName": "فندق الشرطة",
+      "legalEntityName": null,
+      "normalizedSector": "الفنادق والسياحة والضيافة",
+      "sectorId": "c225f3",
+      "subCategoryArabic": "فندق",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "مصيف بلطيم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "منطقة السلام",
+        "coordinates": {
+          "lat": 31.519835,
+          "lng": 31.102928,
+          "accuracyMeters": 150,
+          "geohash": "vd6wr9h",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_745",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز بلطيم",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00746",
+      "tradeName": "فندق القوات المسلحة",
+      "legalEntityName": null,
+      "normalizedSector": "الفنادق والسياحة والضيافة",
+      "sectorId": "c225f3",
+      "subCategoryArabic": "فندق",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "مصيف بلطيم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "منطقة الأمل",
+        "coordinates": {
+          "lat": 31.521195,
+          "lng": 31.104768,
+          "accuracyMeters": 150,
+          "geohash": "vde0hsr",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_746",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز بلطيم",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00747",
+      "tradeName": "فندق دهب",
+      "legalEntityName": null,
+      "normalizedSector": "الفنادق والسياحة والضيافة",
+      "sectorId": "c225f3",
+      "subCategoryArabic": "فندق",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "مصيف بلطيم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "منطقة الزهراء",
+        "coordinates": {
+          "lat": 31.522555,
+          "lng": 31.106608,
+          "accuracyMeters": 150,
+          "geohash": "vde9czg",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_747",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز بلطيم",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00748",
+      "tradeName": "فندق كليوباترا",
+      "legalEntityName": null,
+      "normalizedSector": "الفنادق والسياحة والضيافة",
+      "sectorId": "c225f3",
+      "subCategoryArabic": "فندق",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "مصيف بلطيم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "منطقة النرجس",
+        "coordinates": {
+          "lat": 31.523915,
+          "lng": 31.108448,
+          "accuracyMeters": 150,
+          "geohash": "vdegygq",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_748",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز بلطيم",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03804",
+      "tradeName": "عيادة بلطيم الشاملة",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "مدينة بلطيم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "بجوار مدرسة صالح الشرنوبى",
+        "coordinates": {
+          "lat": 31.5628,
+          "lng": 31.084,
+          "accuracyMeters": 150,
+          "geohash": "vkq8by1",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0472518091",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3804",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0472518091",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03805",
+      "tradeName": "مستشفى الكبد والجهاز الهضمي ببلطيم",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "مدينة بلطيم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "كورنيش بحيرة البرلس",
+        "coordinates": {
+          "lat": 31.549,
+          "lng": 31.0922,
+          "accuracyMeters": 150,
+          "geohash": "ve8q55p",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01033623555",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3805",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01033623555",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03806",
+      "tradeName": "مراكز تبارك للعلاج الطبيعى وتأهيل الاطفال",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "مدينة بلطيم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش المستشفى",
+        "coordinates": {
+          "lat": 31.5552,
+          "lng": 31.0804,
+          "accuracyMeters": 150,
+          "geohash": "v7vwx4j",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3806",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز بلطيم",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03807",
+      "tradeName": "فسخانى الميناء",
+      "legalEntityName": null,
+      "normalizedSector": "الأسماك والاستزراع السمكي",
+      "sectorId": "3d407d",
+      "subCategoryArabic": "الأسماك والاستزراع السمكي",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "مدينة بلطيم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "بجوار المحطة الغربية, أمام شركة المياه",
+        "coordinates": {
+          "lat": 31.5614,
+          "lng": 31.0886,
+          "accuracyMeters": 150,
+          "geohash": "vkpx194",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01023909869",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3807",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01023909869",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_soc_3807",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/el.minaa2/posts/pfbid0xAJvYv4UVboJ1",
+            "proofDocumentUrl": "https://www.facebook.com/el.minaa2/posts/pfbid0xAJvYv4UVboJ1TiA6sx4SYkHZyhmLK3q7z8QKQaiQFAHRsMb19JAowA3zLtSwoXbl",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03808",
+      "tradeName": "بهاريز Baharez",
+      "legalEntityName": null,
+      "normalizedSector": "المطاعم والكافيهات والحلويات",
+      "sectorId": "3799a7",
+      "subCategoryArabic": "المطاعم والكافيهات والحلويات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "مصيف بلطيم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — بلطيم",
+        "coordinates": {
+          "lat": 31.517515,
+          "lng": 31.106848,
+          "accuracyMeters": 150,
+          "geohash": "vd7e5ed",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01029763763",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3808",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01029763763",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03809",
+      "tradeName": "سولاف للكوافير (SOLAV Hairdresser)",
+      "legalEntityName": null,
+      "normalizedSector": "أخرى",
+      "sectorId": "96afa5",
+      "subCategoryArabic": "أخرى",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "مدينة بلطيم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع طنطا, الساحل القبلي (الوهابية)",
+        "coordinates": {
+          "lat": 31.5538,
+          "lng": 31.085,
+          "accuracyMeters": 150,
+          "geohash": "v7ysxuv",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01096897685",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3809",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01096897685",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03810",
+      "tradeName": "العميره الزراعيه (Alomera Agriculture)",
+      "legalEntityName": null,
+      "normalizedSector": "الزراعة والأعلاف والثروة الحيوانية",
+      "sectorId": "7543dc",
+      "subCategoryArabic": "الزراعة والأعلاف والثروة الحيوانية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "عميرة شرقية",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — بلطيم",
+        "coordinates": {
+          "lat": 31.56,
+          "lng": 31.0932,
+          "accuracyMeters": 150,
+          "geohash": "vs0t47f",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01033370904",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3810",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01033370904",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03811",
+      "tradeName": "شركة الأحلام للصناعات الغذائية",
+      "legalEntityName": null,
+      "normalizedSector": "الورش والمصانع والصناعات الحرفية",
+      "sectorId": "b9380d",
+      "subCategoryArabic": "الورش والمصانع والصناعات الحرفية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "مدينة بلطيم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "المنطقة الصناعية - بلطيم",
+        "coordinates": {
+          "lat": 31.5462,
+          "lng": 31.0814,
+          "accuracyMeters": 150,
+          "geohash": "v7tfq2c",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01009706223",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3811",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01009706223",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03812",
+      "tradeName": "معرض عبد المولي الاطروش لتجارة السيارات",
+      "legalEntityName": null,
+      "normalizedSector": "السيارات وقطع الغيار والصيانة",
+      "sectorId": "ef06ab",
+      "subCategoryArabic": "السيارات وقطع الغيار والصيانة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "مدينة بلطيم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — بلطيم",
+        "coordinates": {
+          "lat": 31.5524,
+          "lng": 31.0896,
+          "accuracyMeters": 150,
+          "geohash": "v7zf8xy",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01067447445",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3812",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01067447445",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03813",
+      "tradeName": "Fabreeka - فابريكا",
+      "legalEntityName": null,
+      "normalizedSector": "الملابس والأزياء والمفروشات",
+      "sectorId": "3b6dcc",
+      "subCategoryArabic": "الملابس والأزياء والمفروشات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "مدينة بلطيم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "رافد الطريق الدولي - أمام سنترال بلطيم",
+        "coordinates": {
+          "lat": 31.5586,
+          "lng": 31.0978,
+          "accuracyMeters": 150,
+          "geohash": "vs1e5ne",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01002017317",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3813",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01002017317",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03814",
+      "tradeName": "العالمية للاثاث الراقي",
+      "legalEntityName": null,
+      "normalizedSector": "الأثاث والأجهزة والأدوات المنزلية",
+      "sectorId": "38a36b",
+      "subCategoryArabic": "الأثاث والأجهزة والأدوات المنزلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "مدينة بلطيم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "بجوار استاد بلطيم الثلاثي - البحر البحري",
+        "coordinates": {
+          "lat": 31.5448,
+          "lng": 31.086,
+          "accuracyMeters": 150,
+          "geohash": "v7wbr59",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01005822883",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3814",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01005822883",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03815",
+      "tradeName": "القيروان للصناعات الغذائية",
+      "legalEntityName": null,
+      "normalizedSector": "الورش والمصانع والصناعات الحرفية",
+      "sectorId": "b9380d",
+      "subCategoryArabic": "الورش والمصانع والصناعات الحرفية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "مدينة بلطيم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "بجوار مصنع الغاز",
+        "coordinates": {
+          "lat": 31.551,
+          "lng": 31.0942,
+          "accuracyMeters": 150,
+          "geohash": "vebbc6w",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01000868885",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3815",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01000868885",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03816",
+      "tradeName": "مكتب بريد بلطيم",
+      "legalEntityName": null,
+      "normalizedSector": "أخرى",
+      "sectorId": "96afa5",
+      "subCategoryArabic": "أخرى",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "مدينة بلطيم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش جمال عبد الناصر",
+        "coordinates": {
+          "lat": 31.5572,
+          "lng": 31.0824,
+          "accuracyMeters": 150,
+          "geohash": "vkn1m3t",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0472510335",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3816",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0472510335",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03817",
+      "tradeName": "مكتب القدس للهندسة والمقاولات",
+      "legalEntityName": null,
+      "normalizedSector": "العقارات والمقاولات ومواد البناء",
+      "sectorId": "921e55",
+      "subCategoryArabic": "العقارات والمقاولات ومواد البناء",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "مدينة بلطيم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "برج ابو رجب, أمام الإدارة التعليمية",
+        "coordinates": {
+          "lat": 31.5634,
+          "lng": 31.0906,
+          "accuracyMeters": 150,
+          "geohash": "vkrczb6",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01006646672",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3817",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01006646672",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03818",
+      "tradeName": "كيان إنوفيشنز (Kayan Innovations)",
+      "legalEntityName": null,
+      "normalizedSector": "أخرى",
+      "sectorId": "96afa5",
+      "subCategoryArabic": "أخرى",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "مدينة بلطيم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع عمرو بن العاص, بجوار المركز الطبي",
+        "coordinates": {
+          "lat": 31.5496,
+          "lng": 31.0988,
+          "accuracyMeters": 150,
+          "geohash": "ve9yfjr",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01050107025",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3818",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01050107025",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03819",
+      "tradeName": "البسيونى لتجارة السيارات",
+      "legalEntityName": null,
+      "normalizedSector": "السيارات وقطع الغيار والصيانة",
+      "sectorId": "ef06ab",
+      "subCategoryArabic": "السيارات وقطع الغيار والصيانة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "مدينة بلطيم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "كوبري 10, طريق الحامول بلطيم",
+        "coordinates": {
+          "lat": 31.5558,
+          "lng": 31.087,
+          "accuracyMeters": 150,
+          "geohash": "v7zpqhm",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01000970576",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3819",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01000970576",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03820",
+      "tradeName": "الحداد المحترف",
+      "legalEntityName": null,
+      "normalizedSector": "الورش والمصانع والصناعات الحرفية",
+      "sectorId": "b9380d",
+      "subCategoryArabic": "الورش والمصانع والصناعات الحرفية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "مدينة بلطيم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "طريق الحامول بلطيم",
+        "coordinates": {
+          "lat": 31.562,
+          "lng": 31.0952,
+          "accuracyMeters": 150,
+          "geohash": "vs1pbe4",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01063752211",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3820",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01063752211",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03821",
+      "tradeName": "الصلاح للصناعات الغذائية",
+      "legalEntityName": null,
+      "normalizedSector": "الورش والمصانع والصناعات الحرفية",
+      "sectorId": "b9380d",
+      "subCategoryArabic": "الورش والمصانع والصناعات الحرفية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "مدينة بلطيم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "المنطقة الصناعية, شارع مصنع الصلاح",
+        "coordinates": {
+          "lat": 31.5482,
+          "lng": 31.0834,
+          "accuracyMeters": 150,
+          "geohash": "v7wmh83",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01014179791",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3821",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01014179791",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03822",
+      "tradeName": "صيدلية د/ أسماء مهنا",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "الصيدليات والأدوية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "مدينة بلطيم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الموقف الشرقي",
+        "coordinates": {
+          "lat": 31.5544,
+          "lng": 31.0916,
+          "accuracyMeters": 150,
+          "geohash": "vebjqzn",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01099965058",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3822",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01099965058",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03823",
+      "tradeName": "فندق بلطيم",
+      "legalEntityName": null,
+      "normalizedSector": "الفنادق والسياحة والضيافة",
+      "sectorId": "c225f3",
+      "subCategoryArabic": "الفنادق والسياحة والضيافة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "مصيف بلطيم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شاطئ الأمل",
+        "coordinates": {
+          "lat": 31.521915,
+          "lng": 31.102448,
+          "accuracyMeters": 150,
+          "geohash": "vdd9h5z",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01226056410",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3823",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01226056410",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03824",
+      "tradeName": "حضانة الزهور مودرن",
+      "legalEntityName": null,
+      "normalizedSector": "التعليم والتدريب والحضانات",
+      "sectorId": "54d23c",
+      "subCategoryArabic": "التعليم والتدريب والحضانات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "مدينة بلطيم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "نهاية شارع المالية",
+        "coordinates": {
+          "lat": 31.5468,
+          "lng": 31.088,
+          "accuracyMeters": 150,
+          "geohash": "v7x7j71",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01021767939",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3824",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01021767939",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03825",
+      "tradeName": "حلوانى الصعيدى - فرع بلطيم",
+      "legalEntityName": null,
+      "normalizedSector": "المطاعم والكافيهات والحلويات",
+      "sectorId": "3799a7",
+      "subCategoryArabic": "المطاعم والكافيهات والحلويات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "مدينة بلطيم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ميدان الزهراء, أمام فندق دهب",
+        "coordinates": {
+          "lat": 31.553,
+          "lng": 31.0962,
+          "accuracyMeters": 150,
+          "geohash": "vec5xdn",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01222899430",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3825",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01222899430",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03826",
+      "tradeName": "توينز مول (Twins Mall)",
+      "legalEntityName": null,
+      "normalizedSector": "أخرى",
+      "sectorId": "96afa5",
+      "subCategoryArabic": "أخرى",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بلطيم",
+        "markazId": "baltim",
+        "cityOrLocalUnit": "مدينة بلطيم ومصيف بلطيم",
+        "villageOrShyakha": "مصيف بلطيم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الربع (سوق الثلاثاء) - طريق أولاد نصير",
+        "coordinates": {
+          "lat": 31.517995,
+          "lng": 31.107968,
+          "accuracyMeters": 150,
+          "geohash": "vd7gg89",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01097631625",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3826",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01097631625",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    }
+  ]
+}

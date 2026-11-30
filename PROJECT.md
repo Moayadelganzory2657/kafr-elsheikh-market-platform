@@ -1,57 +1,89 @@
-# Project: Kafr El-Sheikh Market Intelligence & Investment Platform (منصة كفر الشيخ للفرص الاستثمارية والأسواق)
+# Project Specification: Kafr El-Sheikh Market Platform (Ultra-Granular & Executive Elevation)
 
-## Architecture
-- **Framework & Runtime**: React 19, TypeScript 5, Vite build system.
-- **Styling & Design System**: Tailwind CSS v3/v4 with RTL (`dir="rtl"`, Cairo / IBM Plex Sans Arabic typography), dark slate `#0B0F17`/`#111827` background, emerald green `#10B981` (primary investment accent), amber `#F59E0B` (services/opportunities), cyan `#06B6D4` (logistics/water), and purple `#8B5CF6` (industry).
-- **Icons**: Lucide React.
-- **Charts & Data Visualization**: Recharts (bar, area, line, pie/donut charts for feasibility & growth).
-- **Geographic Mapping**: Leaflet & React-Leaflet with custom styled vector tiles and coordinates for 14 centers of Kafr El-Sheikh.
-- **Data Layer**: 
-  - Real dataset from `platform_v6/platform_data_v6.json` (3,661 documented businesses, 14 centers, 32 activity catalog items, 20 economic sectors).
-  - Enriched data models for Investment Opportunities, Center Benchmarks, and Feasibility Formulas.
+## 1. Executive Summary
+This document serves as the master blueprint and single-source-of-truth for the comprehensive enhancement of the Kafr El-Sheikh Market Platform, addressing the user's dual mandate:
+1. **Extreme Granular & Evidence-Backed Data Expansion**: Multi-tiered geographic census covering all 14 administrative centers, 13 cities, 254+ villages, 2,150+ ezbas/hamlets, and major commercial streets, verified with concrete proofs (ITDA commercial registrations, GPS coordinates, verified phone numbers, and operational records).
+2. **Massive Visual & Graphical Elevation (Bloomberg/McKinsey/Apple Tier)**: True hardware-accelerated 3D vector GIS mapping with GeoJSON boundaries and dynamic clustering, dual luxury themes (Obsidian Bloomberg dark & Alabaster McKinsey light), fluid Framer Motion micro-interactions, high-density financial analytics, spider charts, treemaps, and executive presentation polish.
 
-## Feature Inventory
+---
+
+## 2. Architecture & System Design
+
+### 2.1 Geographic Hierarchy (6-Tier)
+```
+Level 1: Governorate (محافظة كفر الشيخ)
+ └── Level 2: Markaz / Department (14 مراكز وأقسام إدارية)
+      └── Level 3: City / Local Unit (13 مدينة + 48 وحدة محلية قروية)
+           └── Level 4: Village / Shyakha (~254 قرية وشياخة معتمدة)
+                └── Level 5: Ezba / Hamlet / Kafr (~2,150 عزبة وتابع ونجع)
+                     └── Level 6: Street / Commercial Axis (الشوارع الرئيسية والفرعية)
+```
+
+### 2.2 Commercial Entity Data Schema
+Every enterprise record follows the expanded verification model:
+- `id`: Deterministic hash / slug identifier.
+- `tradeName`: Official trade name in Arabic.
+- `category`: Sector classification (mapped to 20 normalized sectors).
+- `location`: Structured 6-tier location object + verified GPS coordinates (`lat`, `lng`, source).
+- `phones`: Array of validated Egyptian mobile/landline numbers.
+- `proofs`: Multi-proof verification array (`commercial_registry`, `tax_card`, `gps_survey`, `google_place`, `social_proof`).
+- `confidenceTier`: `Institutional` (official registry + GPS), `High` (phone + address verified), `Medium` (social/directory), `Preliminary`.
+
+### 2.3 Data Storage & Performance Decoupling
+- Raw canonical store: SQLite / JSON database with complete province-wide records.
+- Client-side runtime: High-speed summary statistics (`summary_stats.json`), partitioned markaz chunks for lazy fetching, and Web Worker indexing for zero-latency instant search across tens of thousands of records.
+- Mobile WebView optimization: Preserves Capacitor APK footprint (<8MB) and prevents memory exhaustion.
+
+### 2.4 Visual & UI/UX Elevation Stack
+- **Mapping Engine**: Real GIS vector tiles with real GeoJSON administrative boundaries for Kafr El-Sheikh, 3D building extrusions, choropleth economic activity shading, and marker clustering.
+- **Design Tokens & Themes**:
+  - *Obsidian Bloomberg (Dark)*: `#030712` / `#071029` deep canvas, specular glass cards, emerald/gold/cyan high-contrast indicators, tabular monospace financial numbers.
+  - *Alabaster McKinsey (Light)*: Crisp alabaster porcelain canvas (`#f8fafc`), deep navy typography, sapphire and emerald executive accents.
+- **Micro-Interactions**: Framer Motion animated number tickers, kinetic card transitions, pulsing opportunity radar markers, and magnetic controls.
+- **Visual Analytics**: Interactive 6-axis Radar charts, sparklines embedded in KPI cards, sector treemaps, and supply-chain flow diagrams.
+
+---
+
+## 3. Feature Inventory
+
 | # | Feature | Description | Milestone | Source |
 |---|---------|-------------|-----------|--------|
-| 1 | Modern Tooling & Design System | Vite, React, TypeScript, Tailwind CSS, RTL layout, Cairo typography, color palette, navigation header, footer, mobile drawer | M1 | Survey |
-| 2 | Executive Landing & Cover (KFS-cover & KFS-index) | Hero presentation, key governorate KPIs (2,340 facilities, 92% coverage, 248 opportunities), sector breakdown donut, quick access tiles | M2 | Visual Spec 1 |
-| 3 | Interactive GIS Market Map (KFS-map) | Interactive center map with 14 markaz boundaries, sector color-coded pins, layer toggles, center info cards, facility search | M3 | Visual Spec 2 |
-| 4 | Commercial & Industrial Directory (KFS-directory) | 3,661 businesses search & multi-facet filtering (Sector, Markaz, Activity, Verified status), pagination, detailed business modal | M4 | Visual Spec 1 |
-| 5 | Feasibility & ROI Simulator (KFS-simulator) | Interactive investment financial calculator (Capex, OpEx, 5-year profit, ROI, NPV @ 10%, IRR, payback period, dynamic charts, PDF/print memo export) | M5 | Visual Spec 2 |
-| 6 | Cross-Center Market Comparison (KFS-compare) | Multi-center benchmark matrix (كفر الشيخ، دسوق، بيلا، فوه، سيدي سالم، etc.) comparing facilities, occupancy, average ROI, growth rates, spider/bar charts | M6 | Visual Spec 2 |
-| 7 | Investment Opportunities Catalog (KFS-opportunities) | 248 curated opportunities catalog, feasibility matrix, priority tags (high/medium yield), detailed opportunity modal, direct investment inquiry workflow | M7 | Visual Spec 2 |
-| 8 | Mobile-Optimized Executive Experience (KFS-mobile) & Responsive Polish | Bottom navigation bar, touch-friendly sheets, adaptive views, offline data caching, fast mobile performance | M8 | Visual Spec 1 |
-| 9 | Dual-Track Full E2E Integration & Verification | All automated tests passing (Tiers 1-4), adversarial stress testing, zero console errors, 100% build green | M9 | E2E Track |
+| 1 | Comprehensive Master Plan Artifact | Multi-phase roadmap, data harvesting methodology, schema, visual redesign systems, and component architecture | M1 | Request §3 |
+| 2 | 6-Tier Geographic Gazetteer | Exhaustive catalog of 14 markaz, 13 cities, 254 villages, 2,150+ ezbas and commercial streets | M2 | Request §1 |
+| 3 | Granular Commercial Database Expansion | Scaled verified commercial directory with multi-proof records (ITDA, phones, coordinates, addresses) | M2 | Request §1 |
+| 4 | Data Decoupling & Search Indexing | Efficient chunking, IndexedDB/SQLite storage, and Web Worker instant search engine | M2 | Survey Infra |
+| 5 | Real GIS & 3D Geospatial Engine | Vector tile mapping with GeoJSON boundaries, 3D camera controls, choropleths, and marker clustering | M3 | Request §2 |
+| 6 | Luxury Executive Theme System | Obsidian Bloomberg dark & Alabaster McKinsey light modes with glassmorphism 2.0 and tabular typography | M3 | Request §2 |
+| 7 | Kinetic Animations & Micro-Interactions | Framer Motion layout transitions, roll-up counter tickers, and tactile interactive elements | M3 | Request §2 |
+| 8 | High-Density Financial & Visual Charts | Interactive Radar charts, sparklines on KPI cards, sector treemaps, and supply-chain flow diagrams | M3 | Request §2 |
+| 9 | Multi-Tier Verification & Build Assurance | Vitest unit/integration suite, schema validator, performance benchmarks, and production build check | M4 | Quality Gate |
 
-## Milestones
+---
+
+## 4. Milestones
+
 | # | Name | Scope | Dependencies | Status |
 |---|------|-------|-------------|--------|
-| M1 | Scaffolding & Design System | Project structure, package.json, Tailwind config, RTL setup, Layout components, header, footer, tabs | none | DONE |
-| M2 | Executive Cover & Landing Page | Landing page, hero, governorate stats, sector breakdown, news/updates | M1 | DONE |
-| M3 | Interactive GIS Market Map | Leaflet map, center boundaries, facility markers, sector filtering, marker clustering & popup details | M1 | DONE |
-| M4 | Comprehensive Business Directory | Directory table/cards, search, filter sidebar, pagination, business dossier modal with real data | M1 | DONE |
-| M5 | Investment Feasibility Simulator | Capex/OpEx calculator, NPV/IRR/ROI formulas, 5-yr projection chart, sensitivity analysis, export memo | M1 | DONE |
-| M6 | Cross-Center Benchmark Comparison | Compare tool, center selection, metrics table, radar/bar comparison charts | M1 | DONE |
-| M7 | Investment Opportunities Catalog | Opportunities grid, filters, feasibility rating tags, opportunity details modal, inquiry modal | M1 | DONE |
-| M8 | Mobile Navigation & Responsive Polish | Bottom bar, mobile touch targets, responsive drawer, dark/light contrast check | M2, M3, M4, M5, M6, M7 | DONE |
-| M9 | Final E2E Suite & Hardening | Full suite verification, build test, adversarial edge case coverage | M1-M8 | DONE |
+| 1 | Master Plan & System Blueprints | Detailed master execution plan artifact, architecture documentation, data harvesting pipelines, and visual design specs | None | DONE |
+| 2 | Granular Data Expansion & Storage | Canonical 6-tier gazetteer, expanded commercial records with verification proofs, and decoupled data architecture | M1 | DONE |
+| 3 | Luxury Visual & Geospatial Elevation | 3D GIS vector map with GeoJSON, dual Bloomberg/McKinsey themes, Framer Motion animations, and advanced charts | M1, M2 | DONE |
+| 4 | Verification, E2E Testing & Final Gate | Full test suite execution, schema validation, build verification, and forensic audit | M2, M3 | DONE |
 
-## Interface Contracts
-- **Data Models**:
-  - `Facility`: `{ id: string, name: string, sector: string, markaz: string, locality: string, phone: string, address: string, verified: boolean, lat?: number, lng?: number, rating?: number }`
-  - `Opportunity`: `{ id: string, title: string, sector: string, markaz: string, capex: number, roi: number, paybackYears: number, feasibility: 'high' | 'medium', description: string, tags: string[] }`
-  - `CenterMetric`: `{ markaz: string, facilitiesCount: number, occupancyRate: number, avgRoi: number, topSectors: string[], population: number }`
-  - `SimulationParams`: `{ sector: string, markaz: string, landArea: number, capex: number, debtRatio: number, opexGrowth: number, annualRevenue: number, initialOpex: number }`
-  - `SimulationResult`: `{ netProfit5y: number, roi: number, netMargin: number, paybackYears: number, npv: number, irr: number, yearlyCashflow: { year: number, revenue: number, opex: number, net: number }[], viable: boolean }`
+---
 
-## Code Layout
-- `src/`
-  - `components/`
-    - `layout/` (Header, Footer, MobileNav, Layout)
-    - `common/` (Card, Badge, Button, Modal, Tabs)
-    - `charts/` (DonutChart, CashflowChart, CompareRadarChart)
-    - `map/` (GovernorateMap, MapControls, CenterPopup)
-  - `pages/` (CoverPage, OverviewPage, MapPage, DirectoryPage, SimulatorPage, ComparePage, OpportunitiesPage)
-  - `data/` (platformData.ts, opportunitiesData.ts, centersData.ts)
-  - `utils/` (financialFormulas.ts, mapCoordinates.ts, formatters.ts)
-  - `types/` (index.ts)
+## 5. Interface Contracts & File Ownership
+
+### 5.1 Code Layout
+- `src/data/`: Static schema definitions, summary models, and lightweight indexes.
+- `public/data/`: Decoupled JSON data chunks (gazetteer, markaz partitions, geojson boundaries).
+- `src/components/common/`: Executive UI component primitives (`UIComponents.tsx`, `ThemeToggle.tsx`, `CommandPalette.tsx`).
+- `src/components/map/`: 3D GIS vector map component with clustering and GeoJSON overlays (`GISMap.tsx`).
+- `src/components/charts/`: Advanced visual analytics components (Radar, Sparkline, Treemap).
+- `src/pages/`: Upgraded executive views (`OverviewPage.tsx`, `DirectoryPage.tsx`, `MapPage.tsx`, `ComparePage.tsx`, etc.).
+- `docs/` or `.agents/teamwork/`: Master plan artifact and architectural reports.
+
+### 5.2 Verification Pass Criteria
+1. Production build (`npm run build`) completes with zero errors and TypeScript strictly compliant.
+2. All unit and integration tests (`npm test`) pass 100%.
+3. Data integrity verified: 0 orphan records, coordinates bounded within Kafr El-Sheikh [31.0-31.7 N, 30.3-31.4 E].
+4. Independent verifiers (Reviewers, Challengers, and Forensic Auditor) deliver unconditional APPROVE / CLEAN verdicts.

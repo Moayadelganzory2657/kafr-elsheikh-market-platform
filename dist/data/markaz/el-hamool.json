@@ -1,0 +1,4230 @@
+{
+  "markazId": "el-hamool",
+  "markazName": "الحامول",
+  "administrativeType": "rural_markaz",
+  "totalEntities": 82,
+  "generatedAt": "2026-11-30T03:37:45.613098Z",
+  "entities": [
+    {
+      "id": "kfs_biz_00417",
+      "tradeName": "Dr Mostafa Imbaby Pharmacy",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "صيدلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "Bateta",
+        "ezbaOrHamlet": null,
+        "streetAddress": "Bateta Village",
+        "coordinates": {
+          "lat": 31.3198,
+          "lng": 31.1487,
+          "accuracyMeters": 150,
+          "geohash": "tcuvjtq",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_417",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز الحامول",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00418",
+      "tradeName": "مينا لقطع غيار السيارات",
+      "legalEntityName": null,
+      "normalizedSector": "السيارات وقطع الغيار والصيانة",
+      "sectorId": "ef06ab",
+      "subCategoryArabic": "Car Spare Parts",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "El Hamoul",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش ابو بكر الصديق",
+        "coordinates": {
+          "lat": 31.306,
+          "lng": 31.1569,
+          "accuracyMeters": 150,
+          "geohash": "tcqf247",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_418",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/category/%D8%A7%D9%84%D8%AF%D9%84%D8%AA%D8%A7-%D9%82%D8%B7%D8%B9-%D8%BA%D9%8A%D8%A7%D8%B1-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D9%88%D9%83%D9%85%D8%A7%D9%84%D9%8A%D8%A7%D8%AA/124/p11/l%D8%A7",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00419",
+      "tradeName": "الفارس",
+      "legalEntityName": null,
+      "normalizedSector": "الأثاث والأجهزة والأدوات المنزلية",
+      "sectorId": "38a36b",
+      "subCategoryArabic": "أثاث وأجهزة منزلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "El Hamoul",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش المركز",
+        "coordinates": {
+          "lat": 31.3122,
+          "lng": 31.1451,
+          "accuracyMeters": 150,
+          "geohash": "tcs4u13",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_419",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/category/%D9%83%D9%81%D8%B1-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D8%A7%D8%AB%D8%A7%D8%AB-%D9%85%D9%86%D8%B2%D9%84%D9%8A-%D9%88%D9%85%D9%83%D8%AA%D8%A8%D9%8A-%D9%88%D8%A7%D8%AB%D8%A7%D8%AB-%D8%AD%D8%AF%D8%A7%D8%A6%D9%82/234",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00420",
+      "tradeName": "المدينة المنورة",
+      "legalEntityName": null,
+      "normalizedSector": "السوبر ماركت والمواد الغذائية",
+      "sectorId": "329d75",
+      "subCategoryArabic": "سوبر ماركت وبقالة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "El Hamoul",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش المركز",
+        "coordinates": {
+          "lat": 31.3184,
+          "lng": 31.1533,
+          "accuracyMeters": 150,
+          "geohash": "tcvgq2n",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_420",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "http://yellowpages.com.eg/ar/category/%D9%83%D9%81%D8%B1-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D8%B3%D9%88%D8%A8%D8%B1-%D9%85%D8%A7%D8%B1%D9%83%D8%AA/234/p1",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00421",
+      "tradeName": "Dr Amira Fath Allah Pharmacy",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "صيدلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "El Hamoul",
+        "ezbaOrHamlet": null,
+        "streetAddress": "El Bahr St, beside Madyafet El Zaafaran",
+        "coordinates": {
+          "lat": 31.3046,
+          "lng": 31.1415,
+          "accuracyMeters": 150,
+          "geohash": "tc726mj",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0473839299",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_421",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0473839299",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00422",
+      "tradeName": "Dr Bakr Sorour Pharmacy",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "صيدلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "El Hamoul",
+        "ezbaOrHamlet": null,
+        "streetAddress": "Main Station",
+        "coordinates": {
+          "lat": 31.3108,
+          "lng": 31.1497,
+          "accuracyMeters": 150,
+          "geohash": "tct0uu4",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0472807330",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_422",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0472807330",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00423",
+      "tradeName": "Dr Gamila Mokhtar Pharmacy",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "صيدلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "El Hamoul",
+        "ezbaOrHamlet": null,
+        "streetAddress": "Obaida Ibn El Garrah St, in front of El Hamoul Central Hospital",
+        "coordinates": {
+          "lat": 31.317,
+          "lng": 31.1379,
+          "accuracyMeters": 150,
+          "geohash": "tcf92g0",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0473806024",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_423",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0473806024",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00424",
+      "tradeName": "Dr Hossam El Din Pharmacy",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "صيدلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "El Hamoul",
+        "ezbaOrHamlet": null,
+        "streetAddress": "Abou Bakr El Seddik St",
+        "coordinates": {
+          "lat": 31.3032,
+          "lng": 31.1461,
+          "accuracyMeters": 150,
+          "geohash": "tchqe0j",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01004788983",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_424",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01004788983",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00425",
+      "tradeName": "Farrag Pharmacy",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "صيدلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "El Hamoul",
+        "ezbaOrHamlet": null,
+        "streetAddress": "10th Of Ramadan St",
+        "coordinates": {
+          "lat": 31.3094,
+          "lng": 31.1543,
+          "accuracyMeters": 150,
+          "geohash": "tcqnvwf",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0473800335",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_425",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0473800335",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00426",
+      "tradeName": "صيدلية احمد احمد خيرى",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "صيدلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "El Hamoul",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الابعادية",
+        "coordinates": {
+          "lat": 31.3156,
+          "lng": 31.1425,
+          "accuracyMeters": 150,
+          "geohash": "tcex3tb",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_426",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/category/%D8%A7%D9%84%D8%AD%D8%A7%D9%85%D9%88%D9%84-%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A7%D8%AA/3793",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00427",
+      "tradeName": "صيدلية الزهراء",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "صيدلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "El Hamoul",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش ابو بكر الصديق",
+        "coordinates": {
+          "lat": 31.3018,
+          "lng": 31.1507,
+          "accuracyMeters": 150,
+          "geohash": "tcjkefy",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_427",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/category/%D8%A7%D9%84%D8%AD%D8%A7%D9%85%D9%88%D9%84-%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A7%D8%AA/3793",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00428",
+      "tradeName": "صيدلية الشعب",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "صيدلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "El Hamoul",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش العاشر من رمضان",
+        "coordinates": {
+          "lat": 31.308,
+          "lng": 31.1389,
+          "accuracyMeters": 150,
+          "geohash": "tc6tpcu",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_428",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/category/%D8%A7%D9%84%D8%AD%D8%A7%D9%85%D9%88%D9%84-%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A7%D8%AA/3793",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00429",
+      "tradeName": "صيدلية د. ابو بكر سرور",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "صيدلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "El Hamoul",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — الحامول",
+        "coordinates": {
+          "lat": 31.3142,
+          "lng": 31.1471,
+          "accuracyMeters": 150,
+          "geohash": "tcstd29",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_429",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/category/%D8%A7%D9%84%D8%AD%D8%A7%D9%85%D9%88%D9%84-%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A7%D8%AA/3793",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00430",
+      "tradeName": "صيدلية د. اسامة عبد الغفار",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "صيدلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "El Hamoul",
+        "ezbaOrHamlet": null,
+        "streetAddress": "طريق بلطيم",
+        "coordinates": {
+          "lat": 31.3204,
+          "lng": 31.1553,
+          "accuracyMeters": 150,
+          "geohash": "tcymuxw",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_430",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/category/%D8%A7%D9%84%D8%AD%D8%A7%D9%85%D9%88%D9%84-%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A7%D8%AA/3793",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00431",
+      "tradeName": "صيدلية د. اسماء غريب",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "صيدلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "El Hamoul",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش السد العالى",
+        "coordinates": {
+          "lat": 31.3066,
+          "lng": 31.1435,
+          "accuracyMeters": 150,
+          "geohash": "tc7g0ss",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_431",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/category/%D8%A7%D9%84%D8%AD%D8%A7%D9%85%D9%88%D9%84-%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A7%D8%AA/3793",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00432",
+      "tradeName": "صيدلية د. اميرة",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "صيدلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "El Hamoul",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش خالد بن الوليد متفرع من ش العاشر من رمضان",
+        "coordinates": {
+          "lat": 31.3128,
+          "lng": 31.1517,
+          "accuracyMeters": 150,
+          "geohash": "tctee5d",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_432",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/category/%D8%A7%D9%84%D8%AD%D8%A7%D9%85%D9%88%D9%84-%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A7%D8%AA/3793",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00433",
+      "tradeName": "صيدلية د. ايمان ابراهيم الدمنهورى",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "صيدلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "El Hamoul",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش المركز",
+        "coordinates": {
+          "lat": 31.319,
+          "lng": 31.1399,
+          "accuracyMeters": 150,
+          "geohash": "tcfup42",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_433",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/category/%D8%A7%D9%84%D8%AD%D8%A7%D9%85%D9%88%D9%84-%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A7%D8%AA/3793",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00434",
+      "tradeName": "صيدلية د. جميلة مختار",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "صيدلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "El Hamoul",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش ابو عبيدة بن الجراح متفرع من ش العاشر من رمضان",
+        "coordinates": {
+          "lat": 31.3052,
+          "lng": 31.1481,
+          "accuracyMeters": 150,
+          "geohash": "tckc1rm",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_434",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/category/%D8%A7%D9%84%D8%AD%D8%A7%D9%85%D9%88%D9%84-%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A7%D8%AA/3793",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00435",
+      "tradeName": "صيدلية د. حسام الدين",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "صيدلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "El Hamoul",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش ابو بكر الصديق",
+        "coordinates": {
+          "lat": 31.3114,
+          "lng": 31.1563,
+          "accuracyMeters": 150,
+          "geohash": "tcw9ey6",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_435",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/category/%D8%A7%D9%84%D8%AD%D8%A7%D9%85%D9%88%D9%84-%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A7%D8%AA/3793",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00436",
+      "tradeName": "صيدلية د. كمال",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "صيدلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "El Hamoul",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش ابو بكر الصديق",
+        "coordinates": {
+          "lat": 31.3176,
+          "lng": 31.1445,
+          "accuracyMeters": 150,
+          "geohash": "tcgfpv0",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_436",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/category/%D8%A7%D9%84%D8%AD%D8%A7%D9%85%D9%88%D9%84-%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A7%D8%AA/3793",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00437",
+      "tradeName": "صيدلية د. محمد ابراهيم رياض",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "صيدلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "El Hamoul",
+        "ezbaOrHamlet": null,
+        "streetAddress": "24 ش الموقف الجديد",
+        "coordinates": {
+          "lat": 31.3038,
+          "lng": 31.1527,
+          "accuracyMeters": 150,
+          "geohash": "tcjz64q",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_437",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/category/%D8%A7%D9%84%D8%AD%D8%A7%D9%85%D9%88%D9%84-%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A7%D8%AA/3793",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00438",
+      "tradeName": "صيدلية فراج",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "صيدلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "El Hamoul",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش العاشر من رمضان",
+        "coordinates": {
+          "lat": 31.31,
+          "lng": 31.1409,
+          "accuracyMeters": 150,
+          "geohash": "tc7py1h",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_438",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/category/%D8%A7%D9%84%D8%AD%D8%A7%D9%85%D9%88%D9%84-%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A7%D8%AA/3793",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00439",
+      "tradeName": "أركان كافيه",
+      "legalEntityName": null,
+      "normalizedSector": "المطاعم والكافيهات والحلويات",
+      "sectorId": "3799a7",
+      "subCategoryArabic": "كافيه",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "El Hamoul",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — الحامول",
+        "coordinates": {
+          "lat": 31.3162,
+          "lng": 31.1491,
+          "accuracyMeters": 150,
+          "geohash": "tcv0281",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": 4.8,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_439",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: buy.com.eg",
+            "proofDocumentUrl": "https://buy.com.eg/ar/directory/browse/kafr-el-sheikh/el-hamoul/c/restaurants-cafes/cafes",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00440",
+      "tradeName": "مستشفى الحامول المركزى",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "مستشفى ومركز طبي",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "El Hamoul",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش العاشر من رمضان",
+        "coordinates": {
+          "lat": 31.3024,
+          "lng": 31.1573,
+          "accuracyMeters": 150,
+          "geohash": "tcnv6vn",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_440",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/search/%D9%83%D9%81%D8%B1-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%8A-%D8%A8%D8%B1%D8%AC-%D8%A7%D9%84%D8%A8%D8%B1%D9%84%D8%B3-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A/234",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00441",
+      "tradeName": "المصطفى",
+      "legalEntityName": null,
+      "normalizedSector": "المطاعم والكافيهات والحلويات",
+      "sectorId": "3799a7",
+      "subCategoryArabic": "مطعم",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "El Hamoul",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش ابو بكر الصديق",
+        "coordinates": {
+          "lat": 31.3086,
+          "lng": 31.1455,
+          "accuracyMeters": 150,
+          "geohash": "tckjyuh",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_441",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/category/%D8%A7%D9%84%D8%AF%D9%84%D8%AA%D8%A7-%D9%85%D8%B7%D8%A7%D8%B9%D9%85/124/p9/le",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00442",
+      "tradeName": "اولاد الحامول",
+      "legalEntityName": null,
+      "normalizedSector": "المطاعم والكافيهات والحلويات",
+      "sectorId": "3799a7",
+      "subCategoryArabic": "مطعم",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "El Hamoul",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش المركز",
+        "coordinates": {
+          "lat": 31.3148,
+          "lng": 31.1537,
+          "accuracyMeters": 150,
+          "geohash": "tcwn36f",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_442",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز الحامول",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00443",
+      "tradeName": "فرسان المحلة",
+      "legalEntityName": null,
+      "normalizedSector": "المطاعم والكافيهات والحلويات",
+      "sectorId": "3799a7",
+      "subCategoryArabic": "مطعم",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "El Hamoul",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش المركز",
+        "coordinates": {
+          "lat": 31.301,
+          "lng": 31.1419,
+          "accuracyMeters": 150,
+          "geohash": "tc57mrb",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_443",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز الحامول",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00444",
+      "tradeName": "مطعم السروات",
+      "legalEntityName": null,
+      "normalizedSector": "المطاعم والكافيهات والحلويات",
+      "sectorId": "3799a7",
+      "subCategoryArabic": "مطعم",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "El Hamoul",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش العاشر من رمضان",
+        "coordinates": {
+          "lat": 31.3072,
+          "lng": 31.1501,
+          "accuracyMeters": 150,
+          "geohash": "tcm5zwv",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_444",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز الحامول",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00445",
+      "tradeName": "Dr Mohamed Nour El Din El Damanhoury Pharmacy",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "صيدلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "El Mansour",
+        "ezbaOrHamlet": null,
+        "streetAddress": "El Mansour Village",
+        "coordinates": {
+          "lat": 31.3134,
+          "lng": 31.1383,
+          "accuracyMeters": 150,
+          "geohash": "tcds7te",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_445",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز الحامول",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00446",
+      "tradeName": "سنتر فرح - Center Farah",
+      "legalEntityName": null,
+      "normalizedSector": "أخرى",
+      "sectorId": "96afa5",
+      "subCategoryArabic": "Baby & Newborn Clothing",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "El Hamoul",
+        "ezbaOrHamlet": null,
+        "streetAddress": "Start of El Gamea St - opposite Borg El Asala - next to Cottonil",
+        "coordinates": {
+          "lat": 31.3196,
+          "lng": 31.1465,
+          "accuracyMeters": 150,
+          "geohash": "tcukyh8",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01010397800",
+          "type": "mobile",
+          "isVerified": true
+        },
+        {
+          "number": "01009272826",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_446",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01010397800",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_soc_446",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.tiktok.com/@farah_542/photo/7575214371580808456",
+            "proofDocumentUrl": "https://www.tiktok.com/@farah_542/photo/7575214371580808456",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00447",
+      "tradeName": "صالون ابن حليس - رضا حليس الحلاق",
+      "legalEntityName": null,
+      "normalizedSector": "التجميل والعناية الشخصية والرياضة",
+      "sectorId": "2fbbd5",
+      "subCategoryArabic": "Barbershop",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "El Hamoul",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — الحامول",
+        "coordinates": {
+          "lat": 31.3058,
+          "lng": 31.1547,
+          "accuracyMeters": 150,
+          "geohash": "tcq603t",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_soc_447",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.tiktok.com/@radahelesalhalak0/video/769867063260",
+            "proofDocumentUrl": "https://www.tiktok.com/@radahelesalhalak0/video/7698670632602520840",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00448",
+      "tradeName": "سنتر نور السماء الحامول — Nour El-Samaa Center",
+      "legalEntityName": null,
+      "normalizedSector": "أخرى",
+      "sectorId": "96afa5",
+      "subCategoryArabic": "Clothing & furnishings + décor \"تحف\"",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "El Hamoul",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — الحامول",
+        "coordinates": {
+          "lat": 31.312,
+          "lng": 31.1429,
+          "accuracyMeters": 150,
+          "geohash": "tceds2s",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01020196478",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_448",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01020196478",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_soc_448",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/norelsmaa77777/posts/pfbid0bpMx5vMm",
+            "proofDocumentUrl": "https://www.facebook.com/norelsmaa77777/posts/pfbid0bpMx5vMmunocQNavp5ZjxmvGq7cdYgUJEGFauJRvt2VHo1vAU93LqN6XkmmxcZHtl",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00449",
+      "tradeName": "أبناء الريف 2 — livestock seller, Souq El-Hamoul",
+      "legalEntityName": null,
+      "normalizedSector": "العقارات والمقاولات ومواد البناء",
+      "sectorId": "921e55",
+      "subCategoryArabic": "Livestock trading",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "El Hamoul",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — الحامول",
+        "coordinates": {
+          "lat": 31.3182,
+          "lng": 31.1511,
+          "accuracyMeters": 150,
+          "geohash": "tcv6yz3",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_soc_449",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/reel/970232899026915/",
+            "proofDocumentUrl": "https://www.facebook.com/reel/970232899026915/",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00450",
+      "tradeName": "سنتر ريتاج للملابس الجاهزه — Retaj Center",
+      "legalEntityName": null,
+      "normalizedSector": "الملابس والأزياء والمفروشات",
+      "sectorId": "3b6dcc",
+      "subCategoryArabic": "Ready clothing",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "El Hamoul",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — الحامول",
+        "coordinates": {
+          "lat": 31.3044,
+          "lng": 31.1393,
+          "accuracyMeters": 150,
+          "geohash": "tc6b4sx",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01007742522",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_450",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01007742522",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_soc_450",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/retag6666/posts/pfbid0UyANDQYrPiik1",
+            "proofDocumentUrl": "https://www.facebook.com/retag6666/posts/pfbid0UyANDQYrPiik1hoUrqc67NeAwNnDX5xSFw3V7nmiDi7itXhhT7APLtLosZo1KY1Bl",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00451",
+      "tradeName": "سنتر كارمل — Sntar Carmel",
+      "legalEntityName": null,
+      "normalizedSector": "أخرى",
+      "sectorId": "96afa5",
+      "subCategoryArabic": "Retail center (bio",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "El Hamoul",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — الحامول",
+        "coordinates": {
+          "lat": 31.3106,
+          "lng": 31.1475,
+          "accuracyMeters": 150,
+          "geohash": "tcs8t5k",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01004772930",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_451",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01004772930",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_soc_451",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/groups/528187856153570/permalink/13",
+            "proofDocumentUrl": "https://www.facebook.com/groups/528187856153570/permalink/1312303144408700/",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00452",
+      "tradeName": "حاجة حلوة ـ الحامول (Haga Helwa)",
+      "legalEntityName": null,
+      "normalizedSector": "أخرى",
+      "sectorId": "96afa5",
+      "subCategoryArabic": "Sweets & Desserts",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "El Hamoul",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — الحامول",
+        "coordinates": {
+          "lat": 31.3168,
+          "lng": 31.1557,
+          "accuracyMeters": 150,
+          "geohash": "tcy3pd3",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01065619621",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_452",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01065619621",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_soc_452",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.instagram.com/haga.helwa.alhamul/",
+            "proofDocumentUrl": "https://www.instagram.com/haga.helwa.alhamul/",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00453",
+      "tradeName": "قرية ميره لاند الحامول (Mira Land Village)",
+      "legalEntityName": null,
+      "normalizedSector": "أخرى",
+      "sectorId": "96afa5",
+      "subCategoryArabic": "Tourism & Entertainment Venue",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "El Hamoul",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — الحامول",
+        "coordinates": {
+          "lat": 31.303,
+          "lng": 31.1439,
+          "accuracyMeters": 150,
+          "geohash": "tc5y5x2",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_soc_453",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.instagram.com/merland_village/",
+            "proofDocumentUrl": "https://www.instagram.com/merland_village/",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00454",
+      "tradeName": "ملوك الطيران - الماسة للسياحة (El Masa Fly)",
+      "legalEntityName": null,
+      "normalizedSector": "الفنادق والسياحة والضيافة",
+      "sectorId": "c225f3",
+      "subCategoryArabic": "Travel & Airline Ticketing",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "El Hamoul",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع فجر الإسلام - مقابل المستشفى العام، الحامول",
+        "coordinates": {
+          "lat": 31.3092,
+          "lng": 31.1521,
+          "accuracyMeters": 150,
+          "geohash": "tcmwtyj",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_soc_454",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.instagram.com/elmasa_fly/",
+            "proofDocumentUrl": "https://www.instagram.com/elmasa_fly/",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00455",
+      "tradeName": "محل الأسطورة",
+      "legalEntityName": null,
+      "normalizedSector": "الملابس والأزياء والمفروشات",
+      "sectorId": "3b6dcc",
+      "subCategoryArabic": "ملابس",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "El Hamoul",
+        "ezbaOrHamlet": null,
+        "streetAddress": "End of El Gamea St",
+        "coordinates": {
+          "lat": 31.3154,
+          "lng": 31.1403,
+          "accuracyMeters": 150,
+          "geohash": "tcep1v5",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_soc_455",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.tiktok.com/video/7625324769595903239",
+            "proofDocumentUrl": "https://www.tiktok.com/video/7625324769595903239",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00456",
+      "tradeName": "أبناء الريف — Abnaa El-Reef (livestock)",
+      "legalEntityName": null,
+      "normalizedSector": "العقارات والمقاولات ومواد البناء",
+      "sectorId": "921e55",
+      "subCategoryArabic": "Livestock Trading",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "Souq El-Hamoul",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — الحامول",
+        "coordinates": {
+          "lat": 31.3016,
+          "lng": 31.1485,
+          "accuracyMeters": 150,
+          "geohash": "tchuk60",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_soc_456",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/reel/1308501301128110/",
+            "proofDocumentUrl": "https://www.facebook.com/reel/1308501301128110/",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00457",
+      "tradeName": "عطارة وبقالة أولاد سامي حسنين",
+      "legalEntityName": null,
+      "normalizedSector": "السوبر ماركت والمواد الغذائية",
+      "sectorId": "329d75",
+      "subCategoryArabic": "Grocery / Spices",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "Teryan village",
+        "ezbaOrHamlet": null,
+        "streetAddress": "Teryan",
+        "coordinates": {
+          "lat": 31.3078,
+          "lng": 31.1567,
+          "accuracyMeters": 150,
+          "geohash": "tcqsy9j",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_soc_457",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.tiktok.com/@ibrahimhasneen1/video/76134653141053",
+            "proofDocumentUrl": "https://www.tiktok.com/@ibrahimhasneen1/video/7613465314105363720",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00749",
+      "tradeName": "رفيع ابراهيم مصطفي مصطفي",
+      "legalEntityName": "رفيع ابراهيم مصطفي مصطفي",
+      "normalizedSector": "أخرى",
+      "sectorId": "96afa5",
+      "subCategoryArabic": "تصنيع ألبان",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "الأبعادية البحرية",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قريه 18 - البعاديه — قيد ITDA رقم 109167",
+        "coordinates": {
+          "lat": 31.336517,
+          "lng": 31.122499,
+          "accuracyMeters": 150,
+          "geohash": "tdx5gp9",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "109167",
+        "officeLocation": "مكتب سجل تجاري الحامول",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_749",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 109167 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://itda.gov.eg/crm/909/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00750",
+      "tradeName": "داعى عبدالفتاح العشرى العشرى",
+      "legalEntityName": "داعى عبدالفتاح العشرى العشرى",
+      "normalizedSector": "أخرى",
+      "sectorId": "96afa5",
+      "subCategoryArabic": "خلط وتعبئة منظفات صناعية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "الأبعادية البحرية",
+        "ezbaOrHamlet": null,
+        "streetAddress": "البعاديه — قيد ITDA رقم 109199",
+        "coordinates": {
+          "lat": 31.337877,
+          "lng": 31.124339,
+          "accuracyMeters": 150,
+          "geohash": "tdxtb5j",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "109199",
+        "officeLocation": "مكتب سجل تجاري الحامول",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_750",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 109199 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://itda.gov.eg/crm/909/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00751",
+      "tradeName": "محمود مصطفي مصطفي حسن",
+      "legalEntityName": "محمود مصطفي مصطفي حسن",
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "معمل ألبان",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "الأبعادية البحرية",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قريه 18 - البعاديه — قيد ITDA رقم 109203",
+        "coordinates": {
+          "lat": 31.339237,
+          "lng": 31.126179,
+          "accuracyMeters": 150,
+          "geohash": "tdxztq8",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "109203",
+        "officeLocation": "مكتب سجل تجاري الحامول",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_751",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 109203 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://itda.gov.eg/crm/909/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00752",
+      "tradeName": "صيدلية د. ابو بكر سرور",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "صيدلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "البنا",
+        "ezbaOrHamlet": null,
+        "streetAddress": "طريق بلطيم - قرية البنا",
+        "coordinates": {
+          "lat": 31.314556,
+          "lng": 31.114714,
+          "accuracyMeters": 150,
+          "geohash": "t9tq585",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0473808330",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_752",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0473808330",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00753",
+      "tradeName": "حيات محمد حسن احمد",
+      "legalEntityName": "حيات محمد حسن احمد",
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "معمل ألبان",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "البنا",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قيد ITDA رقم 104652 - الطيبة",
+        "coordinates": {
+          "lat": 31.315916,
+          "lng": 31.116554,
+          "accuracyMeters": 150,
+          "geohash": "t9tzbew",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "104652",
+        "officeLocation": "مكتب سجل تجاري الحامول",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_753",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 104652 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://itda.gov.eg/crm/877/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00754",
+      "tradeName": "محمد على ابراهيم عبدالفتاح",
+      "legalEntityName": "محمد على ابراهيم عبدالفتاح",
+      "normalizedSector": "العقارات والمقاولات ومواد البناء",
+      "sectorId": "921e55",
+      "subCategoryArabic": "مكتب مقاولات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "البنا",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قيد ITDA رقم 98073",
+        "coordinates": {
+          "lat": 31.309276,
+          "lng": 31.110394,
+          "accuracyMeters": 150,
+          "geohash": "t9kqucd",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "98073",
+        "officeLocation": "مكتب سجل تجاري الحامول",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_754",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 98073 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://itda.gov.eg/crm/851/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00755",
+      "tradeName": "حاتم محمد عبدالفتاح عبدالنبى",
+      "legalEntityName": "حاتم محمد عبدالفتاح عبدالنبى",
+      "normalizedSector": "الملابس والأزياء والمفروشات",
+      "sectorId": "3b6dcc",
+      "subCategoryArabic": "ملابس جاهزة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "البنا",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قيد ITDA رقم 99456 - قرية الخد",
+        "coordinates": {
+          "lat": 31.310636,
+          "lng": 31.112234,
+          "accuracyMeters": 150,
+          "geohash": "t9sb9uv",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "99456",
+        "officeLocation": "مكتب سجل تجاري الحامول",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_755",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 99456 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://itda.gov.eg/crm/877/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00756",
+      "tradeName": "شركة الدلتا للسكر",
+      "legalEntityName": null,
+      "normalizedSector": "أخرى",
+      "sectorId": "96afa5",
+      "subCategoryArabic": "أخرى",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "التفتيش",
+        "ezbaOrHamlet": null,
+        "streetAddress": "منطقة الزاوية",
+        "coordinates": {
+          "lat": 31.325584,
+          "lng": 31.108224,
+          "accuracyMeters": 150,
+          "geohash": "td5vj65",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0473760369",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_756",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0473760369",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00757",
+      "tradeName": "البنك الأهلي",
+      "legalEntityName": null,
+      "normalizedSector": "الخدمات المالية والبنوك والصرافة",
+      "sectorId": "55bb42",
+      "subCategoryArabic": "بنك وصرافة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "الحامول",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع ابن القيم",
+        "coordinates": {
+          "lat": 31.291991,
+          "lng": 31.170665,
+          "accuracyMeters": 150,
+          "geohash": "w09z4nm",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_757",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز الحامول",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00758",
+      "tradeName": "الطيار لتجارة المتوسيكلات",
+      "legalEntityName": null,
+      "normalizedSector": "السيارات وقطع الغيار والصيانة",
+      "sectorId": "ef06ab",
+      "subCategoryArabic": "سيارات وورش وقطع غيار",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "الحامول",
+        "ezbaOrHamlet": null,
+        "streetAddress": "كوبري 10",
+        "coordinates": {
+          "lat": 31.293351,
+          "lng": 31.164505,
+          "accuracyMeters": 150,
+          "geohash": "w0b3n3c",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01006065602",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_758",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01006065602",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_soc_758",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.tiktok.com/@m2ohamedgoma2a/video/764010040158439",
+            "proofDocumentUrl": "https://www.tiktok.com/@m2ohamedgoma2a/video/7640100401584393479?_r=1&_d=secCgYIASAHKAESPgo8AkoYNtbDGeiU%2BTGluXP1P3r4fLBVUOQPhdIm%2FnWP7gZRWqxBzscSIu1bWJVOncsUKE3oxJIxFmVsAXpbGgA%3D&_svg=1&biz_cover_on=1&checksum=9595676116cb776ac87fb56237fea9d333e13ad3a8b8fedf6816a6d12e518417&item_author_type=2&link_reflow_",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00759",
+      "tradeName": "معرض أبو عمار لتجارة السيارات",
+      "legalEntityName": null,
+      "normalizedSector": "السيارات وقطع الغيار والصيانة",
+      "sectorId": "ef06ab",
+      "subCategoryArabic": "سيارات وورش وقطع غيار",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "الحامول",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — الحامول",
+        "coordinates": {
+          "lat": 31.294711,
+          "lng": 31.166345,
+          "accuracyMeters": 150,
+          "geohash": "w0bfgmh",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_759",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز الحامول",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00760",
+      "tradeName": "صيدلية أبوبكر سرور",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "صيدلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "الحامول",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع جمال عبد الناصر أمام الموقف الكبير",
+        "coordinates": {
+          "lat": 31.288071,
+          "lng": 31.168185,
+          "accuracyMeters": 150,
+          "geohash": "w093b7p",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0473807330",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": 4.2,
+        "reviewCount": 13,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_760",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0473807330",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00761",
+      "tradeName": "صيدلية الحسيني",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "صيدلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "الحامول",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — الحامول",
+        "coordinates": {
+          "lat": 31.289431,
+          "lng": 31.170025,
+          "accuracyMeters": 150,
+          "geohash": "w09etwe",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": 4.9,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_761",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: buy.com.eg",
+            "proofDocumentUrl": "https://buy.com.eg/ar/directory/browse/kafr-el-sheikh/el-hamoul/c/general-pharmacies",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00762",
+      "tradeName": "صيدليه د.محمد نورالدين الدمنهورى",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "صيدلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "الحامول",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — الحامول",
+        "coordinates": {
+          "lat": 31.290791,
+          "lng": 31.163865,
+          "accuracyMeters": 150,
+          "geohash": "w08m99z",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_762",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز الحامول",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00763",
+      "tradeName": "عيادة د. أسماء أمين",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "عيادة ومعمل تحاليل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "الحامول",
+        "ezbaOrHamlet": null,
+        "streetAddress": "خلف البنك الاهلي شارع ابن القيم امام الادارة التعليمية",
+        "coordinates": {
+          "lat": 31.292151,
+          "lng": 31.165705,
+          "accuracyMeters": 150,
+          "geohash": "w08xqv6",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_763",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز الحامول",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00764",
+      "tradeName": "عيادة د. محمد الكيلاني",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "عيادة ومعمل تحاليل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "الحامول",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع 10 رمضان برج غانم منصور الدور الرابع",
+        "coordinates": {
+          "lat": 31.293511,
+          "lng": 31.167545,
+          "accuracyMeters": 150,
+          "geohash": "w0c17by",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01097469409",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_764",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01097469409",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00765",
+      "tradeName": "مركز الدكتور هيثم محمد عبدالحميد للجلدية والليزر والتجميل",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "عيادة ومعمل تحاليل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "الحامول",
+        "ezbaOrHamlet": null,
+        "streetAddress": "برج الأطباء اول شارع المركز بجوار مسجد ابو العزايم",
+        "coordinates": {
+          "lat": 31.294871,
+          "lng": 31.169385,
+          "accuracyMeters": 150,
+          "geohash": "w0ce1h1",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01019596609",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_765",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01019596609",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00766",
+      "tradeName": "معمل الحياة للتحاليل الطبية",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "عيادة ومعمل تحاليل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "الحامول",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع جمال عبد الناصر أمام الموقف الكبير أعلى صيدلية أبوبكر سرور",
+        "coordinates": {
+          "lat": 31.288231,
+          "lng": 31.171225,
+          "accuracyMeters": 150,
+          "geohash": "w09fn4h",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01005089751",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_766",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01005089751",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00767",
+      "tradeName": "أركان كافيه",
+      "legalEntityName": null,
+      "normalizedSector": "المطاعم والكافيهات والحلويات",
+      "sectorId": "3799a7",
+      "subCategoryArabic": "كافيه",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "الحامول",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — الحامول",
+        "coordinates": {
+          "lat": 31.289591,
+          "lng": 31.165065,
+          "accuracyMeters": 150,
+          "geohash": "w08efm2",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": 4.8,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_767",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: buy.com.eg",
+            "proofDocumentUrl": "https://buy.com.eg/ar/directory/browse/kafr-el-sheikh/el-hamoul/c/restaurants-cafes/cafes",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00768",
+      "tradeName": "سنتر فرح",
+      "legalEntityName": null,
+      "normalizedSector": "الملابس والأزياء والمفروشات",
+      "sectorId": "3b6dcc",
+      "subCategoryArabic": "ملابس",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "الحامول",
+        "ezbaOrHamlet": null,
+        "streetAddress": "أول شارع الجامع مقابل برج الاصاله بجوار قطونيل",
+        "coordinates": {
+          "lat": 31.290951,
+          "lng": 31.166905,
+          "accuracyMeters": 150,
+          "geohash": "w08vz2u",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01010397800",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_768",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01010397800",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_soc_768",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.tiktok.com/@farah_542/photo/7575214371580808456",
+            "proofDocumentUrl": "https://www.tiktok.com/@farah_542/photo/7575214371580808456?_r=1&_d=secCgYIASAHKAESPgo8D0cjVIevHBUnbbEgTKrtC8MpgEQs1Xghg9p3U1jAwa8hF6jY7xg03IbQEryeR1qZiS9cnXIOkj8mOWIYGgA%3D&_svg=1&checksum=cc9d43a2e42b5efa5c2d89e06b61033a5bbb678bd4dae4fa1fb1a094faf358a7&link_reflow_popup_iteration_sharer=%7B%22click_empty_",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00769",
+      "tradeName": "قطونيل",
+      "legalEntityName": null,
+      "normalizedSector": "الملابس والأزياء والمفروشات",
+      "sectorId": "3b6dcc",
+      "subCategoryArabic": "ملابس",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "الحامول",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع الجامع",
+        "coordinates": {
+          "lat": 31.292311,
+          "lng": 31.168745,
+          "accuracyMeters": 150,
+          "geohash": "w09rskr",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_soc_769",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.tiktok.com/@farah_542/photo/7575214371580808456",
+            "proofDocumentUrl": "https://www.tiktok.com/@farah_542/photo/7575214371580808456?_r=1&_d=secCgYIASAHKAESPgo8D0cjVIevHBUnbbEgTKrtC8MpgEQs1Xghg9p3U1jAwa8hF6jY7xg03IbQEryeR1qZiS9cnXIOkj8mOWIYGgA%3D&_svg=1&checksum=cc9d43a2e42b5efa5c2d89e06b61033a5bbb678bd4dae4fa1fb1a094faf358a7&link_reflow_popup_iteration_sharer=%7B%22click_empty_",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00770",
+      "tradeName": "محل الاسطوره",
+      "legalEntityName": null,
+      "normalizedSector": "الملابس والأزياء والمفروشات",
+      "sectorId": "3b6dcc",
+      "subCategoryArabic": "ملابس",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "الحامول",
+        "ezbaOrHamlet": null,
+        "streetAddress": "اخر شارع الجامع",
+        "coordinates": {
+          "lat": 31.293671,
+          "lng": 31.170585,
+          "accuracyMeters": 150,
+          "geohash": "w0cc3xd",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_soc_770",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.tiktok.com/@/video/7625324769595903239",
+            "proofDocumentUrl": "https://www.tiktok.com/@/video/7625324769595903239?_r=1&_d=secCgYIASAHKAESLgosCsP4o4R9YTul5kAtT9%2BE8imfu69AEZlFjhq3GZfgNo2KWkoTFKJ6TdzgcOIaAA%3D%3D&_svg=1&checksum=25537dfc3d13e4c7009fec5e73bf62a6545f4dd4ccea24d196f4f85b1b195824&item_author_type=2&link_reflow_popup_iteration_sharer=%7B%22click_empty_to_play%22%3A1%2C%22dynamic_cover%22%3A1%2C%22follow_to_play_duration%22%3A-1.0%2C%22profile_clickable%22%3A1%7D&preview_pb=0&reflow_page_type=1&reflow_sign_scene=1&rgssign=2.1.JH95RoTC26dmHU6HTj0Bkw&sec_user_id=MS4wLjABAAAAW31eYcx6JCaCSfQRxEkrLjfcArdFuUtU8MqOumHOF_sM8mRhBEOPAS8Vj3opRNA3&share_app_id=1233&share_item_id=7625324769595903239&share_link_id=cc926e69-ce45-4768-a1dc-ca174c62949a&share_region=EG&share_scene=2&sharer_language=en&social_share_type=0&source=h5_m&timestamp=1775414499&u_code=dlb4ij2ehi71h5&ug_btm=b2001&ugbiz_name=MAIN&user_id=7023360349281731589&utm_campaign=client_share&utm_medium=android&utm_source=facebook",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00771",
+      "tradeName": "محل العمده",
+      "legalEntityName": null,
+      "normalizedSector": "الملابس والأزياء والمفروشات",
+      "sectorId": "3b6dcc",
+      "subCategoryArabic": "ملابس",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "الحامول",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — الحامول",
+        "coordinates": {
+          "lat": 31.295031,
+          "lng": 31.164425,
+          "accuracyMeters": 150,
+          "geohash": "w0b7men",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01099023010",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_771",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01099023010",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_soc_771",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.tiktok.com/@shadyemad0/video/7636464766269115656",
+            "proofDocumentUrl": "https://www.tiktok.com/@shadyemad0/video/7636464766269115656?_r=1&_d=secCgYIASAHKAESPgo8DIvQIuhFYB%2BW%2Bq1Y%2F%2Bf9qeDyvIRej7qlH1IGPLWQtd6U%2BjwQiPzO%2F2Alm5A%2FPrFQLdubvyHanPjZSKdKGgA%3D&_svg=1&biz_cover_on=1&checksum=5a23295ca1805ffdcfadbcec8df2499c02630c801d9ad3853ef92c8c0294b91b&item_author_type=2&link_reflo",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00772",
+      "tradeName": "عميره للكمبيوتر",
+      "legalEntityName": null,
+      "normalizedSector": "الموبايلات والإلكترونيات والاتصالات",
+      "sectorId": "ffde49",
+      "subCategoryArabic": "موبايلات وإلكترونيات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "الحامول",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — الحامول",
+        "coordinates": {
+          "lat": 31.288391,
+          "lng": 31.166265,
+          "accuracyMeters": 150,
+          "geohash": "w08f6c4",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_772",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز الحامول",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00773",
+      "tradeName": "رمضان مصطفى عبدالنبى رمضان الدموهى",
+      "legalEntityName": "رمضان مصطفى عبدالنبى رمضان الدموهى",
+      "normalizedSector": "أخرى",
+      "sectorId": "96afa5",
+      "subCategoryArabic": "أدوات منزلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "الزعفران",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش البحر — قيد ITDA رقم 102691",
+        "coordinates": {
+          "lat": 31.327657,
+          "lng": 31.177197,
+          "accuracyMeters": 150,
+          "geohash": "w45rbsw",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "102691",
+        "officeLocation": "مكتب سجل تجاري الحامول",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_773",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 102691 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://www.itda.gov.eg/CRM/867/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00774",
+      "tradeName": "منى نشات ابوالفتوح حامد شادى",
+      "legalEntityName": "منى نشات ابوالفتوح حامد شادى",
+      "normalizedSector": "السوبر ماركت والمواد الغذائية",
+      "sectorId": "329d75",
+      "subCategoryArabic": "سوبر ماركت وبقالة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "الزعفران",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قيد ITDA رقم 101873",
+        "coordinates": {
+          "lat": 31.329017,
+          "lng": 31.179037,
+          "accuracyMeters": 150,
+          "geohash": "w479vb1",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "101873",
+        "officeLocation": "مكتب سجل تجاري الحامول",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_774",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 101873 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://www.itda.gov.eg/CRM/863/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00775",
+      "tradeName": "دنيا شحاته السيد صالح عبدالوهاب",
+      "legalEntityName": "دنيا شحاته السيد صالح عبدالوهاب",
+      "normalizedSector": "العقارات والمقاولات ومواد البناء",
+      "sectorId": "921e55",
+      "subCategoryArabic": "مقاولات عامة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "الزعفران",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ع.صالح — قيد ITDA رقم 109166",
+        "coordinates": {
+          "lat": 31.330377,
+          "lng": 31.172877,
+          "accuracyMeters": 150,
+          "geohash": "w4679gm",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "109166",
+        "officeLocation": "مكتب سجل تجاري الحامول",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_775",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 109166 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://itda.gov.eg/crm/909/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00776",
+      "tradeName": "فتحيه عصام فؤاد محمد ابراهيم",
+      "legalEntityName": "فتحيه عصام فؤاد محمد ابراهيم",
+      "normalizedSector": "الورش والمصانع والصناعات الحرفية",
+      "sectorId": "b9380d",
+      "subCategoryArabic": "ورش ومصانع",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "الزعفران",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قيد ITDA رقم 101863",
+        "coordinates": {
+          "lat": 31.331737,
+          "lng": 31.174717,
+          "accuracyMeters": 150,
+          "geohash": "w46trnb",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "101863",
+        "officeLocation": "مكتب سجل تجاري الحامول",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_776",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 101863 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://www.itda.gov.eg/CRM/863/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00777",
+      "tradeName": "شحاته محمد عبدالقادر محمد",
+      "legalEntityName": "شحاته محمد عبدالقادر محمد",
+      "normalizedSector": "أخرى",
+      "sectorId": "96afa5",
+      "subCategoryArabic": "تصنيع فحم نباتي",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "السحايات",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قيد ITDA رقم 109206",
+        "coordinates": {
+          "lat": 31.348413,
+          "lng": 31.162068,
+          "accuracyMeters": 150,
+          "geohash": "tgpuhzm",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "109206",
+        "officeLocation": "مكتب سجل تجاري الحامول",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_777",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 109206 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://itda.gov.eg/crm/909/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00778",
+      "tradeName": "محمد كامل محمود فوده وشريكه",
+      "legalEntityName": "محمد كامل محمود فوده وشريكه",
+      "normalizedSector": "العقارات والمقاولات ومواد البناء",
+      "sectorId": "921e55",
+      "subCategoryArabic": "مقاولات عامة وتوريدات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "السحايات",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قيد ITDA رقم 108686 - ابيس",
+        "coordinates": {
+          "lat": 31.341773,
+          "lng": 31.163908,
+          "accuracyMeters": 150,
+          "geohash": "w4b74j2",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "108686",
+        "officeLocation": "مكتب سجل تجاري الحامول",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_778",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 108686 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://itda.gov.eg/crm/906/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00779",
+      "tradeName": "يوسف احمد ابراهيم محمد سليمان",
+      "legalEntityName": "يوسف احمد ابراهيم محمد سليمان",
+      "normalizedSector": "أخرى",
+      "sectorId": "96afa5",
+      "subCategoryArabic": "تصنيع مواد غذائية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "الكفر الشرقي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قريه القليعه — قيد ITDA رقم 102674",
+        "coordinates": {
+          "lat": 31.299608,
+          "lng": 31.190514,
+          "accuracyMeters": 150,
+          "geohash": "w1n1xe1",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "102674",
+        "officeLocation": "مكتب سجل تجاري الحامول",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_779",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 102674 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://www.itda.gov.eg/CRM/867/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00780",
+      "tradeName": "صيدلية د. بكر سرور",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "صيدلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "الكفر الشرقي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الكفر الشرقي، مركز الحامول",
+        "coordinates": {
+          "lat": 31.309199,
+          "lng": 31.150181,
+          "accuracyMeters": 10,
+          "geohash": "tcmq8np",
+          "source": "gps_field"
+        }
+      },
+      "phones": [
+        {
+          "number": "0472807330",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_gps_780",
+            "proofType": "gps_field_survey",
+            "proofValue": "إحداثيات رصد ميداني مؤكدة: 31.309199, 31.150181",
+            "proofDocumentUrl": "https://www.google.com/maps/search/?api=1&query=31.3091986,31.1501813",
+            "verifiedAt": "2026-09-01T12:00:00Z",
+            "verifiedBy": "KFS Geospatial Field Survey"
+          },
+          {
+            "proofId": "prf_tel_780",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0472807330",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00781",
+      "tradeName": "ندى محمد عبدالعظيم حامد السيد جعفر",
+      "legalEntityName": "ندى محمد عبدالعظيم حامد السيد جعفر",
+      "normalizedSector": "المطاعم والكافيهات والحلويات",
+      "sectorId": "3799a7",
+      "subCategoryArabic": "مخبز",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "الكفر الشرقي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قيد ITDA رقم 109242",
+        "coordinates": {
+          "lat": 31.302328,
+          "lng": 31.186194,
+          "accuracyMeters": 150,
+          "geohash": "w1jm2cc",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "109242",
+        "officeLocation": "مكتب سجل تجاري الحامول",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_781",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 109242 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://itda.gov.eg/crm/909/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00782",
+      "tradeName": "مؤسسة الحاج هشام أبو دومه للمفروشات",
+      "legalEntityName": null,
+      "normalizedSector": "الأثاث والأجهزة والأدوات المنزلية",
+      "sectorId": "38a36b",
+      "subCategoryArabic": "أثاث وأجهزة منزلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "غرب تيرة",
+        "ezbaOrHamlet": null,
+        "streetAddress": "62 الجدية",
+        "coordinates": {
+          "lat": 31.280459,
+          "lng": 31.141852,
+          "accuracyMeters": 150,
+          "geohash": "tb5rkyt",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01062666070",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_782",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01062666070",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_soc_782",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.tiktok.com/@user7818513656548/video/754165863495",
+            "proofDocumentUrl": "https://www.tiktok.com/@user7818513656548/video/7541658634950855944?_r=1&_d=secCgYIASAHKAESPgo8Bb9OtgSj%2FY7UE%2Fwz0DHwActCG%2Bg%2BlN2xxu22WkajJS7Y9Z5MyEqFmv%2Bqms%2Fsxli%2F3iDFBYexBvQ3qOJsGgA%3D&_svg=1&checksum=6531744a5d871f16f4e998894ed9b1f4e6bba954f9e950914feaeb319496c204&link_reflow_popup_iteration_sharer=%7B%25",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00783",
+      "tradeName": "سامى عبدا عبدالمطلب غازى",
+      "legalEntityName": "سامى عبدا عبدالمطلب غازى",
+      "normalizedSector": "العقارات والمقاولات ومواد البناء",
+      "sectorId": "921e55",
+      "subCategoryArabic": "مقاولات عامة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "غرب تيرة",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قيد ITDA رقم 109163 قرية غرب تيرة",
+        "coordinates": {
+          "lat": 31.281819,
+          "lng": 31.143692,
+          "accuracyMeters": 150,
+          "geohash": "tb7c61b",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "109163",
+        "officeLocation": "مكتب سجل تجاري الحامول",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_783",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 109163 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://itda.gov.eg/crm/909/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00784",
+      "tradeName": "عادل فتحى عبدالله عبدالعال",
+      "legalEntityName": "عادل فتحى عبدالله عبدالعال",
+      "normalizedSector": "العقارات والمقاولات ومواد البناء",
+      "sectorId": "921e55",
+      "subCategoryArabic": "مكتب استيراد وتصدير ومقاولات عامة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "غرب تيرة",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قيد ITDA رقم 109161 ش الزهور غرب تيره",
+        "coordinates": {
+          "lat": 31.275179,
+          "lng": 31.137532,
+          "accuracyMeters": 150,
+          "geohash": "tb42npu",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "109161",
+        "officeLocation": "مكتب سجل تجاري الحامول",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_784",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 109161 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://itda.gov.eg/crm/909/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00785",
+      "tradeName": "فر محمد عشري ابراهيم",
+      "legalEntityName": "فر محمد عشري ابراهيم",
+      "normalizedSector": "الورش والمصانع والصناعات الحرفية",
+      "sectorId": "b9380d",
+      "subCategoryArabic": "ورشة تصنيع مراتب فيبر",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "غرب تيرة",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قيد ITDA رقم 108665 غرب تيره",
+        "coordinates": {
+          "lat": 31.276539,
+          "lng": 31.139372,
+          "accuracyMeters": 150,
+          "geohash": "tb4f55p",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "108665",
+        "officeLocation": "مكتب سجل تجاري الحامول",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_785",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 108665 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://itda.gov.eg/crm/906/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00786",
+      "tradeName": "أحمد غالي أحمد المغازي",
+      "legalEntityName": "أحمد غالي أحمد المغازي",
+      "normalizedSector": "الزراعة والأعلاف والثروة الحيوانية",
+      "sectorId": "7543dc",
+      "subCategoryArabic": "مستلزمات زراعية وأعلاف",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "كوم الحجر",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ع الخوجات — قيد ITDA رقم 79504 (فرع)",
+        "coordinates": {
+          "lat": 31.275579,
+          "lng": 31.164625,
+          "accuracyMeters": 150,
+          "geohash": "w002z1k",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "79504",
+        "officeLocation": "مكتب سجل تجاري الحامول",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_786",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 79504 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://itda.gov.eg/crm/909/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00787",
+      "tradeName": "محمد يوسف المتولى الطنطاوى",
+      "legalEntityName": "محمد يوسف المتولى الطنطاوى",
+      "normalizedSector": "الورش والمصانع والصناعات الحرفية",
+      "sectorId": "b9380d",
+      "subCategoryArabic": "ورش ومصانع",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "كوم الحجر",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قيد ITDA رقم 109231",
+        "coordinates": {
+          "lat": 31.276939,
+          "lng": 31.166465,
+          "accuracyMeters": 150,
+          "geohash": "w00fshx",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "109231",
+        "officeLocation": "مكتب سجل تجاري الحامول",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_787",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 109231 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://itda.gov.eg/crm/909/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03591",
+      "tradeName": "مكتب بريد الحرية 61",
+      "legalEntityName": null,
+      "normalizedSector": "الخدمات المالية والبنوك والصرافة",
+      "sectorId": "55bb42",
+      "subCategoryArabic": "بريد وخدمات مالية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "الحرية 61",
+        "ezbaOrHamlet": null,
+        "streetAddress": "القرية 61 الحرية مركز الحامول",
+        "coordinates": {
+          "lat": 31.292479,
+          "lng": 31.111865,
+          "accuracyMeters": 150,
+          "geohash": "t8sxz79",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0473809911",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3591",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0473809911",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03592",
+      "tradeName": "جمعية الحرية 61 الزراعية",
+      "legalEntityName": null,
+      "normalizedSector": "الزراعة والأعلاف والثروة الحيوانية",
+      "sectorId": "7543dc",
+      "subCategoryArabic": "خدمات زراعية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الحامول",
+        "markazId": "el-hamool",
+        "cityOrLocalUnit": "مدينة الحامول",
+        "villageOrShyakha": "الحرية 61",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قرية الحرية 61",
+        "coordinates": {
+          "lat": 31.293839,
+          "lng": 31.113705,
+          "accuracyMeters": 150,
+          "geohash": "t8v1srj",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0473809922",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3592",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0473809922",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    }
+  ]
+}
