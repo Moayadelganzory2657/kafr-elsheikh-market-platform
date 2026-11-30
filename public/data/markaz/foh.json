@@ -2,8 +2,8 @@
   "markazId": "foh",
   "markazName": "فوه",
   "administrativeType": "rural_markaz",
-  "totalEntities": 57,
-  "generatedAt": "2026-11-30T03:37:45.634711Z",
+  "totalEntities": 86,
+  "generatedAt": "2026-11-30T09:43:21.280343Z",
   "entities": [
     {
       "id": "kfs_biz_00478",
@@ -2934,6 +2934,1527 @@
             "proofId": "prf_tel_3560",
             "proofType": "phone_telecom_verified",
             "proofValue": "هاتف تواصل موثق: 15654",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03717",
+      "tradeName": "الجمعية التعاونية الإنتاجية لعمال الكليم وأصحاب الأنوال بفوه",
+      "legalEntityName": null,
+      "normalizedSector": "الورش والمصانع والصناعات الحرفية",
+      "sectorId": "b9380d",
+      "subCategoryArabic": "الورش والمصانع والصناعات الحرفية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "فوه",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع الحرفيين ونوال النسيج - بندر فوه",
+        "coordinates": {
+          "lat": 31.187268,
+          "lng": 30.570217,
+          "accuracyMeters": 150,
+          "geohash": "3uk0hyu",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3717",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز فوه",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03718",
+      "tradeName": "ورشة مصطفى البهواشي لصناعة السجاد والكليم اليدوي",
+      "legalEntityName": null,
+      "normalizedSector": "الورش والمصانع والصناعات الحرفية",
+      "sectorId": "b9380d",
+      "subCategoryArabic": "الورش والمصانع والصناعات الحرفية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "فوه",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع الفتح والميدان الأثري - بجوار وكالة ماجور التاريخية",
+        "coordinates": {
+          "lat": 31.188628,
+          "lng": 30.572057,
+          "accuracyMeters": 150,
+          "geohash": "3ukd1fr",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3718",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز فوه",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03719",
+      "tradeName": "ورشة عم سيد حوطل للسجاد والجوبلان التراثي بفوه",
+      "legalEntityName": null,
+      "normalizedSector": "الورش والمصانع والصناعات الحرفية",
+      "sectorId": "b9380d",
+      "subCategoryArabic": "الورش والمصانع والصناعات الحرفية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "فوه",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع داير الناحية - بندر فوه القديم",
+        "coordinates": {
+          "lat": 31.181988,
+          "lng": 30.565897,
+          "accuracyMeters": 150,
+          "geohash": "3u51n05",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3719",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز فوه",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03720",
+      "tradeName": "المفرخ السمكي الصناعي الحكومي بفوه",
+      "legalEntityName": null,
+      "normalizedSector": "الأسماك والاستزراع السمكي",
+      "sectorId": "3d407d",
+      "subCategoryArabic": "الأسماك والاستزراع السمكي",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "سنديون",
+        "ezbaOrHamlet": null,
+        "streetAddress": "طريق فوه - سنديون الزراعي على فرع رشيد",
+        "coordinates": {
+          "lat": 31.229044,
+          "lng": 30.527832,
+          "accuracyMeters": 150,
+          "geohash": "3w49qbn",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3720",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز فوه",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03779",
+      "tradeName": "صيدلية د صلاح الدسوقى",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "الصيدليات والأدوية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "مدينة فوه",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش الفتح",
+        "coordinates": {
+          "lat": 31.1972,
+          "lng": 30.559,
+          "accuracyMeters": 150,
+          "geohash": "3u9tubz",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0472978509",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3779",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0472978509",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03780",
+      "tradeName": "صيدلية دعاء الدمنهورى الجديدة",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "الصيدليات والأدوية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "عزبة عمرو",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — فوه",
+        "coordinates": {
+          "lat": 31.2034,
+          "lng": 30.5472,
+          "accuracyMeters": 150,
+          "geohash": "3szn0zt",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0472717804",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3780",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0472717804",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03781",
+      "tradeName": "صيدلية محمد راغب",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "الصيدليات والأدوية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "مدينة فوه",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش جمال عبد الناصر, امام حديقة العائلات",
+        "coordinates": {
+          "lat": 31.2096,
+          "lng": 30.5554,
+          "accuracyMeters": 150,
+          "geohash": "3v0yeqd",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0472979211",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3781",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0472979211",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03782",
+      "tradeName": "صيدلية محمد شيحة",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "الصيدليات والأدوية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "مدينة فوه",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش الفتح",
+        "coordinates": {
+          "lat": 31.1958,
+          "lng": 30.5436,
+          "accuracyMeters": 150,
+          "geohash": "3sw5z78",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0472972121",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3782",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0472972121",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03783",
+      "tradeName": "عيادة فوه الشاملة",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "مدينة فوه",
+        "ezbaOrHamlet": null,
+        "streetAddress": "طريق مطوبس, بجوار مستشفى التأمين الصحى",
+        "coordinates": {
+          "lat": 31.202,
+          "lng": 30.5518,
+          "accuracyMeters": 150,
+          "geohash": "3ubh3dw",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0472980994",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3783",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0472980994",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03784",
+      "tradeName": "مركز المبرة",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "مدينة فوه",
+        "ezbaOrHamlet": null,
+        "streetAddress": "خلف نادى النصر",
+        "coordinates": {
+          "lat": 31.2082,
+          "lng": 30.54,
+          "accuracyMeters": 150,
+          "geohash": "3tjkv9k",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0472976007",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3784",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0472976007",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03785",
+      "tradeName": "مركز الفتح للعلاج الطبيعى",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "مدينة فوه",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش الفتح",
+        "coordinates": {
+          "lat": 31.1944,
+          "lng": 30.5482,
+          "accuracyMeters": 150,
+          "geohash": "3sx3bn9",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01008215082",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3785",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01008215082",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03786",
+      "tradeName": "مركز د سعد الطراوى",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "مدينة فوه",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش الصفا متفرع من ش الفتح",
+        "coordinates": {
+          "lat": 31.2006,
+          "lng": 30.5564,
+          "accuracyMeters": 150,
+          "geohash": "3uc46mq",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01001833586",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3786",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01001833586",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03787",
+      "tradeName": "د عادل جمال خضير",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "مدينة فوه",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش سوق المدينة",
+        "coordinates": {
+          "lat": 31.2068,
+          "lng": 30.5446,
+          "accuracyMeters": 150,
+          "geohash": "3tn6ykk",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0472982360",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3787",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0472982360",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03788",
+      "tradeName": "د حسن محمد محمد عروس",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "مدينة فوه",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش السوق الجديد",
+        "coordinates": {
+          "lat": 31.213,
+          "lng": 30.5528,
+          "accuracyMeters": 150,
+          "geohash": "3v272g4",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0472977666",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3788",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0472977666",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03789",
+      "tradeName": "د احمد السرساوى",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "سد خميس",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — فوه",
+        "coordinates": {
+          "lat": 31.1992,
+          "lng": 30.541,
+          "accuracyMeters": 150,
+          "geohash": "3sv8sb0",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0472797735",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3789",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0472797735",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03790",
+      "tradeName": "د ايمن محمد خلف",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "مدينة فوه",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش الفتح",
+        "coordinates": {
+          "lat": 31.2054,
+          "lng": 30.5492,
+          "accuracyMeters": 150,
+          "geohash": "3tp2zpj",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0472985152",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3790",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0472985152",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03791",
+      "tradeName": "د عصام فؤاد اسماعيل",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "مدينة فوه",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش ساحة الغلال",
+        "coordinates": {
+          "lat": 31.2116,
+          "lng": 30.5574,
+          "accuracyMeters": 150,
+          "geohash": "3v333w4",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01001963684",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3791",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01001963684",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03792",
+      "tradeName": "مطاعم ومشويات ابو يوسف",
+      "legalEntityName": null,
+      "normalizedSector": "المطاعم والكافيهات والحلويات",
+      "sectorId": "3799a7",
+      "subCategoryArabic": "المطاعم والكافيهات والحلويات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "مدينة فوه",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — فوه",
+        "coordinates": {
+          "lat": 31.1978,
+          "lng": 30.5456,
+          "accuracyMeters": 150,
+          "geohash": "3swwte0",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01006541146",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3792",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01006541146",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_soc_3792",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/permalink.php",
+            "proofDocumentUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid022AbNFTnbYSyDUUfydpE1hYU1CHvPaJ1dytoRPyc4fcp1PD3CD3mx1BEttJinTK9Jl&id=100054491873187",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03793",
+      "tradeName": "دبي كافيه (Dubai Cafe)",
+      "legalEntityName": null,
+      "normalizedSector": "المطاعم والكافيهات والحلويات",
+      "sectorId": "3799a7",
+      "subCategoryArabic": "المطاعم والكافيهات والحلويات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "مدينة فوه",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — فوه",
+        "coordinates": {
+          "lat": 31.204,
+          "lng": 30.5538,
+          "accuracyMeters": 150,
+          "geohash": "3ubrpcy",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01002228798",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3793",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01002228798",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03794",
+      "tradeName": "محطة شل فوه (Shell)",
+      "legalEntityName": null,
+      "normalizedSector": "أخرى",
+      "sectorId": "96afa5",
+      "subCategoryArabic": "أخرى",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "مدينة فوه",
+        "ezbaOrHamlet": null,
+        "streetAddress": "طريق فوه دسوق, بجوار الإدارة الزراعية",
+        "coordinates": {
+          "lat": 31.2102,
+          "lng": 30.542,
+          "accuracyMeters": 150,
+          "geohash": "3tjzebu",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01002424036",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3794",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01002424036",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03795",
+      "tradeName": "جوده لمواد البناء الهندسية وكيماويات البناء",
+      "legalEntityName": null,
+      "normalizedSector": "العقارات والمقاولات ومواد البناء",
+      "sectorId": "921e55",
+      "subCategoryArabic": "العقارات والمقاولات ومواد البناء",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "مدينة فوه",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع السوق",
+        "coordinates": {
+          "lat": 31.1964,
+          "lng": 30.5502,
+          "accuracyMeters": 150,
+          "geohash": "3sxswmc",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01007675416",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3795",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01007675416",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03796",
+      "tradeName": "مطعم اطياب",
+      "legalEntityName": null,
+      "normalizedSector": "المطاعم والكافيهات والحلويات",
+      "sectorId": "3799a7",
+      "subCategoryArabic": "المطاعم والكافيهات والحلويات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "مدينة فوه",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش الفتح",
+        "coordinates": {
+          "lat": 31.2026,
+          "lng": 30.5584,
+          "accuracyMeters": 150,
+          "geohash": "3uct0sy",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01060076725",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3796",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01060076725",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03797",
+      "tradeName": "معمل زين للتحاليل الطبية (Zein Lab)",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "مدينة فوه",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع عبد المنعم رياض",
+        "coordinates": {
+          "lat": 31.2088,
+          "lng": 30.5466,
+          "accuracyMeters": 150,
+          "geohash": "3tnvses",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01008439681",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3797",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01008439681",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03798",
+      "tradeName": "معرض جي إل سي للدهانات - حمدي عساية",
+      "legalEntityName": null,
+      "normalizedSector": "العقارات والمقاولات ومواد البناء",
+      "sectorId": "921e55",
+      "subCategoryArabic": "العقارات والمقاولات ومواد البناء",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "مدينة فوه",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش جمال عبد الناصر - أمام مدرسة العبور الاعدادية بنين",
+        "coordinates": {
+          "lat": 31.195,
+          "lng": 30.5548,
+          "accuracyMeters": 150,
+          "geohash": "3u8dz09",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01004903069",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3798",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01004903069",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03799",
+      "tradeName": "شركة الإحسان لاستيراد المعدات الزراعية",
+      "legalEntityName": null,
+      "normalizedSector": "الزراعة والأعلاف والثروة الحيوانية",
+      "sectorId": "7543dc",
+      "subCategoryArabic": "الزراعة والأعلاف والثروة الحيوانية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "مدينة فوه",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — فوه",
+        "coordinates": {
+          "lat": 31.2012,
+          "lng": 30.543,
+          "accuracyMeters": 150,
+          "geohash": "3sy55p8",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01001987951",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3799",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01001987951",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03800",
+      "tradeName": "عيادة الدكتور محمد النجار لطب وجراحة الفم والأسنان",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "مدينة فوه",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع الفتح",
+        "coordinates": {
+          "lat": 31.2074,
+          "lng": 30.5512,
+          "accuracyMeters": 150,
+          "geohash": "3tpgtqt",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0472981007",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3800",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0472981007",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03801",
+      "tradeName": "مطعم ابو وهدان للمشويات",
+      "legalEntityName": null,
+      "normalizedSector": "المطاعم والكافيهات والحلويات",
+      "sectorId": "3799a7",
+      "subCategoryArabic": "المطاعم والكافيهات والحلويات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "مدينة فوه",
+        "ezbaOrHamlet": null,
+        "streetAddress": "طريق فوه مطوبس",
+        "coordinates": {
+          "lat": 31.1936,
+          "lng": 30.5394,
+          "accuracyMeters": 150,
+          "geohash": "3st2c7e",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01018087828",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3801",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01018087828",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03802",
+      "tradeName": "عيادة د/هشام موينه لطب الأسنان",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "مدينة فوه",
+        "ezbaOrHamlet": null,
+        "streetAddress": "سوق المدينة - أعلى صيدلية الشفاء",
+        "coordinates": {
+          "lat": 31.1998,
+          "lng": 30.5476,
+          "accuracyMeters": 150,
+          "geohash": "3sz17f2",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01017717896",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3802",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01017717896",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03803",
+      "tradeName": "I Can Academy",
+      "legalEntityName": null,
+      "normalizedSector": "التعليم والتدريب والحضانات",
+      "sectorId": "54d23c",
+      "subCategoryArabic": "التعليم والتدريب والحضانات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "مدينة فوه",
+        "ezbaOrHamlet": null,
+        "streetAddress": "أمام استوديو اوسكار, بجوار صيدلية د/ وفاء عربان",
+        "coordinates": {
+          "lat": 31.206,
+          "lng": 30.5558,
+          "accuracyMeters": 150,
+          "geohash": "3v0cy1m",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01015090969",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3803",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01015090969",
             "verifiedAt": "2026-10-10T14:30:00Z",
             "verifiedBy": "Egypt Telecom Verification Gateway"
           }

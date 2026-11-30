@@ -2,8 +2,8 @@
   "markazId": "qallin",
   "markazName": "قلين",
   "administrativeType": "rural_markaz",
-  "totalEntities": 201,
-  "generatedAt": "2026-11-30T03:37:45.564094Z",
+  "totalEntities": 211,
+  "generatedAt": "2026-11-30T09:43:21.219835Z",
   "entities": [
     {
       "id": "kfs_biz_00649",
@@ -10529,6 +10529,507 @@
             "proofDocumentUrl": "https://yellowpages.com.eg/ar/profile/%D9%85%D8%B3%D8%AA%D8%B1-%D9%81%D9%8A%D9%86%D9%88/360107",
             "verifiedAt": "2026-09-20T11:00:00Z",
             "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03692",
+      "tradeName": "الجمعية التعاونية الزراعية المشتركة بمركز قلين",
+      "legalEntityName": null,
+      "normalizedSector": "الزراعة والأعلاف والثروة الحيوانية",
+      "sectorId": "7543dc",
+      "subCategoryArabic": "الزراعة والأعلاف والثروة الحيوانية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "قلين",
+        "markazId": "qallin",
+        "cityOrLocalUnit": "مدينة قلين",
+        "villageOrShyakha": "قلين",
+        "ezbaOrHamlet": null,
+        "streetAddress": "طريق داير الناحية بقلين البلد",
+        "coordinates": {
+          "lat": 31.027964,
+          "lng": 30.879052,
+          "accuracyMeters": 150,
+          "geohash": "hj2ysyg",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_soc_3692",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/Dr.hatemElkhodary/posts/pfbid02khra",
+            "proofDocumentUrl": "https://www.facebook.com/Dr.hatemElkhodary/posts/pfbid02khraxKD3vHtJN7xVZuxK5QnZtuhq2xw2X3qokdfLRyHN43bhCf35vfs2uXM5rHaGl",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03693",
+      "tradeName": "الجمعية الزراعية المركزية بميت الديبة",
+      "legalEntityName": null,
+      "normalizedSector": "الزراعة والأعلاف والثروة الحيوانية",
+      "sectorId": "7543dc",
+      "subCategoryArabic": "الزراعة والأعلاف والثروة الحيوانية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "قلين",
+        "markazId": "qallin",
+        "cityOrLocalUnit": "مدينة قلين",
+        "villageOrShyakha": "ميت الديبة",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قرية ميت الديبة - الشارع العمومي",
+        "coordinates": {
+          "lat": 31.088009,
+          "lng": 30.842398,
+          "accuracyMeters": 150,
+          "geohash": "7b08xy0",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3693",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز قلين",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03694",
+      "tradeName": "مستشفى قلين التخصصي المركزي العام",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "قلين",
+        "markazId": "qallin",
+        "cityOrLocalUnit": "مدينة قلين",
+        "villageOrShyakha": "قلين",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع المستشفى التخصصي بقلين",
+        "coordinates": {
+          "lat": 31.030684,
+          "lng": 30.874732,
+          "accuracyMeters": 150,
+          "geohash": "5vxfqjd",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3694",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز قلين",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03695",
+      "tradeName": "صيدلية د. وليد سليمان الجديدة",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "الصيدليات والأدوية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "قلين",
+        "markazId": "qallin",
+        "cityOrLocalUnit": "مدينة قلين",
+        "villageOrShyakha": "قلين",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع يافا بقلين",
+        "coordinates": {
+          "lat": 31.032044,
+          "lng": 30.876572,
+          "accuracyMeters": 150,
+          "geohash": "hj8k71n",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3695",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز قلين",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03696",
+      "tradeName": "صيدلية د. محمد عيسى بقلين",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "الصيدليات والأدوية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "قلين",
+        "markazId": "qallin",
+        "cityOrLocalUnit": "مدينة قلين",
+        "villageOrShyakha": "قلين",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — قلين",
+        "coordinates": {
+          "lat": 31.025404,
+          "lng": 30.878412,
+          "accuracyMeters": 150,
+          "geohash": "hj2g0qc",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0473409336",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3696",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0473409336",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03697",
+      "tradeName": "معمل البرج الطبي للتحاليل - فرع قلين",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "قلين",
+        "markazId": "qallin",
+        "cityOrLocalUnit": "مدينة قلين",
+        "villageOrShyakha": "قلين",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع جمال عبد الناصر",
+        "coordinates": {
+          "lat": 31.026764,
+          "lng": 30.872252,
+          "accuracyMeters": 150,
+          "geohash": "5vrmh6m",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01008821318",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3697",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01008821318",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03698",
+      "tradeName": "بنك مصر - فرع قلين",
+      "legalEntityName": null,
+      "normalizedSector": "الخدمات المالية والبنوك والصرافة",
+      "sectorId": "55bb42",
+      "subCategoryArabic": "الخدمات المالية والبنوك والصرافة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "قلين",
+        "markazId": "qallin",
+        "cityOrLocalUnit": "مدينة قلين",
+        "villageOrShyakha": "قلين",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع المحطة العمومي",
+        "coordinates": {
+          "lat": 31.028124,
+          "lng": 30.874092,
+          "accuracyMeters": 150,
+          "geohash": "5vryctc",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0473400533",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3698",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0473400533",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03699",
+      "tradeName": "البنك الأهلي المصري - فرع قلين",
+      "legalEntityName": null,
+      "normalizedSector": "الخدمات المالية والبنوك والصرافة",
+      "sectorId": "55bb42",
+      "subCategoryArabic": "الخدمات المالية والبنوك والصرافة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "قلين",
+        "markazId": "qallin",
+        "cityOrLocalUnit": "مدينة قلين",
+        "villageOrShyakha": "قلين",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع بورسعيد أمام مجلس المدينة",
+        "coordinates": {
+          "lat": 31.029484,
+          "lng": 30.875932,
+          "accuracyMeters": 150,
+          "geohash": "hj80y9h",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0473402934",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3699",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0473402934",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03700",
+      "tradeName": "البنك الزراعي المصري - فرع قلين الرئيسي",
+      "legalEntityName": null,
+      "normalizedSector": "الخدمات المالية والبنوك والصرافة",
+      "sectorId": "55bb42",
+      "subCategoryArabic": "الخدمات المالية والبنوك والصرافة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "قلين",
+        "markazId": "qallin",
+        "cityOrLocalUnit": "مدينة قلين",
+        "villageOrShyakha": "قلين",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — قلين",
+        "coordinates": {
+          "lat": 31.030844,
+          "lng": 30.877772,
+          "accuracyMeters": 150,
+          "geohash": "hj8desx",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0473400338",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3700",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0473400338",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03701",
+      "tradeName": "البنك الزراعي المصري - قرية ميت الديبة",
+      "legalEntityName": null,
+      "normalizedSector": "الخدمات المالية والبنوك والصرافة",
+      "sectorId": "55bb42",
+      "subCategoryArabic": "الخدمات المالية والبنوك والصرافة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "قلين",
+        "markazId": "qallin",
+        "cityOrLocalUnit": "مدينة قلين",
+        "villageOrShyakha": "ميت الديبة",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قرية ميت الديبة",
+        "coordinates": {
+          "lat": 31.082889,
+          "lng": 30.841118,
+          "accuracyMeters": 150,
+          "geohash": "5zb3wws",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3701",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز قلين",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
           }
         ],
         "lastAuditedDate": "2026-11-20T00:00:00Z"

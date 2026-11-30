@@ -2,8 +2,8 @@
   "markazId": "burg-el-burullus",
   "markazName": "برج البرلس",
   "administrativeType": "urban_district",
-  "totalEntities": 19,
-  "generatedAt": "2026-11-30T03:37:45.985238Z",
+  "totalEntities": 44,
+  "generatedAt": "2026-11-30T09:43:21.446297Z",
   "entities": [
     {
       "id": "kfs_biz_00046",
@@ -999,6 +999,1282 @@
             "proofDocumentUrl": "https://www.tiktok.com/@khgd88/video/7607258545561537813?_r=1&_d=secCgYIASAHKAESPgo8w2bzdixIuZFYem6bCUA717BX5POwX6ASBfzAjNdyoYSFJ0%2By%2BZLoSimCst3bBb2DByuc0MFiPkowuGqFGgA%3D&_oid=secCgYIASAHKAESPgo89BSeZWserqksHd6QE99Z1WJ2u45VVXwrrt0aQdfUE1m8cVmenQx5eXXsO3ten8%2F81XJcMLSpHJJ5Ay15GgA%3D&_svg=1&item_author_type=0&link_reflow_popup_iteration_sharer=%7B%22click_empty_to_play%22%3A1%2C%22dynamic_cover%22%3A1%2C%22follow_to_play_duration%22%3A-1.0%2C%22profile_clickable%22%3A1%7D&preview_pb=0&reflow_page_type=1&share_app_id=1233&share_item_id=7607258545561537813&share_link_id=439b75e3-fac9-4744-8c1f-50ecd2ae7309&share_region=EG&share_scene=2&sharer_language=ar&social_share_type=0&source=h5_m&timestamp=1773691156&u_code=0&ug_btm=b2001&ugbiz_name=MAIN&utm_campaign=client_share&utm_medium=android&utm_source=facebook",
             "verifiedAt": "2026-10-15T16:00:00Z",
             "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03732",
+      "tradeName": "صيدلية محمد مطاوع",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "الصيدليات والأدوية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "برج البرلس",
+        "markazId": "burg-el-burullus",
+        "cityOrLocalUnit": "مدينة برج البرلس والبوغاز والميناء",
+        "villageOrShyakha": "برج البرلس",
+        "ezbaOrHamlet": null,
+        "streetAddress": "أرض التقسيم الجديد",
+        "coordinates": {
+          "lat": 31.543397,
+          "lng": 31.125562,
+          "accuracyMeters": 150,
+          "geohash": "very2y7",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3732",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز برج البرلس",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03733",
+      "tradeName": "صيدلية مرعى عاشور",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "الصيدليات والأدوية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "برج البرلس",
+        "markazId": "burg-el-burullus",
+        "cityOrLocalUnit": "مدينة برج البرلس والبوغاز والميناء",
+        "villageOrShyakha": "برج البرلس",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — برج البرلس",
+        "coordinates": {
+          "lat": 31.544757,
+          "lng": 31.127402,
+          "accuracyMeters": 150,
+          "geohash": "vg80mcz",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3733",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز برج البرلس",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03734",
+      "tradeName": "صيدليات الشيخ",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "الصيدليات والأدوية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "برج البرلس",
+        "markazId": "burg-el-burullus",
+        "cityOrLocalUnit": "مدينة برج البرلس والبوغاز والميناء",
+        "villageOrShyakha": "برج البرلس",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الكفر - أمام مدرسة الخلفاء الراشدين",
+        "coordinates": {
+          "lat": 31.546117,
+          "lng": 31.129242,
+          "accuracyMeters": 150,
+          "geohash": "vg8d5j6",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_soc_3734",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/reel/2730286227356178/",
+            "proofDocumentUrl": "https://www.facebook.com/reel/2730286227356178/",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03735",
+      "tradeName": "مطعم طبيخة",
+      "legalEntityName": null,
+      "normalizedSector": "المطاعم والكافيهات والحلويات",
+      "sectorId": "3799a7",
+      "subCategoryArabic": "المطاعم والكافيهات والحلويات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "برج البرلس",
+        "markazId": "burg-el-burullus",
+        "cityOrLocalUnit": "مدينة برج البرلس والبوغاز والميناء",
+        "villageOrShyakha": "برج البرلس",
+        "ezbaOrHamlet": null,
+        "streetAddress": "فرع بجوار مسجد سيدي غانم وفرع بشارع المستشفى",
+        "coordinates": {
+          "lat": 31.547477,
+          "lng": 31.131082,
+          "accuracyMeters": 150,
+          "geohash": "vg9h00w",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01203367605",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3735",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01203367605",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_soc_3735",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/mohamed.gamal.cherabi/posts/pfbid0g",
+            "proofDocumentUrl": "https://www.facebook.com/mohamed.gamal.cherabi/posts/pfbid0gRRQpLxAaMKr5a8nG596avoYnskTyHUS8FHcNtjvEwVtEh65qF3CRnMpGoTpa5eml",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03736",
+      "tradeName": "مستشفى برج البرلس المركزي",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "برج البرلس",
+        "markazId": "burg-el-burullus",
+        "cityOrLocalUnit": "مدينة برج البرلس والبوغاز والميناء",
+        "villageOrShyakha": "برج البرلس",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — برج البرلس",
+        "coordinates": {
+          "lat": 31.548837,
+          "lng": 31.124922,
+          "accuracyMeters": 150,
+          "geohash": "vextuk4",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3736",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز برج البرلس",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03737",
+      "tradeName": "فودافون مصر - فرع البرلس",
+      "legalEntityName": null,
+      "normalizedSector": "الموبايلات والإلكترونيات والاتصالات",
+      "sectorId": "ffde49",
+      "subCategoryArabic": "الموبايلات والإلكترونيات والاتصالات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "برج البرلس",
+        "markazId": "burg-el-burullus",
+        "cityOrLocalUnit": "مدينة برج البرلس والبوغاز والميناء",
+        "villageOrShyakha": "برج البرلس",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع الموقف - أمام موقف البرج - خلف مسجد أبو العزائم",
+        "coordinates": {
+          "lat": 31.542197,
+          "lng": 31.126762,
+          "accuracyMeters": 150,
+          "geohash": "vg2hc6j",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3737",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز برج البرلس",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03738",
+      "tradeName": "معرض موافي للأثاث المنزلي والمكتبي",
+      "legalEntityName": null,
+      "normalizedSector": "الأثاث والأجهزة والأدوات المنزلية",
+      "sectorId": "38a36b",
+      "subCategoryArabic": "الأثاث والأجهزة والأدوات المنزلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "برج البرلس",
+        "markazId": "burg-el-burullus",
+        "cityOrLocalUnit": "مدينة برج البرلس والبوغاز والميناء",
+        "villageOrShyakha": "برج البرلس",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — برج البرلس",
+        "coordinates": {
+          "lat": 31.543557,
+          "lng": 31.128602,
+          "accuracyMeters": 150,
+          "geohash": "vg2qwt2",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_3738",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: buy.com.eg",
+            "proofDocumentUrl": "https://buy.com.eg/ar/directory/browse/kafr-el-sheikh/borg-el-burullus/c/decor-furniture",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03739",
+      "tradeName": "أبو السعود للمعدات البحرية",
+      "legalEntityName": null,
+      "normalizedSector": "الأسماك والاستزراع السمكي",
+      "sectorId": "3d407d",
+      "subCategoryArabic": "الأسماك والاستزراع السمكي",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "برج البرلس",
+        "markazId": "burg-el-burullus",
+        "cityOrLocalUnit": "مدينة برج البرلس والبوغاز والميناء",
+        "villageOrShyakha": "برج البرلس",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — برج البرلس",
+        "coordinates": {
+          "lat": 31.544917,
+          "lng": 31.130442,
+          "accuracyMeters": 150,
+          "geohash": "vg8be8u",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3739",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز برج البرلس",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03740",
+      "tradeName": "معرض التوكيل لتجارة الأجهزة الكهربائية",
+      "legalEntityName": null,
+      "normalizedSector": "الأثاث والأجهزة والأدوات المنزلية",
+      "sectorId": "38a36b",
+      "subCategoryArabic": "الأثاث والأجهزة والأدوات المنزلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "برج البرلس",
+        "markazId": "burg-el-burullus",
+        "cityOrLocalUnit": "مدينة برج البرلس والبوغاز والميناء",
+        "villageOrShyakha": "برج البرلس",
+        "ezbaOrHamlet": null,
+        "streetAddress": "برج البرلس",
+        "coordinates": {
+          "lat": 31.546277,
+          "lng": 31.132282,
+          "accuracyMeters": 150,
+          "geohash": "vg962sr",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01206597807",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3740",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01206597807",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03741",
+      "tradeName": "كافيه لاتيا",
+      "legalEntityName": null,
+      "normalizedSector": "المطاعم والكافيهات والحلويات",
+      "sectorId": "3799a7",
+      "subCategoryArabic": "المطاعم والكافيهات والحلويات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "برج البرلس",
+        "markazId": "burg-el-burullus",
+        "cityOrLocalUnit": "مدينة برج البرلس والبوغاز والميناء",
+        "villageOrShyakha": "برج البرلس",
+        "ezbaOrHamlet": null,
+        "streetAddress": "بجوار المسجد الكبير ببرج البرلس",
+        "coordinates": {
+          "lat": 31.547637,
+          "lng": 31.126122,
+          "accuracyMeters": 150,
+          "geohash": "vexuhze",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_soc_3741",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/Abdelkrem.officiall/videos/72909542",
+            "proofDocumentUrl": "https://www.facebook.com/Abdelkrem.officiall/videos/729095426949591/",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03742",
+      "tradeName": "مكتب بريد برج البرلس",
+      "legalEntityName": null,
+      "normalizedSector": "الخدمات المالية والبنوك والصرافة",
+      "sectorId": "55bb42",
+      "subCategoryArabic": "الخدمات المالية والبنوك والصرافة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "برج البرلس",
+        "markazId": "burg-el-burullus",
+        "cityOrLocalUnit": "مدينة برج البرلس والبوغاز والميناء",
+        "villageOrShyakha": "برج البرلس",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قرية برج البرلس",
+        "coordinates": {
+          "lat": 31.548997,
+          "lng": 31.127962,
+          "accuracyMeters": 150,
+          "geohash": "vg8q1gp",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0472490611",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3742",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0472490611",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03743",
+      "tradeName": "مكتب بريد المقصبة",
+      "legalEntityName": null,
+      "normalizedSector": "الخدمات المالية والبنوك والصرافة",
+      "sectorId": "55bb42",
+      "subCategoryArabic": "الخدمات المالية والبنوك والصرافة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "برج البرلس",
+        "markazId": "burg-el-burullus",
+        "cityOrLocalUnit": "مدينة برج البرلس والبوغاز والميناء",
+        "villageOrShyakha": "المقصبة",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قرية المقصبة - برج البرلس",
+        "coordinates": {
+          "lat": 31.5356,
+          "lng": 31.1229,
+          "accuracyMeters": 150,
+          "geohash": "vep5vcv",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0479524698",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3743",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0479524698",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03744",
+      "tradeName": "مكتب بريد الوهابية",
+      "legalEntityName": null,
+      "normalizedSector": "الخدمات المالية والبنوك والصرافة",
+      "sectorId": "55bb42",
+      "subCategoryArabic": "الخدمات المالية والبنوك والصرافة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "برج البرلس",
+        "markazId": "burg-el-burullus",
+        "cityOrLocalUnit": "مدينة برج البرلس والبوغاز والميناء",
+        "villageOrShyakha": "الوهابية",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قرية الوهابية - برج البرلس",
+        "coordinates": {
+          "lat": 31.5418,
+          "lng": 31.1311,
+          "accuracyMeters": 150,
+          "geohash": "vg3h22d",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0472492705",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3744",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0472492705",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03745",
+      "tradeName": "ورشة حدادة مصطفى علي محمد غالي",
+      "legalEntityName": "ورشة حدادة مصطفى علي محمد غالي",
+      "normalizedSector": "الورش والمصانع والصناعات الحرفية",
+      "sectorId": "b9380d",
+      "subCategoryArabic": "الورش والمصانع والصناعات الحرفية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "برج البرلس",
+        "markazId": "burg-el-burullus",
+        "cityOrLocalUnit": "مدينة برج البرلس والبوغاز والميناء",
+        "villageOrShyakha": "برج البرلس",
+        "ezbaOrHamlet": null,
+        "streetAddress": "عمارات البرج الجديدة - جونة - عمارة 3",
+        "coordinates": {
+          "lat": 31.545077,
+          "lng": 31.125482,
+          "accuracyMeters": 150,
+          "geohash": "vexb8rc",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "148672",
+        "officeLocation": "مكتب سجل تجاري برج البرلس",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_3745",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 148672 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://itda.gov.eg/crm/909/CRA18.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03746",
+      "tradeName": "معمل الدلتا للتحاليل الطبية - برج البرلس",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "برج البرلس",
+        "markazId": "burg-el-burullus",
+        "cityOrLocalUnit": "مدينة برج البرلس والبوغاز والميناء",
+        "villageOrShyakha": "برج البرلس",
+        "ezbaOrHamlet": null,
+        "streetAddress": "أمام شركة الكهرباء - أسفل عيادة الدكتور محمد عزب",
+        "coordinates": {
+          "lat": 31.546437,
+          "lng": 31.127322,
+          "accuracyMeters": 150,
+          "geohash": "vg84t7m",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01222367934",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3746",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01222367934",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03747",
+      "tradeName": "معامل سيجما للتحاليل الطبية",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "برج البرلس",
+        "markazId": "burg-el-burullus",
+        "cityOrLocalUnit": "مدينة برج البرلس والبوغاز والميناء",
+        "villageOrShyakha": "برج البرلس",
+        "ezbaOrHamlet": null,
+        "streetAddress": "كفر قدرة - أعلى سنتر وهيب للملابس",
+        "coordinates": {
+          "lat": 31.547797,
+          "lng": 31.129162,
+          "accuracyMeters": 150,
+          "geohash": "vg8s6w8",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01032763443",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3747",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01032763443",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03748",
+      "tradeName": "ورشة علي عبد الرحمن القصاص لصناعة السفن والمراكب",
+      "legalEntityName": null,
+      "normalizedSector": "الورش والمصانع والصناعات الحرفية",
+      "sectorId": "b9380d",
+      "subCategoryArabic": "الورش والمصانع والصناعات الحرفية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "برج البرلس",
+        "markazId": "burg-el-burullus",
+        "cityOrLocalUnit": "مدينة برج البرلس والبوغاز والميناء",
+        "villageOrShyakha": "برج البرلس",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — برج البرلس",
+        "coordinates": {
+          "lat": 31.549157,
+          "lng": 31.131002,
+          "accuracyMeters": 150,
+          "geohash": "vg8yrd5",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3748",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز برج البرلس",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03749",
+      "tradeName": "ورشة القلفاط لتصنيع مراكب الخشب",
+      "legalEntityName": null,
+      "normalizedSector": "الورش والمصانع والصناعات الحرفية",
+      "sectorId": "b9380d",
+      "subCategoryArabic": "الورش والمصانع والصناعات الحرفية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "برج البرلس",
+        "markazId": "burg-el-burullus",
+        "cityOrLocalUnit": "مدينة برج البرلس والبوغاز والميناء",
+        "villageOrShyakha": "برج البرلس",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — برج البرلس",
+        "coordinates": {
+          "lat": 31.542517,
+          "lng": 31.124842,
+          "accuracyMeters": 150,
+          "geohash": "vert5xz",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3749",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز برج البرلس",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03750",
+      "tradeName": "مركز الدكتور شاكر ماهر لطب الفم والأسنان",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "برج البرلس",
+        "markazId": "burg-el-burullus",
+        "cityOrLocalUnit": "مدينة برج البرلس والبوغاز والميناء",
+        "villageOrShyakha": "برج البرلس",
+        "ezbaOrHamlet": null,
+        "streetAddress": "برج البرلس - مركز البرلس",
+        "coordinates": {
+          "lat": 31.543877,
+          "lng": 31.126682,
+          "accuracyMeters": 150,
+          "geohash": "vg2p0g7",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0472495960",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3750",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0472495960",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03751",
+      "tradeName": "عيادة د. محمد عبدالجواد سبوخ لطب الأسنان",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "برج البرلس",
+        "markazId": "burg-el-burullus",
+        "cityOrLocalUnit": "مدينة برج البرلس والبوغاز والميناء",
+        "villageOrShyakha": "الوهابية",
+        "ezbaOrHamlet": null,
+        "streetAddress": "طريق المصيف - الساحل القبلي (الوهابية)",
+        "coordinates": {
+          "lat": 31.5452,
+          "lng": 31.1285,
+          "accuracyMeters": 150,
+          "geohash": "vg82vv1",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01025150574",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3751",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01025150574",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03752",
+      "tradeName": "عيادة الدكتور أحمد مصطفى رجب لطب وجراحة الفم والأسنان",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "برج البرلس",
+        "markazId": "burg-el-burullus",
+        "cityOrLocalUnit": "مدينة برج البرلس والبوغاز والميناء",
+        "villageOrShyakha": "الوهابية",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع جمال عبد الناصر - الساحل القبلي (الوهابية)",
+        "coordinates": {
+          "lat": 31.5514,
+          "lng": 31.1367,
+          "accuracyMeters": 150,
+          "geohash": "vgf32hn",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01063232992",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3752",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01063232992",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03753",
+      "tradeName": "عيادة دكتور مصطفى مراد لطب الأسنان",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "برج البرلس",
+        "markazId": "burg-el-burullus",
+        "cityOrLocalUnit": "مدينة برج البرلس والبوغاز والميناء",
+        "villageOrShyakha": "الوهابية",
+        "ezbaOrHamlet": null,
+        "streetAddress": "طريق المصيف - الساحل القبلي (الوهابية)",
+        "coordinates": {
+          "lat": 31.5376,
+          "lng": 31.1249,
+          "accuracyMeters": 150,
+          "geohash": "vepws1j",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01004202024",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3753",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01004202024",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03754",
+      "tradeName": "عياده الدكتور محمود مهنا لطب وجراحة الأسنان",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "برج البرلس",
+        "markazId": "burg-el-burullus",
+        "cityOrLocalUnit": "مدينة برج البرلس والبوغاز والميناء",
+        "villageOrShyakha": "الوهابية",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الساحل القبلي (الوهابية)",
+        "coordinates": {
+          "lat": 31.5438,
+          "lng": 31.1331,
+          "accuracyMeters": 150,
+          "geohash": "vg3rn84",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01021913282",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3754",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01021913282",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03755",
+      "tradeName": "عياده الدكتور احمد نميس لطب وجراحه الفم والاسنان",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "برج البرلس",
+        "markazId": "burg-el-burullus",
+        "cityOrLocalUnit": "مدينة برج البرلس والبوغاز والميناء",
+        "villageOrShyakha": "برج البرلس",
+        "ezbaOrHamlet": null,
+        "streetAddress": "أمام السوق القطاعي - بجوار برج الإسكندرية - أعلى صابر علي الدين للأحذية",
+        "coordinates": {
+          "lat": 31.542677,
+          "lng": 31.127882,
+          "accuracyMeters": 150,
+          "geohash": "vg2m3qu",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01019284847",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3755",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01019284847",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03756",
+      "tradeName": "Elgammal Dental Care - عيادة الجمال لطب الأسنان",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "برج البرلس",
+        "markazId": "burg-el-burullus",
+        "cityOrLocalUnit": "مدينة برج البرلس والبوغاز والميناء",
+        "villageOrShyakha": "برج البرلس",
+        "ezbaOrHamlet": null,
+        "streetAddress": "برج البرلس - مركز البرلس",
+        "coordinates": {
+          "lat": 31.544037,
+          "lng": 31.129722,
+          "accuracyMeters": 150,
+          "geohash": "vg2xqd2",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01005734373",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3756",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01005734373",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
           }
         ],
         "lastAuditedDate": "2026-11-20T00:00:00Z"

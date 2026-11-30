@@ -2,8 +2,8 @@
   "markazId": "el-riyad",
   "markazName": "الرياض",
   "administrativeType": "rural_markaz",
-  "totalEntities": 107,
-  "generatedAt": "2026-11-30T03:37:45.622246Z",
+  "totalEntities": 128,
+  "generatedAt": "2026-11-30T09:43:21.270018Z",
   "entities": [
     {
       "id": "kfs_biz_00458",
@@ -5342,6 +5342,1287 @@
             "proofValue": "هاتف تواصل موثق: 15654",
             "verifiedAt": "2026-10-10T14:30:00Z",
             "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03827",
+      "tradeName": "مطبعة الامانة",
+      "legalEntityName": null,
+      "normalizedSector": "الورش والمصانع والصناعات الحرفية",
+      "sectorId": "b9380d",
+      "subCategoryArabic": "الورش والمصانع والصناعات الحرفية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الرياض",
+        "markazId": "el-riyad",
+        "cityOrLocalUnit": "مدينة الرياض",
+        "villageOrShyakha": "مدينة الرياض",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش البحر",
+        "coordinates": {
+          "lat": 31.2279,
+          "lng": 30.9474,
+          "accuracyMeters": 150,
+          "geohash": "ktbpewp",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01007552270",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3827",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01007552270",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_dir_3827",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/profile/مطبعة-الامانة/365621",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03828",
+      "tradeName": "مطبعة الايمان",
+      "legalEntityName": null,
+      "normalizedSector": "الورش والمصانع والصناعات الحرفية",
+      "sectorId": "b9380d",
+      "subCategoryArabic": "الورش والمصانع والصناعات الحرفية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الرياض",
+        "markazId": "el-riyad",
+        "cityOrLocalUnit": "مدينة الرياض",
+        "villageOrShyakha": "مدينة الرياض",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش الزهراء",
+        "coordinates": {
+          "lat": 31.2341,
+          "lng": 30.9356,
+          "accuracyMeters": 150,
+          "geohash": "kqm2ptj",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01005036532",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3828",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01005036532",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_dir_3828",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/profile/مطبعة-الايمان/364919",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03829",
+      "tradeName": "ابن سينا",
+      "legalEntityName": null,
+      "normalizedSector": "التجميل والعناية الشخصية والرياضة",
+      "sectorId": "2fbbd5",
+      "subCategoryArabic": "التجميل والعناية الشخصية والرياضة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الرياض",
+        "markazId": "el-riyad",
+        "cityOrLocalUnit": "مدينة الرياض",
+        "villageOrShyakha": "مدينة الرياض",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش مؤمن",
+        "coordinates": {
+          "lat": 31.2403,
+          "lng": 30.9438,
+          "accuracyMeters": 150,
+          "geohash": "kqx2d5g",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01003601034",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3829",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01003601034",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_dir_3829",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/profile/ابن-سينا/366666",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03830",
+      "tradeName": "احلام البنات",
+      "legalEntityName": null,
+      "normalizedSector": "التجميل والعناية الشخصية والرياضة",
+      "sectorId": "2fbbd5",
+      "subCategoryArabic": "التجميل والعناية الشخصية والرياضة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الرياض",
+        "markazId": "el-riyad",
+        "cityOrLocalUnit": "مدينة الرياض",
+        "villageOrShyakha": "مدينة الرياض",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش السوق",
+        "coordinates": {
+          "lat": 31.2465,
+          "lng": 30.952,
+          "accuracyMeters": 150,
+          "geohash": "kwc1hdb",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01145811916",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3830",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01145811916",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_dir_3830",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/profile/احلام-البنات/365646",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03831",
+      "tradeName": "الرحمة",
+      "legalEntityName": null,
+      "normalizedSector": "التجميل والعناية الشخصية والرياضة",
+      "sectorId": "2fbbd5",
+      "subCategoryArabic": "التجميل والعناية الشخصية والرياضة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الرياض",
+        "markazId": "el-riyad",
+        "cityOrLocalUnit": "مدينة الرياض",
+        "villageOrShyakha": "مدينة الرياض",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش المركز",
+        "coordinates": {
+          "lat": 31.2327,
+          "lng": 30.9402,
+          "accuracyMeters": 150,
+          "geohash": "kqnw0ry",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01002456399",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3831",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01002456399",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_dir_3831",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/profile/الرحمة/364309",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03832",
+      "tradeName": "الشروق",
+      "legalEntityName": null,
+      "normalizedSector": "التجميل والعناية الشخصية والرياضة",
+      "sectorId": "2fbbd5",
+      "subCategoryArabic": "التجميل والعناية الشخصية والرياضة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الرياض",
+        "markazId": "el-riyad",
+        "cityOrLocalUnit": "مدينة الرياض",
+        "villageOrShyakha": "مدينة الرياض",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش الشونة",
+        "coordinates": {
+          "lat": 31.2389,
+          "lng": 30.9484,
+          "accuracyMeters": 150,
+          "geohash": "kw2qdyg",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0473861413",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3832",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0473861413",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_dir_3832",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/profile/الشروق/364427",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03833",
+      "tradeName": "المميز",
+      "legalEntityName": null,
+      "normalizedSector": "التجميل والعناية الشخصية والرياضة",
+      "sectorId": "2fbbd5",
+      "subCategoryArabic": "التجميل والعناية الشخصية والرياضة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الرياض",
+        "markazId": "el-riyad",
+        "cityOrLocalUnit": "مدينة الرياض",
+        "villageOrShyakha": "مدينة الرياض",
+        "ezbaOrHamlet": null,
+        "streetAddress": "مجمع المروة",
+        "coordinates": {
+          "lat": 31.2451,
+          "lng": 30.9366,
+          "accuracyMeters": 150,
+          "geohash": "kqtxnv9",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01008149480",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3833",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01008149480",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_dir_3833",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/profile/المميز/364618",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03834",
+      "tradeName": "زينة",
+      "legalEntityName": null,
+      "normalizedSector": "التجميل والعناية الشخصية والرياضة",
+      "sectorId": "2fbbd5",
+      "subCategoryArabic": "التجميل والعناية الشخصية والرياضة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الرياض",
+        "markazId": "el-riyad",
+        "cityOrLocalUnit": "مدينة الرياض",
+        "villageOrShyakha": "مدينة الرياض",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش الثورة",
+        "coordinates": {
+          "lat": 31.2313,
+          "lng": 30.9448,
+          "accuracyMeters": 150,
+          "geohash": "kqps34x",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01069008840",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3834",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01069008840",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_dir_3834",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/profile/زينة/365545",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03835",
+      "tradeName": "لمسة جمال",
+      "legalEntityName": null,
+      "normalizedSector": "التجميل والعناية الشخصية والرياضة",
+      "sectorId": "2fbbd5",
+      "subCategoryArabic": "التجميل والعناية الشخصية والرياضة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الرياض",
+        "markazId": "el-riyad",
+        "cityOrLocalUnit": "مدينة الرياض",
+        "villageOrShyakha": "مدينة الرياض",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش المركز",
+        "coordinates": {
+          "lat": 31.2375,
+          "lng": 30.953,
+          "accuracyMeters": 150,
+          "geohash": "kw3kg9s",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01096030892",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3835",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01096030892",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_dir_3835",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/profile/لمسة-جمال/364289",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03836",
+      "tradeName": "طيبة لاعمال التكييف",
+      "legalEntityName": null,
+      "normalizedSector": "الورش والمصانع والصناعات الحرفية",
+      "sectorId": "b9380d",
+      "subCategoryArabic": "الورش والمصانع والصناعات الحرفية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الرياض",
+        "markazId": "el-riyad",
+        "cityOrLocalUnit": "مدينة الرياض",
+        "villageOrShyakha": "مدينة الرياض",
+        "ezbaOrHamlet": null,
+        "streetAddress": "مجمع الدمرداش التجارى",
+        "coordinates": {
+          "lat": 31.2437,
+          "lng": 30.9412,
+          "accuracyMeters": 150,
+          "geohash": "kqwtr86",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01006154504",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3836",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01006154504",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_dir_3836",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/profile/طيبة-لاعمال-التكييف/401097",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03837",
+      "tradeName": "الرياض",
+      "legalEntityName": null,
+      "normalizedSector": "الأسماك والاستزراع السمكي",
+      "sectorId": "3d407d",
+      "subCategoryArabic": "الأسماك والاستزراع السمكي",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الرياض",
+        "markazId": "el-riyad",
+        "cityOrLocalUnit": "مدينة الرياض",
+        "villageOrShyakha": "مدينة الرياض",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش السوق",
+        "coordinates": {
+          "lat": 31.2299,
+          "lng": 30.9494,
+          "accuracyMeters": 150,
+          "geohash": "kw0d3vx",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0473866119",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3837",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0473866119",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_dir_3837",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/profile/الرياض/365650",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03838",
+      "tradeName": "سوبر ماركت الاسرة",
+      "legalEntityName": null,
+      "normalizedSector": "السوبر ماركت والمواد الغذائية",
+      "sectorId": "329d75",
+      "subCategoryArabic": "السوبر ماركت والمواد الغذائية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الرياض",
+        "markazId": "el-riyad",
+        "cityOrLocalUnit": "مدينة الرياض",
+        "villageOrShyakha": "مدينة الرياض",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش السوق",
+        "coordinates": {
+          "lat": 31.2361,
+          "lng": 30.9376,
+          "accuracyMeters": 150,
+          "geohash": "kqmfvum",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01221519414",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3838",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01221519414",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_dir_3838",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/profile/سوبر-ماركت-الاسرة/364347",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03839",
+      "tradeName": "سوبر ماركت شمس الدين",
+      "legalEntityName": null,
+      "normalizedSector": "السوبر ماركت والمواد الغذائية",
+      "sectorId": "329d75",
+      "subCategoryArabic": "السوبر ماركت والمواد الغذائية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الرياض",
+        "markazId": "el-riyad",
+        "cityOrLocalUnit": "مدينة الرياض",
+        "villageOrShyakha": "مدينة الرياض",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش البحر",
+        "coordinates": {
+          "lat": 31.2423,
+          "lng": 30.9458,
+          "accuracyMeters": 150,
+          "geohash": "kqxg276",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01094001335",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3839",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01094001335",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_dir_3839",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/profile/سوبر-ماركت-شمس-الدين/365589",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03840",
+      "tradeName": "سوبر ماركت كيمو",
+      "legalEntityName": null,
+      "normalizedSector": "السوبر ماركت والمواد الغذائية",
+      "sectorId": "329d75",
+      "subCategoryArabic": "السوبر ماركت والمواد الغذائية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الرياض",
+        "markazId": "el-riyad",
+        "cityOrLocalUnit": "مدينة الرياض",
+        "villageOrShyakha": "مدينة الرياض",
+        "ezbaOrHamlet": null,
+        "streetAddress": "مجمع الزهراء",
+        "coordinates": {
+          "lat": 31.2285,
+          "lng": 30.954,
+          "accuracyMeters": 150,
+          "geohash": "kw18db2",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01009618255",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3840",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01009618255",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_dir_3840",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/profile/سوبر-ماركت-كيمو/364637",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03841",
+      "tradeName": "سوبر ماركت طلب",
+      "legalEntityName": null,
+      "normalizedSector": "السوبر ماركت والمواد الغذائية",
+      "sectorId": "329d75",
+      "subCategoryArabic": "السوبر ماركت والمواد الغذائية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الرياض",
+        "markazId": "el-riyad",
+        "cityOrLocalUnit": "مدينة الرياض",
+        "villageOrShyakha": "مدينة الرياض",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش السوق",
+        "coordinates": {
+          "lat": 31.2347,
+          "lng": 30.9422,
+          "accuracyMeters": 150,
+          "geohash": "kqqbyxq",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01090194131",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3841",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01090194131",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_dir_3841",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/profile/سوبر-ماركت-طلب/366663",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03842",
+      "tradeName": "مطعم هامور للمأكولات البحرية",
+      "legalEntityName": null,
+      "normalizedSector": "المطاعم والكافيهات والحلويات",
+      "sectorId": "3799a7",
+      "subCategoryArabic": "المطاعم والكافيهات والحلويات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الرياض",
+        "markazId": "el-riyad",
+        "cityOrLocalUnit": "مدينة الرياض",
+        "villageOrShyakha": "مدينة الرياض",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — الرياض",
+        "coordinates": {
+          "lat": 31.2409,
+          "lng": 30.9504,
+          "accuracyMeters": 150,
+          "geohash": "kw8c3n5",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01013116761",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3842",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01013116761",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_soc_3842",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/reel/4156998451267821/",
+            "proofDocumentUrl": "https://www.facebook.com/reel/4156998451267821/",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03843",
+      "tradeName": "قاعة افراح وكافتيريا الماسه",
+      "legalEntityName": null,
+      "normalizedSector": "المطاعم والكافيهات والحلويات",
+      "sectorId": "3799a7",
+      "subCategoryArabic": "المطاعم والكافيهات والحلويات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الرياض",
+        "markazId": "el-riyad",
+        "cityOrLocalUnit": "مدينة الرياض",
+        "villageOrShyakha": "مدينة الرياض",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — الرياض",
+        "coordinates": {
+          "lat": 31.2271,
+          "lng": 30.9386,
+          "accuracyMeters": 150,
+          "geohash": "kmynt51",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01000521151",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3843",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01000521151",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_dir_3843",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: buy.com.eg",
+            "proofDocumentUrl": "https://buy.com.eg/ar/directory/قاعه-افراح-وكافتيريا-الماسه-ljcphu",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03844",
+      "tradeName": "غلاب موتورز المنصور للسيارات",
+      "legalEntityName": null,
+      "normalizedSector": "السيارات وقطع الغيار والصيانة",
+      "sectorId": "ef06ab",
+      "subCategoryArabic": "السيارات وقطع الغيار والصيانة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الرياض",
+        "markazId": "el-riyad",
+        "cityOrLocalUnit": "مدينة الرياض",
+        "villageOrShyakha": "الوزيرية",
+        "ezbaOrHamlet": null,
+        "streetAddress": "طريق الرياض الزراعى",
+        "coordinates": {
+          "lat": 31.226345,
+          "lng": 30.985755,
+          "accuracyMeters": 150,
+          "geohash": "kvbtsfn",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01016604006",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3844",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01016604006",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_dir_3844",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: buy.com.eg",
+            "proofDocumentUrl": "https://buy.com.eg/ar/directory/غلاب-موتورز-المنصور-للسيارات-lnedga",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03845",
+      "tradeName": "ملك",
+      "legalEntityName": null,
+      "normalizedSector": "التجميل والعناية الشخصية والرياضة",
+      "sectorId": "2fbbd5",
+      "subCategoryArabic": "التجميل والعناية الشخصية والرياضة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الرياض",
+        "markazId": "el-riyad",
+        "cityOrLocalUnit": "مدينة الرياض",
+        "villageOrShyakha": "مدينة الرياض",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش المركز",
+        "coordinates": {
+          "lat": 31.2395,
+          "lng": 30.935,
+          "accuracyMeters": 150,
+          "geohash": "kqmre2v",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01013413111",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3845",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01013413111",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_dir_3845",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/profile/ملك/364287",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03846",
+      "tradeName": "عالم اللحوم",
+      "legalEntityName": null,
+      "normalizedSector": "السوبر ماركت والمواد الغذائية",
+      "sectorId": "329d75",
+      "subCategoryArabic": "السوبر ماركت والمواد الغذائية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الرياض",
+        "markazId": "el-riyad",
+        "cityOrLocalUnit": "مدينة الرياض",
+        "villageOrShyakha": "مدينة الرياض",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش السوق",
+        "coordinates": {
+          "lat": 31.2457,
+          "lng": 30.9432,
+          "accuracyMeters": 150,
+          "geohash": "kqxpvzf",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0473861224",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3846",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0473861224",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_dir_3846",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/profile/عالم-اللحوم/365653",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03847",
+      "tradeName": "مول حسونة",
+      "legalEntityName": null,
+      "normalizedSector": "الملابس والأزياء والمفروشات",
+      "sectorId": "3b6dcc",
+      "subCategoryArabic": "الملابس والأزياء والمفروشات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "الرياض",
+        "markazId": "el-riyad",
+        "cityOrLocalUnit": "مدينة الرياض",
+        "villageOrShyakha": "مدينة الرياض",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش السوق",
+        "coordinates": {
+          "lat": 31.2319,
+          "lng": 30.9514,
+          "accuracyMeters": 150,
+          "geohash": "kw1j0hz",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01280044418",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3847",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01280044418",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_dir_3847",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/profile/مول-حسونة/365805",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
           }
         ],
         "lastAuditedDate": "2026-11-20T00:00:00Z"

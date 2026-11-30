@@ -2,8 +2,8 @@
   "markazId": "motobas",
   "markazName": "مطوبس",
   "administrativeType": "rural_markaz",
-  "totalEntities": 127,
-  "generatedAt": "2026-11-30T03:37:45.641188Z",
+  "totalEntities": 138,
+  "generatedAt": "2026-11-30T09:43:21.286480Z",
   "entities": [
     {
       "id": "kfs_biz_00637",
@@ -6475,6 +6475,523 @@
             "proofValue": "هاتف تواصل موثق: 0472781100",
             "verifiedAt": "2026-10-10T14:30:00Z",
             "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03721",
+      "tradeName": "شركة الدعاء للأعلاف وتغذية الأسماك",
+      "legalEntityName": null,
+      "normalizedSector": "الزراعة والأعلاف والثروة الحيوانية",
+      "sectorId": "7543dc",
+      "subCategoryArabic": "الزراعة والأعلاف والثروة الحيوانية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "مطوبس",
+        "markazId": "motobas",
+        "cityOrLocalUnit": "مدينة مطوبس",
+        "villageOrShyakha": "مطوبس",
+        "ezbaOrHamlet": null,
+        "streetAddress": "القطعة رقم 83 ج - محور المنطقة الصناعية بمطوبس",
+        "coordinates": {
+          "lat": 31.271025,
+          "lng": 30.546742,
+          "accuracyMeters": 150,
+          "geohash": "3xyftdm",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3721",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز مطوبس",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03722",
+      "tradeName": "شركة سوبر كير للصناعات الدوائية والبيطرية",
+      "legalEntityName": null,
+      "normalizedSector": "الورش والمصانع والصناعات الحرفية",
+      "sectorId": "b9380d",
+      "subCategoryArabic": "الورش والمصانع والصناعات الحرفية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "مطوبس",
+        "markazId": "motobas",
+        "cityOrLocalUnit": "مدينة مطوبس",
+        "villageOrShyakha": "مطوبس",
+        "ezbaOrHamlet": null,
+        "streetAddress": "المرحلة الأولى - المنطقة الصناعية بمطوبس",
+        "coordinates": {
+          "lat": 31.272385,
+          "lng": 30.548582,
+          "accuracyMeters": 150,
+          "geohash": "3xzk6v8",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3722",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز مطوبس",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03723",
+      "tradeName": "مصنع الخديوي للصناعات الغذائية وتعبئة الحاصلات",
+      "legalEntityName": null,
+      "normalizedSector": "الورش والمصانع والصناعات الحرفية",
+      "sectorId": "b9380d",
+      "subCategoryArabic": "الورش والمصانع والصناعات الحرفية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "مطوبس",
+        "markazId": "motobas",
+        "cityOrLocalUnit": "مدينة مطوبس",
+        "villageOrShyakha": "مطوبس",
+        "ezbaOrHamlet": null,
+        "streetAddress": "المجمع الصناعي العمومي - المنطقة الصناعية بمطوبس",
+        "coordinates": {
+          "lat": 31.273745,
+          "lng": 30.542422,
+          "accuracyMeters": 150,
+          "geohash": "3xvyqch",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3723",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز مطوبس",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03724",
+      "tradeName": "شركة ترانس جاس للغاز الطبيعي - محطة مطوبس الصناعية",
+      "legalEntityName": null,
+      "normalizedSector": "الخدمات المهنية والتجارية",
+      "sectorId": "052c34",
+      "subCategoryArabic": "الخدمات المهنية والتجارية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "مطوبس",
+        "markazId": "motobas",
+        "cityOrLocalUnit": "مدينة مطوبس",
+        "villageOrShyakha": "مطوبس",
+        "ezbaOrHamlet": null,
+        "streetAddress": "محور المنطقة الصناعية ومحطة تخفيض الضغط",
+        "coordinates": {
+          "lat": 31.275105,
+          "lng": 30.544262,
+          "accuracyMeters": 150,
+          "geohash": "98n25ux",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3724",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز مطوبس",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03725",
+      "tradeName": "ورشة القصاص لبناء وصيانة سفن ومراكب الصيد",
+      "legalEntityName": null,
+      "normalizedSector": "الورش والمصانع والصناعات الحرفية",
+      "sectorId": "b9380d",
+      "subCategoryArabic": "الورش والمصانع والصناعات الحرفية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "مطوبس",
+        "markazId": "motobas",
+        "cityOrLocalUnit": "مدينة مطوبس",
+        "villageOrShyakha": "برج مغيزل",
+        "ezbaOrHamlet": null,
+        "streetAddress": "طريق كورنيش رشيد - حوض تصنيع السفن ببرج مغيزل",
+        "coordinates": {
+          "lat": 31.282073,
+          "lng": 30.477272,
+          "accuracyMeters": 150,
+          "geohash": "90r3wv1",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3725",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز مطوبس",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03726",
+      "tradeName": "صيدلية الدكتور سعيد زايد - مطوبس",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "الصيدليات والأدوية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "مطوبس",
+        "markazId": "motobas",
+        "cityOrLocalUnit": "مدينة مطوبس",
+        "villageOrShyakha": "مطوبس",
+        "ezbaOrHamlet": null,
+        "streetAddress": "طريق المستشفى المركزي - بندر مطوبس",
+        "coordinates": {
+          "lat": 31.269825,
+          "lng": 30.547942,
+          "accuracyMeters": 150,
+          "geohash": "3xz0yjy",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3726",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز مطوبس",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03727",
+      "tradeName": "صيدلية أحمد فتح الله سيد أحمد زغلول",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "الصيدليات والأدوية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "مطوبس",
+        "markazId": "motobas",
+        "cityOrLocalUnit": "مدينة مطوبس",
+        "villageOrShyakha": "مطوبس",
+        "ezbaOrHamlet": null,
+        "streetAddress": "41 شارع بورسعيد التجاري - بندر مطوبس",
+        "coordinates": {
+          "lat": 31.271185,
+          "lng": 30.549782,
+          "accuracyMeters": 150,
+          "geohash": "3xzdg36",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3727",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز مطوبس",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03728",
+      "tradeName": "صيدلية لوزة فتح الله غانم - مطوبس",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "الصيدليات والأدوية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "مطوبس",
+        "markazId": "motobas",
+        "cityOrLocalUnit": "مدينة مطوبس",
+        "villageOrShyakha": "مطوبس",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع بورسعيد بجوار مجمع المحاكم",
+        "coordinates": {
+          "lat": 31.272545,
+          "lng": 30.543622,
+          "accuracyMeters": 150,
+          "geohash": "3xyhxkt",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3728",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز مطوبس",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03729",
+      "tradeName": "صيدلية خيري عبد الرءوف بلال",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "الصيدليات والأدوية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "مطوبس",
+        "markazId": "motobas",
+        "cityOrLocalUnit": "مدينة مطوبس",
+        "villageOrShyakha": "مطوبس",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع بورسعيد الرئيسي - مطوبس",
+        "coordinates": {
+          "lat": 31.273905,
+          "lng": 30.545462,
+          "accuracyMeters": 150,
+          "geohash": "3xyws81",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3729",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز مطوبس",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03730",
+      "tradeName": "صيدلية أشرف مصطفى - مطوبس",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "الصيدليات والأدوية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "مطوبس",
+        "markazId": "motobas",
+        "cityOrLocalUnit": "مدينة مطوبس",
+        "villageOrShyakha": "مطوبس",
+        "ezbaOrHamlet": null,
+        "streetAddress": "بجوار مركز شرطة مطوبس - شارع المركز والمحكمة",
+        "coordinates": {
+          "lat": 31.275265,
+          "lng": 30.547302,
+          "accuracyMeters": 150,
+          "geohash": "98p03es",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3730",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز مطوبس",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03731",
+      "tradeName": "الشركة الوطنية للثروة السمكية - مجمع بركة غليون بالجزيرة الخضراء",
+      "legalEntityName": null,
+      "normalizedSector": "الأسماك والاستزراع السمكي",
+      "sectorId": "3d407d",
+      "subCategoryArabic": "الأسماك والاستزراع السمكي",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "مطوبس",
+        "markazId": "motobas",
+        "cityOrLocalUnit": "مدينة مطوبس",
+        "villageOrShyakha": "الجزيرة الخضراء",
+        "ezbaOrHamlet": null,
+        "streetAddress": "طريق بركة غليون الساحلي - الجزيرة الخضراء",
+        "coordinates": {
+          "lat": 31.290225,
+          "lng": 30.493801,
+          "accuracyMeters": 150,
+          "geohash": "92ehu91",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3731",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز مطوبس",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
           }
         ],
         "lastAuditedDate": "2026-11-20T00:00:00Z"

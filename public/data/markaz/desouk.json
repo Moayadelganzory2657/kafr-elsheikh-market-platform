@@ -2,8 +2,8 @@
   "markazId": "desouk",
   "markazName": "دسوق",
   "administrativeType": "rural_markaz",
-  "totalEntities": 332,
-  "generatedAt": "2026-11-30T03:37:45.477638Z",
+  "totalEntities": 342,
+  "generatedAt": "2026-11-30T09:43:21.172266Z",
   "entities": [
     {
       "id": "kfs_biz_00117",
@@ -16798,6 +16798,495 @@
             "proofValue": "حصر ميداني إحصائي بمركز دسوق",
             "verifiedAt": "2026-08-01T09:00:00Z",
             "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03707",
+      "tradeName": "حلواني مصر الصعيدي (فرع دسوق)",
+      "legalEntityName": null,
+      "normalizedSector": "المطاعم والكافيهات والحلويات",
+      "sectorId": "3799a7",
+      "subCategoryArabic": "المطاعم والكافيهات والحلويات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "دسوق",
+        "markazId": "desouk",
+        "cityOrLocalUnit": "مدينة دسوق",
+        "villageOrShyakha": "دسوق المدينة",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع سعد زغلول التجاري - ميدان المحطة",
+        "coordinates": {
+          "lat": 31.107827,
+          "lng": 30.669343,
+          "accuracyMeters": 150,
+          "geohash": "68f5z00",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3707",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز دسوق",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03708",
+      "tradeName": "عيادة دكتور رضا القاضي لجراحة الأطفال بدسوق",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "دسوق",
+        "markazId": "desouk",
+        "cityOrLocalUnit": "مدينة دسوق",
+        "villageOrShyakha": "دسوق المدينة",
+        "ezbaOrHamlet": null,
+        "streetAddress": "تقاطع شارع المركز مع شارع السينما - عمارة اللقاني",
+        "coordinates": {
+          "lat": 31.109187,
+          "lng": 30.671183,
+          "accuracyMeters": 150,
+          "geohash": "68fts5e",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3708",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز دسوق",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03709",
+      "tradeName": "صيدلية شرارة - كورنيش دسوق",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "الصيدليات والأدوية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "دسوق",
+        "markazId": "desouk",
+        "cityOrLocalUnit": "مدينة دسوق",
+        "villageOrShyakha": "دسوق المدينة",
+        "ezbaOrHamlet": null,
+        "streetAddress": "كورنيش النيل - أرض مفتاح",
+        "coordinates": {
+          "lat": 31.110547,
+          "lng": 30.673023,
+          "accuracyMeters": 150,
+          "geohash": "68gp3nz",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0472565652",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3709",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0472565652",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03710",
+      "tradeName": "صيدليات كير - دسوق",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "الصيدليات والأدوية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "دسوق",
+        "markazId": "desouk",
+        "cityOrLocalUnit": "مدينة دسوق",
+        "villageOrShyakha": "دسوق المدينة",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع الثورة تقاطع شارع محرم",
+        "coordinates": {
+          "lat": 31.111907,
+          "lng": 30.666863,
+          "accuracyMeters": 150,
+          "geohash": "6919m66",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3710",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز دسوق",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03711",
+      "tradeName": "معامل البرج - فرع مستشفى مبرة دسوق",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "دسوق",
+        "markazId": "desouk",
+        "cityOrLocalUnit": "مدينة دسوق",
+        "villageOrShyakha": "دسوق المدينة",
+        "ezbaOrHamlet": null,
+        "streetAddress": "تقاطع شارع الجيش وشارع الشركات",
+        "coordinates": {
+          "lat": 31.113267,
+          "lng": 30.668703,
+          "accuracyMeters": 150,
+          "geohash": "69454my",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01117772923",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3711",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01117772923",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03712",
+      "tradeName": "معمل المختبر للتحاليل الطبية - دسوق",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "دسوق",
+        "markazId": "desouk",
+        "cityOrLocalUnit": "مدينة دسوق",
+        "villageOrShyakha": "دسوق المدينة",
+        "ezbaOrHamlet": null,
+        "streetAddress": "30 شارع سعد زغلول تقاطع شارع الثورة",
+        "coordinates": {
+          "lat": 31.114627,
+          "lng": 30.670543,
+          "accuracyMeters": 150,
+          "geohash": "694mp91",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3712",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز دسوق",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03713",
+      "tradeName": "مجموعة صيدليات العزبي - فرع الميدان الإبراهيمي دسوق",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "الصيدليات والأدوية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "دسوق",
+        "markazId": "desouk",
+        "cityOrLocalUnit": "مدينة دسوق",
+        "villageOrShyakha": "دسوق المدينة",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ميدان سيدي إبراهيم الدسوقي - تقسيم الموظفين - شارع الشهيد أنور صبحي",
+        "coordinates": {
+          "lat": 31.107987,
+          "lng": 30.672383,
+          "accuracyMeters": 150,
+          "geohash": "68fguxj",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3713",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز دسوق",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03714",
+      "tradeName": "شركة الأهلي للصرافة - فرع دسوق",
+      "legalEntityName": null,
+      "normalizedSector": "الخدمات المالية والبنوك والصرافة",
+      "sectorId": "55bb42",
+      "subCategoryArabic": "الخدمات المالية والبنوك والصرافة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "دسوق",
+        "markazId": "desouk",
+        "cityOrLocalUnit": "مدينة دسوق",
+        "villageOrShyakha": "دسوق المدينة",
+        "ezbaOrHamlet": null,
+        "streetAddress": "حي الكشلة - تقاطع شارع الشركات وشارع داوود",
+        "coordinates": {
+          "lat": 31.109347,
+          "lng": 30.674223,
+          "accuracyMeters": 150,
+          "geohash": "68gmcf8",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3714",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز دسوق",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03715",
+      "tradeName": "حلواني الصردي للحلويات الشرقية والغربية دسوق",
+      "legalEntityName": null,
+      "normalizedSector": "المطاعم والكافيهات والحلويات",
+      "sectorId": "3799a7",
+      "subCategoryArabic": "المطاعم والكافيهات والحلويات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "دسوق",
+        "markazId": "desouk",
+        "cityOrLocalUnit": "مدينة دسوق",
+        "villageOrShyakha": "دسوق المدينة",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع الجيش التجاري - بندر دسوق",
+        "coordinates": {
+          "lat": 31.110707,
+          "lng": 30.668063,
+          "accuracyMeters": 150,
+          "geohash": "68cztvu",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_soc_3715",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/reel/1991575738068983/",
+            "proofDocumentUrl": "https://www.facebook.com/reel/1991575738068983/",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03716",
+      "tradeName": "صيدلية أورنج - د. فادي يوسف بسنهور المدينة",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "الصيدليات والأدوية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "دسوق",
+        "markazId": "desouk",
+        "cityOrLocalUnit": "مدينة دسوق",
+        "villageOrShyakha": "سنهور المدينة",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع ترعة سنهور - طريق سنهور الرئيسي",
+        "coordinates": {
+          "lat": 31.114574,
+          "lng": 30.60605,
+          "accuracyMeters": 150,
+          "geohash": "61hhunu",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01551375226",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3716",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01551375226",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
           }
         ],
         "lastAuditedDate": "2026-11-20T00:00:00Z"

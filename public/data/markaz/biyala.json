@@ -2,8 +2,8 @@
   "markazId": "biyala",
   "markazName": "بيلا",
   "administrativeType": "rural_markaz",
-  "totalEntities": 126,
-  "generatedAt": "2026-11-30T03:37:45.596940Z",
+  "totalEntities": 146,
+  "generatedAt": "2026-11-30T09:43:21.242365Z",
   "entities": [
     {
       "id": "kfs_biz_00001",
@@ -6420,6 +6420,978 @@
             "proofValue": "هاتف تواصل موثق: 15654",
             "verifiedAt": "2026-10-10T14:30:00Z",
             "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03672",
+      "tradeName": "مضارب أرز الفتح ببيلا - قطاع كفر الشيخ",
+      "legalEntityName": null,
+      "normalizedSector": "الورش والمصانع والصناعات الحرفية",
+      "sectorId": "b9380d",
+      "subCategoryArabic": "الورش والمصانع والصناعات الحرفية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بيلا",
+        "markazId": "biyala",
+        "cityOrLocalUnit": "مدينة بيلا",
+        "villageOrShyakha": "بيلا",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع محطة قطار بيلا",
+        "coordinates": {
+          "lat": 31.1646,
+          "lng": 31.213,
+          "accuracyMeters": 150,
+          "geohash": "q771r8x",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3672",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز بيلا",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03673",
+      "tradeName": "مكتب مضرب أرز أبو الفرج الحسيني مجاهد الشافعي",
+      "legalEntityName": null,
+      "normalizedSector": "الورش والمصانع والصناعات الحرفية",
+      "sectorId": "b9380d",
+      "subCategoryArabic": "الورش والمصانع والصناعات الحرفية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بيلا",
+        "markazId": "biyala",
+        "cityOrLocalUnit": "مدينة بيلا",
+        "villageOrShyakha": "بيلا",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع العمومي بمحطة قطار بيلا",
+        "coordinates": {
+          "lat": 31.1708,
+          "lng": 31.2212,
+          "accuracyMeters": 150,
+          "geohash": "q7t1dpk",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3673",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز بيلا",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03674",
+      "tradeName": "مستشفى بيلا المركزي التخصصي الجديد",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بيلا",
+        "markazId": "biyala",
+        "cityOrLocalUnit": "مدينة بيلا",
+        "villageOrShyakha": "بيلا",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع المستشفى المركزي",
+        "coordinates": {
+          "lat": 31.177,
+          "lng": 31.2294,
+          "accuracyMeters": 150,
+          "geohash": "q7yfhw3",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3674",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز بيلا",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03675",
+      "tradeName": "صيدلية أبو العز - فرع كفر الجرايدة بيلا",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "الصيدليات والأدوية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بيلا",
+        "markazId": "biyala",
+        "cityOrLocalUnit": "مدينة بيلا",
+        "villageOrShyakha": "كفر الجرايدة",
+        "ezbaOrHamlet": null,
+        "streetAddress": "بجوار كشك المرور بقرية كفر الجرايدة",
+        "coordinates": {
+          "lat": 31.156092,
+          "lng": 31.237247,
+          "accuracyMeters": 150,
+          "geohash": "qdbtsky",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3675",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز بيلا",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03676",
+      "tradeName": "صيدلية د. هيثم",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "الصيدليات والأدوية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بيلا",
+        "markazId": "biyala",
+        "cityOrLocalUnit": "مدينة بيلا",
+        "villageOrShyakha": "بيلا",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع الجيش والجمهورية",
+        "coordinates": {
+          "lat": 31.1694,
+          "lng": 31.2258,
+          "accuracyMeters": 150,
+          "geohash": "q7qpffm",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_soc_3676",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/permalink.php",
+            "proofDocumentUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid0zUeKVVLg9CmPzqPLP4FNUWmXY7bEAD1m47S1dqUByxA15gJR7FqWof2SUd1FyZapl&id=61555669679728",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03677",
+      "tradeName": "عيادة بيت إن بيس البيطرية Pet In Peace Veterinary Clinic",
+      "legalEntityName": null,
+      "normalizedSector": "الزراعة والأعلاف والثروة الحيوانية",
+      "sectorId": "7543dc",
+      "subCategoryArabic": "الزراعة والأعلاف والثروة الحيوانية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بيلا",
+        "markazId": "biyala",
+        "cityOrLocalUnit": "مدينة بيلا",
+        "villageOrShyakha": "بيلا",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع الجيش والجمهورية",
+        "coordinates": {
+          "lat": 31.1756,
+          "lng": 31.214,
+          "accuracyMeters": 150,
+          "geohash": "q7g2qc5",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01555415499",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3677",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01555415499",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_dir_3677",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: buy.com.eg",
+            "proofDocumentUrl": "https://buy.com.eg/en/directory/pet-in-peace-veterinary-clinic-gr8e50",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03678",
+      "tradeName": "بنك مصر - فرع بيلا",
+      "legalEntityName": null,
+      "normalizedSector": "الخدمات المالية والبنوك والصرافة",
+      "sectorId": "55bb42",
+      "subCategoryArabic": "الخدمات المالية والبنوك والصرافة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بيلا",
+        "markazId": "biyala",
+        "cityOrLocalUnit": "مدينة بيلا",
+        "villageOrShyakha": "بيلا",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع الثورة بجوار قصر الثقافة",
+        "coordinates": {
+          "lat": 31.1818,
+          "lng": 31.2222,
+          "accuracyMeters": 150,
+          "geohash": "qkj2c20",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0473604949",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3678",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0473604949",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03679",
+      "tradeName": "البنك الأهلي المصري - فرع بيلا",
+      "legalEntityName": null,
+      "normalizedSector": "الخدمات المالية والبنوك والصرافة",
+      "sectorId": "55bb42",
+      "subCategoryArabic": "الخدمات المالية والبنوك والصرافة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بيلا",
+        "markazId": "biyala",
+        "cityOrLocalUnit": "مدينة بيلا",
+        "villageOrShyakha": "بيلا",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع الشهيد عبد المنعم رياض",
+        "coordinates": {
+          "lat": 31.168,
+          "lng": 31.2304,
+          "accuracyMeters": 150,
+          "geohash": "q7rjgtj",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3679",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز بيلا",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03680",
+      "tradeName": "البنك الزراعي المصري - فرع بيلا الرئيسي",
+      "legalEntityName": null,
+      "normalizedSector": "الخدمات المالية والبنوك والصرافة",
+      "sectorId": "55bb42",
+      "subCategoryArabic": "الخدمات المالية والبنوك والصرافة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بيلا",
+        "markazId": "biyala",
+        "cityOrLocalUnit": "مدينة بيلا",
+        "villageOrShyakha": "بيلا",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع السويس ومزلقان الصاوي",
+        "coordinates": {
+          "lat": 31.1742,
+          "lng": 31.2186,
+          "accuracyMeters": 150,
+          "geohash": "q7sqreu",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3680",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز بيلا",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03681",
+      "tradeName": "البنك الزراعي المصري - قرية أبشان",
+      "legalEntityName": null,
+      "normalizedSector": "الخدمات المالية والبنوك والصرافة",
+      "sectorId": "55bb42",
+      "subCategoryArabic": "الخدمات المالية والبنوك والصرافة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بيلا",
+        "markazId": "biyala",
+        "cityOrLocalUnit": "مدينة بيلا",
+        "villageOrShyakha": "أبشان",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قرية أبشان الشارع الرئيسي",
+        "coordinates": {
+          "lat": 31.194519,
+          "lng": 31.249452,
+          "accuracyMeters": 150,
+          "geohash": "qse657s",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3681",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز بيلا",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03682",
+      "tradeName": "شركة ريفي للخدمات المالية والتمويل متناهي الصغر - فرع بيلا",
+      "legalEntityName": null,
+      "normalizedSector": "الخدمات المالية والبنوك والصرافة",
+      "sectorId": "55bb42",
+      "subCategoryArabic": "الخدمات المالية والبنوك والصرافة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بيلا",
+        "markazId": "biyala",
+        "cityOrLocalUnit": "مدينة بيلا",
+        "villageOrShyakha": "بيلا",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع بورسعيد حي عين شمس",
+        "coordinates": {
+          "lat": 31.1666,
+          "lng": 31.215,
+          "accuracyMeters": 150,
+          "geohash": "q77evzz",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3682",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز بيلا",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03683",
+      "tradeName": "شركة حامد البلقاسي للدعاية والإعلان والطباعة الرقمية",
+      "legalEntityName": null,
+      "normalizedSector": "الخدمات المهنية والتجارية",
+      "sectorId": "052c34",
+      "subCategoryArabic": "الخدمات المهنية والتجارية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بيلا",
+        "markazId": "biyala",
+        "cityOrLocalUnit": "مدينة بيلا",
+        "villageOrShyakha": "بيلا",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع الأقصر قسم بيلا",
+        "coordinates": {
+          "lat": 31.1728,
+          "lng": 31.2232,
+          "accuracyMeters": 150,
+          "geohash": "q7ts2qu",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_soc_3683",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/reel/2064415657835722/",
+            "proofDocumentUrl": "https://www.facebook.com/reel/2064415657835722/",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03684",
+      "tradeName": "العشري جولد مصوغات ومجوهرات هشام وطارق العشري",
+      "legalEntityName": null,
+      "normalizedSector": "الملابس والأزياء والمفروشات",
+      "sectorId": "3b6dcc",
+      "subCategoryArabic": "الملابس والأزياء والمفروشات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بيلا",
+        "markazId": "biyala",
+        "cityOrLocalUnit": "مدينة بيلا",
+        "villageOrShyakha": "بيلا",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع العشري قسم بيلا",
+        "coordinates": {
+          "lat": 31.179,
+          "lng": 31.2114,
+          "accuracyMeters": 150,
+          "geohash": "q7fuumd",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_soc_3684",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.instagram.com/p/DeE-xp0Dfdz/",
+            "proofDocumentUrl": "https://www.instagram.com/p/DeE-xp0Dfdz/",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03685",
+      "tradeName": "إعلانجي للديكور والإعلان والأثاث المودرن",
+      "legalEntityName": null,
+      "normalizedSector": "الأثاث والأجهزة والأدوات المنزلية",
+      "sectorId": "38a36b",
+      "subCategoryArabic": "الأثاث والأجهزة والأدوات المنزلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بيلا",
+        "markazId": "biyala",
+        "cityOrLocalUnit": "مدينة بيلا",
+        "villageOrShyakha": "بيلا",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع عثمان بن عفان قسم بيلا",
+        "coordinates": {
+          "lat": 31.1652,
+          "lng": 31.2196,
+          "accuracyMeters": 150,
+          "geohash": "q7kdnfb",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_3685",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: buy.com.eg",
+            "proofDocumentUrl": "https://buy.com.eg/ar/directory/browse/kafr-el-sheikh/kafr-el-sheikh-city/nearby/c/decor-furniture/interior-design",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03686",
+      "tradeName": "سين ديزاين Seen Design للديكور والتشطيبات المعمارية",
+      "legalEntityName": null,
+      "normalizedSector": "الخدمات المهنية والتجارية",
+      "sectorId": "052c34",
+      "subCategoryArabic": "الخدمات المهنية والتجارية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بيلا",
+        "markazId": "biyala",
+        "cityOrLocalUnit": "مدينة بيلا",
+        "villageOrShyakha": "بيلا",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع الجيش والجمهورية",
+        "coordinates": {
+          "lat": 31.1714,
+          "lng": 31.2278,
+          "accuracyMeters": 150,
+          "geohash": "q7wd91t",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_3686",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: buy.com.eg",
+            "proofDocumentUrl": "https://buy.com.eg/ar/directory/browse/kafr-el-sheikh/kafr-el-sheikh-city/nearby/c/decor-furniture/interior-design",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03687",
+      "tradeName": "حلويات البرعي الشرقية والغربية",
+      "legalEntityName": null,
+      "normalizedSector": "المطاعم والكافيهات والحلويات",
+      "sectorId": "3799a7",
+      "subCategoryArabic": "المطاعم والكافيهات والحلويات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بيلا",
+        "markazId": "biyala",
+        "cityOrLocalUnit": "مدينة بيلا",
+        "villageOrShyakha": "بيلا",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع الجيش والجمهورية",
+        "coordinates": {
+          "lat": 31.1776,
+          "lng": 31.216,
+          "accuracyMeters": 150,
+          "geohash": "q7ggj0e",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_3687",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: buy.com.eg",
+            "proofDocumentUrl": "https://buy.com.eg/en/directory/%D8%AD%D9%84%D9%88%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D8%B1%D8%B9%D9%8A-wdo22y",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03688",
+      "tradeName": "مكتب الأستاذ ذكي الحمادي المحامي للاستشارات القانونية",
+      "legalEntityName": null,
+      "normalizedSector": "الخدمات المهنية والتجارية",
+      "sectorId": "052c34",
+      "subCategoryArabic": "الخدمات المهنية والتجارية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بيلا",
+        "markazId": "biyala",
+        "cityOrLocalUnit": "مدينة بيلا",
+        "villageOrShyakha": "بيلا",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع محطة قطار بيلا",
+        "coordinates": {
+          "lat": 31.1838,
+          "lng": 31.2242,
+          "accuracyMeters": 150,
+          "geohash": "qkjerx2",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01093347611",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3688",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01093347611",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03689",
+      "tradeName": "شركة اتصالات مصر - فرع بيلا المعتمد",
+      "legalEntityName": null,
+      "normalizedSector": "الموبايلات والإلكترونيات والاتصالات",
+      "sectorId": "ffde49",
+      "subCategoryArabic": "الموبايلات والإلكترونيات والاتصالات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بيلا",
+        "markazId": "biyala",
+        "cityOrLocalUnit": "مدينة بيلا",
+        "villageOrShyakha": "بيلا",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع الجيش والجمهورية",
+        "coordinates": {
+          "lat": 31.17,
+          "lng": 31.2124,
+          "accuracyMeters": 150,
+          "geohash": "q7e0ekq",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3689",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز بيلا",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03690",
+      "tradeName": "الجمعية التعاونية الزراعية المشتركة ببيلا",
+      "legalEntityName": null,
+      "normalizedSector": "الزراعة والأعلاف والثروة الحيوانية",
+      "sectorId": "7543dc",
+      "subCategoryArabic": "الزراعة والأعلاف والثروة الحيوانية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بيلا",
+        "markazId": "biyala",
+        "cityOrLocalUnit": "مدينة بيلا",
+        "villageOrShyakha": "بيلا",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع محطة قطار بيلا",
+        "coordinates": {
+          "lat": 31.1762,
+          "lng": 31.2206,
+          "accuracyMeters": 150,
+          "geohash": "q7ucjg7",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3690",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز بيلا",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03691",
+      "tradeName": "الجمعية الزراعية المحلية بقرية الشطوط",
+      "legalEntityName": null,
+      "normalizedSector": "الزراعة والأعلاف والثروة الحيوانية",
+      "sectorId": "7543dc",
+      "subCategoryArabic": "الزراعة والأعلاف والثروة الحيوانية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "بيلا",
+        "markazId": "biyala",
+        "cityOrLocalUnit": "مدينة بيلا",
+        "villageOrShyakha": "الشطوط",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قرية الشطوط",
+        "coordinates": {
+          "lat": 31.175421,
+          "lng": 31.187496,
+          "accuracyMeters": 150,
+          "geohash": "q5v8413",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3691",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز بيلا",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
           }
         ],
         "lastAuditedDate": "2026-11-20T00:00:00Z"
