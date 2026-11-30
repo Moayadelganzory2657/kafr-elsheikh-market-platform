@@ -1,3 +1,5 @@
+export * from './dataTypes';
+
 export interface Business {
   id: string;
   name: string;

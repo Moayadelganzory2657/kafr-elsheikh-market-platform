@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { PageRoute } from './types/index';
+import { ThemeProvider } from './context/ThemeContext';
 import { Header } from './components/layout/Header';
 import { Footer } from './components/layout/Footer';
 import { MobileNav } from './components/layout/MobileNav';
@@ -15,7 +16,7 @@ import { ComparePage } from './pages/ComparePage';
 import { OpportunitiesPage } from './pages/OpportunitiesPage';
 import { MobilePreviewPage } from './pages/MobilePreviewPage';
 
-export const App: React.FC = () => {
+export const AppContent: React.FC = () => {
   const [currentPage, setCurrentPage] = useState<PageRoute>('cover');
   const [isOffline, setIsOffline] = useState<boolean>(false);
 
@@ -42,7 +43,7 @@ export const App: React.FC = () => {
   };
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#050b1f] text-[#e8eefc] selection:bg-emerald-500/30 selection:text-emerald-300" dir="rtl">
+    <div className="min-h-screen flex flex-col bg-[var(--bg-primary,#050b1f)] text-[var(--text-primary,#e8eefc)] selection:bg-emerald-500/30 selection:text-emerald-300 transition-colors duration-300" dir="rtl">
       {/* Offline Status Banner for resilience */}
       {isOffline && (
         <div className="bg-amber-600/90 text-white text-xs text-center py-1.5 px-4 sticky top-0 z-50 flex items-center justify-center gap-2">
@@ -70,6 +71,14 @@ export const App: React.FC = () => {
       {/* Mobile Bottom Navigation Bar */}
       <MobileNav currentPage={currentPage} onNavigate={handleNavigate} />
     </div>
+  );
+};
+
+export const App: React.FC = () => {
+  return (
+    <ThemeProvider>
+      <AppContent />
+    </ThemeProvider>
   );
 };
 

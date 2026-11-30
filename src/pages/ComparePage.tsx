@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Card, Badge, Button } from '../components/common/UIComponents';
 import { centerBenchmarksList } from '../data/centersData';
 import { CenterBenchmark } from '../data/centersData';
+import { RadarCompareChart } from '../components/charts/RadarCompareChart';
 import { 
   BarChart3, 
   ArrowUpDown, 
@@ -10,7 +11,8 @@ import {
   Users, 
   MapPin, 
   CheckCircle2, 
-  Scale
+  Scale,
+  Compass
 } from 'lucide-react';
 import { 
   ResponsiveContainer, 
@@ -82,6 +84,9 @@ export const ComparePage: React.FC = () => {
           <Badge variant="cyan" size="md">
             {comparedCenters.length} مراكز قيد المقارنة
           </Badge>
+          <Badge variant="emerald" size="md">
+            تحليل سداسي الأبعاد 6-Axis
+          </Badge>
         </div>
       </div>
 
@@ -106,6 +111,22 @@ export const ComparePage: React.FC = () => {
             );
           })}
         </div>
+      </Card>
+
+      {/* Interactive 6-Axis Radar Spider Chart */}
+      <Card className="p-6">
+        <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 border-b border-[#1e3a6e] pb-3 mb-4">
+          <div className="flex items-center gap-2">
+            <Compass className="w-5 h-5 text-emerald-400" />
+            <h3 className="font-bold text-white text-base">
+              مخطط الرادار السداسي التفاعلي (6-Axis Spider Chart)
+            </h3>
+          </div>
+          <span className="text-xs text-[#8fa5d4]">
+            مقارنة شاملة عبر: السكان، عدد المنشآت، حجم الاستثمار TAM، الإشغال، مؤشر التشبع، ومعدل النمو
+          </span>
+        </div>
+        <RadarCompareChart selectedCenters={comparedCenters} />
       </Card>
 
       {/* Main Benchmark Comparison Table matching KFS-compare.html */}

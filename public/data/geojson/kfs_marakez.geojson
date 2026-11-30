@@ -1,0 +1,928 @@
+{
+  "type": "FeatureCollection",
+  "name": "kafr_elsheikh_14_marakez",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "desouk",
+      "properties": {
+        "id": "desouk",
+        "name": "دسوق",
+        "type": "rural_markaz",
+        "centerCity": "مدينة دسوق",
+        "lat": 31.1326,
+        "lng": 30.6479,
+        "business_count": 332,
+        "population_est": 580000,
+        "tam_egp_m": 7702.4,
+        "saturation_index": 55,
+        "opportunity_score": 72,
+        "villages_count": 35,
+        "commercialStreetsCount": 7
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              30.5782,
+              31.111119
+            ],
+            [
+              30.600361,
+              31.080124
+            ],
+            [
+              30.625313,
+              31.072258
+            ],
+            [
+              30.667343,
+              31.069002
+            ],
+            [
+              30.705238,
+              31.087044
+            ],
+            [
+              30.715758,
+              31.108185
+            ],
+            [
+              30.7228,
+              31.143565
+            ],
+            [
+              30.71046,
+              31.163265
+            ],
+            [
+              30.683174,
+              31.190145
+            ],
+            [
+              30.64128,
+              31.199914
+            ],
+            [
+              30.616588,
+              31.190347
+            ],
+            [
+              30.58398,
+              31.167675
+            ],
+            [
+              30.578451,
+              31.145898
+            ],
+            [
+              30.5782,
+              31.111119
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sidi-salem",
+      "properties": {
+        "id": "sidi-salem",
+        "name": "سيدي سالم",
+        "type": "rural_markaz",
+        "centerCity": "مدينة سيدي سالم",
+        "lat": 31.2714,
+        "lng": 30.7867,
+        "business_count": 237,
+        "population_est": 465000,
+        "tam_egp_m": 5498.4,
+        "saturation_index": 55,
+        "opportunity_score": 72,
+        "villages_count": 30,
+        "commercialStreetsCount": 5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              30.719363,
+              31.250745
+            ],
+            [
+              30.734716,
+              31.234427
+            ],
+            [
+              30.764812,
+              31.213156
+            ],
+            [
+              30.805489,
+              31.210008
+            ],
+            [
+              30.826229,
+              31.22266
+            ],
+            [
+              30.852262,
+              31.247898
+            ],
+            [
+              30.852933,
+              31.268774
+            ],
+            [
+              30.847114,
+              31.301046
+            ],
+            [
+              30.820745,
+              31.326969
+            ],
+            [
+              30.79583,
+              31.330304
+            ],
+            [
+              30.756436,
+              31.327149
+            ],
+            [
+              30.739686,
+              31.311667
+            ],
+            [
+              30.71962,
+              31.284281
+            ],
+            [
+              30.719363,
+              31.250745
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "qallin",
+      "properties": {
+        "id": "qallin",
+        "name": "قلين",
+        "type": "rural_markaz",
+        "centerCity": "مدينة قلين",
+        "lat": 31.0472,
+        "lng": 30.8553,
+        "business_count": 201,
+        "population_est": 290000,
+        "tam_egp_m": 4663.2,
+        "saturation_index": 55,
+        "opportunity_score": 72,
+        "villages_count": 27,
+        "commercialStreetsCount": 4
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              30.79123,
+              31.059458
+            ],
+            [
+              30.794965,
+              31.040426
+            ],
+            [
+              30.805687,
+              31.01171
+            ],
+            [
+              30.834454,
+              30.991392
+            ],
+            [
+              30.857839,
+              30.992308
+            ],
+            [
+              30.893052,
+              31.000504
+            ],
+            [
+              30.917871,
+              31.02465
+            ],
+            [
+              30.918565,
+              31.044601
+            ],
+            [
+              30.913036,
+              31.075495
+            ],
+            [
+              30.895605,
+              31.088168
+            ],
+            [
+              30.864086,
+              31.103629
+            ],
+            [
+              30.826382,
+              31.100583
+            ],
+            [
+              30.810338,
+              31.085743
+            ],
+            [
+              30.79123,
+              31.059458
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "biyala",
+      "properties": {
+        "id": "biyala",
+        "name": "بيلا",
+        "type": "rural_markaz",
+        "centerCity": "مدينة بيلا",
+        "lat": 31.1744,
+        "lng": 31.2208,
+        "business_count": 126,
+        "population_est": 345000,
+        "tam_egp_m": 2923.2,
+        "saturation_index": 55,
+        "opportunity_score": 72,
+        "villages_count": 20,
+        "commercialStreetsCount": 4
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.160508,
+              31.167783
+            ],
+            [
+              31.171393,
+              31.138768
+            ],
+            [
+              31.191181,
+              31.129625
+            ],
+            [
+              31.224219,
+              31.119686
+            ],
+            [
+              31.270648,
+              31.144961
+            ],
+            [
+              31.28401,
+              31.172041
+            ],
+            [
+              31.276161,
+              31.189209
+            ],
+            [
+              31.261348,
+              31.214999
+            ],
+            [
+              31.208445,
+              31.225786
+            ],
+            [
+              31.17635,
+              31.213388
+            ],
+            [
+              31.169029,
+              31.195604
+            ],
+            [
+              31.160508,
+              31.167783
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "el-hamool",
+      "properties": {
+        "id": "el-hamool",
+        "name": "الحامول",
+        "type": "rural_markaz",
+        "centerCity": "مدينة الحامول",
+        "lat": 31.3106,
+        "lng": 31.1475,
+        "business_count": 82,
+        "population_est": 315000,
+        "tam_egp_m": 1902.4,
+        "saturation_index": 55,
+        "opportunity_score": 72,
+        "villages_count": 11,
+        "commercialStreetsCount": 4
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.09586,
+              31.331186
+            ],
+            [
+              31.099225,
+              31.289377
+            ],
+            [
+              31.13799,
+              31.266636
+            ],
+            [
+              31.169191,
+              31.265055
+            ],
+            [
+              31.198686,
+              31.298828
+            ],
+            [
+              31.202468,
+              31.325461
+            ],
+            [
+              31.166625,
+              31.356218
+            ],
+            [
+              31.118818,
+              31.348714
+            ],
+            [
+              31.09586,
+              31.331186
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "el-riyad",
+      "properties": {
+        "id": "el-riyad",
+        "name": "الرياض",
+        "type": "rural_markaz",
+        "centerCity": "مدينة الرياض",
+        "lat": 31.2367,
+        "lng": 30.9442,
+        "business_count": 107,
+        "population_est": 215000,
+        "tam_egp_m": 2482.4,
+        "saturation_index": 55,
+        "opportunity_score": 72,
+        "villages_count": 21,
+        "commercialStreetsCount": 4
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              30.885712,
+              31.229356
+            ],
+            [
+              30.896547,
+              31.201593
+            ],
+            [
+              30.915686,
+              31.192966
+            ],
+            [
+              30.94723,
+              31.183461
+            ],
+            [
+              30.992229,
+              31.207327
+            ],
+            [
+              31.005586,
+              31.233568
+            ],
+            [
+              30.998243,
+              31.250232
+            ],
+            [
+              30.984038,
+              31.275726
+            ],
+            [
+              30.953489,
+              31.291312
+            ],
+            [
+              30.931727,
+              31.286596
+            ],
+            [
+              30.900388,
+              31.273924
+            ],
+            [
+              30.89344,
+              31.256302
+            ],
+            [
+              30.885712,
+              31.229356
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "foh",
+      "properties": {
+        "id": "foh",
+        "name": "فوه",
+        "type": "rural_markaz",
+        "centerCity": "مدينة فوه",
+        "lat": 31.2036,
+        "lng": 30.5494,
+        "business_count": 57,
+        "population_est": 195000,
+        "tam_egp_m": 1322.4,
+        "saturation_index": 55,
+        "opportunity_score": 72,
+        "villages_count": 11,
+        "commercialStreetsCount": 4
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              30.499265,
+              31.223607
+            ],
+            [
+              30.502511,
+              31.182968
+            ],
+            [
+              30.54014,
+              31.1608
+            ],
+            [
+              30.570465,
+              31.159302
+            ],
+            [
+              30.599119,
+              31.192153
+            ],
+            [
+              30.602754,
+              31.218046
+            ],
+            [
+              30.567974,
+              31.247977
+            ],
+            [
+              30.521516,
+              31.240685
+            ],
+            [
+              30.499265,
+              31.223607
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "motobas",
+      "properties": {
+        "id": "motobas",
+        "name": "مطوبس",
+        "type": "rural_markaz",
+        "centerCity": "مدينة مطوبس",
+        "lat": 31.2908,
+        "lng": 30.5256,
+        "business_count": 127,
+        "population_est": 325000,
+        "tam_egp_m": 2946.4,
+        "saturation_index": 55,
+        "opportunity_score": 72,
+        "villages_count": 19,
+        "commercialStreetsCount": 4
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              30.465251,
+              31.283609
+            ],
+            [
+              30.495517,
+              31.246229
+            ],
+            [
+              30.52796,
+              31.235951
+            ],
+            [
+              30.574986,
+              31.260394
+            ],
+            [
+              30.58891,
+              31.287753
+            ],
+            [
+              30.581193,
+              31.305159
+            ],
+            [
+              30.566135,
+              31.331548
+            ],
+            [
+              30.511968,
+              31.341943
+            ],
+            [
+              30.48028,
+              31.32893
+            ],
+            [
+              30.473317,
+              31.310995
+            ],
+            [
+              30.465251,
+              31.283609
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "baltim",
+      "properties": {
+        "id": "baltim",
+        "name": "بلطيم",
+        "type": "rural_markaz",
+        "centerCity": "مدينة بلطيم ومصيف بلطيم",
+        "lat": 31.5542,
+        "lng": 31.0894,
+        "business_count": 86,
+        "population_est": 240000,
+        "tam_egp_m": 1995.2,
+        "saturation_index": 55,
+        "opportunity_score": 72,
+        "villages_count": 14,
+        "commercialStreetsCount": 4
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.038133,
+              31.574569
+            ],
+            [
+              31.04216,
+              31.531814
+            ],
+            [
+              31.061093,
+              31.509661
+            ],
+            [
+              31.112098,
+              31.509679
+            ],
+            [
+              31.144188,
+              31.567949
+            ],
+            [
+              31.110316,
+              31.598436
+            ],
+            [
+              31.077815,
+              31.604838
+            ],
+            [
+              31.038133,
+              31.574569
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kfs-markaz",
+      "properties": {
+        "id": "kfs-markaz",
+        "name": "مركز كفر الشيخ",
+        "type": "rural_markaz",
+        "centerCity": "مركز كفر الشيخ (القرى والوحدات التابعة)",
+        "lat": 31.125,
+        "lng": 30.96,
+        "business_count": 903,
+        "population_est": 485000,
+        "tam_egp_m": 20949.6,
+        "saturation_index": 55,
+        "opportunity_score": 72,
+        "villages_count": 47,
+        "commercialStreetsCount": 5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              30.878608,
+              31.125371
+            ],
+            [
+              30.888702,
+              31.086563
+            ],
+            [
+              30.922566,
+              31.057212
+            ],
+            [
+              30.952333,
+              31.053081
+            ],
+            [
+              30.999442,
+              31.059409
+            ],
+            [
+              31.020032,
+              31.077565
+            ],
+            [
+              31.042016,
+              31.112251
+            ],
+            [
+              31.039483,
+              31.152664
+            ],
+            [
+              31.02128,
+              31.172498
+            ],
+            [
+              30.982874,
+              31.196021
+            ],
+            [
+              30.934137,
+              31.197229
+            ],
+            [
+              30.909305,
+              31.182362
+            ],
+            [
+              30.880017,
+              31.150453
+            ],
+            [
+              30.878608,
+              31.125371
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kfs-dept-1",
+      "properties": {
+        "id": "kfs-dept-1",
+        "name": "قسم أول كفر الشيخ",
+        "type": "urban_district",
+        "centerCity": "مدينة كفر الشيخ — القطاع الجنوبي والتاريخي",
+        "lat": 31.1107,
+        "lng": 30.9388,
+        "business_count": 1110,
+        "population_est": 215000,
+        "tam_egp_m": 25752.0,
+        "saturation_index": 55,
+        "opportunity_score": 72,
+        "villages_count": 7,
+        "commercialStreetsCount": 7
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              30.888731,
+              31.11459
+            ],
+            [
+              30.929949,
+              31.063164
+            ],
+            [
+              30.970234,
+              31.082392
+            ],
+            [
+              30.981221,
+              31.138029
+            ],
+            [
+              30.908812,
+              31.152361
+            ],
+            [
+              30.888731,
+              31.11459
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kfs-dept-2",
+      "properties": {
+        "id": "kfs-dept-2",
+        "name": "قسم ثان كفر الشيخ",
+        "type": "urban_district",
+        "centerCity": "مدينة كفر الشيخ — القطاع الشمالي والحديث والجامعة",
+        "lat": 31.102,
+        "lng": 30.925,
+        "business_count": 238,
+        "population_est": 145000,
+        "tam_egp_m": 5521.6,
+        "saturation_index": 55,
+        "opportunity_score": 72,
+        "villages_count": 5,
+        "commercialStreetsCount": 6
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              30.880615,
+              31.107349
+            ],
+            [
+              30.954428,
+              31.078228
+            ],
+            [
+              30.937013,
+              31.110922
+            ],
+            [
+              30.880615,
+              31.107349
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sidi-ghazi",
+      "properties": {
+        "id": "sidi-ghazi",
+        "name": "سيدي غازي",
+        "type": "urban_district",
+        "centerCity": "مدينة سيدي غازي",
+        "lat": 31.1969,
+        "lng": 31.0156,
+        "business_count": 36,
+        "population_est": 115000,
+        "tam_egp_m": 835.2,
+        "saturation_index": 55,
+        "opportunity_score": 72,
+        "villages_count": 3,
+        "commercialStreetsCount": 3
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.003935,
+              31.202534
+            ],
+            [
+              31.042886,
+              31.171637
+            ],
+            [
+              31.008567,
+              31.207421
+            ],
+            [
+              31.003935,
+              31.202534
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "burg-el-burullus",
+      "properties": {
+        "id": "burg-el-burullus",
+        "name": "برج البرلس",
+        "type": "urban_district",
+        "centerCity": "مدينة برج البرلس والبوغاز والميناء",
+        "lat": 31.5452,
+        "lng": 31.1285,
+        "business_count": 19,
+        "population_est": 45000,
+        "tam_egp_m": 440.8,
+        "saturation_index": 55,
+        "opportunity_score": 72,
+        "villages_count": 4,
+        "commercialStreetsCount": 4
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.110925,
+              31.53938
+            ],
+            [
+              31.13882,
+              31.539077
+            ],
+            [
+              31.13899,
+              31.539371
+            ],
+            [
+              31.139913,
+              31.551991
+            ],
+            [
+              31.126982,
+              31.561
+            ],
+            [
+              31.110925,
+              31.53938
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

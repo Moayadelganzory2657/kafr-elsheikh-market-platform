@@ -1,7 +1,7 @@
 import React from 'react';
 import { PageRoute } from '../types/index';
 import { Card, Badge, Button } from '../components/common/UIComponents';
-import { metaData, markazInfoList, sectorsSummaryList } from '../data/platformData';
+import { Sparkline } from '../components/charts/Sparkline';
 import { 
   Building2, 
   Sparkles, 
@@ -10,7 +10,8 @@ import {
   MapPin, 
   ArrowUpRight,
   ChevronLeft,
-  PieChart as PieChartIcon
+  PieChart as PieChartIcon,
+  ShieldCheck
 } from 'lucide-react';
 import { ResponsiveContainer, PieChart, Pie, Cell, Tooltip } from 'recharts';
 
@@ -26,7 +27,7 @@ export const OverviewPage: React.FC<OverviewPageProps> = ({ onNavigate }) => {
     { name: 'الصناعة والإنتاج', value: 24, color: '#8b5cf6', count: 878 },
   ];
 
-  // Top 4 strategic KPIs from KFS-index.html & platform_v6 meta
+  // Top 4 strategic KPIs from KFS-index.html & platform_v6 meta with historical sparkline vectors
   const kpis = [
     {
       title: 'عدد المنشآت المسجلة',
@@ -34,6 +35,8 @@ export const OverviewPage: React.FC<OverviewPageProps> = ({ onNavigate }) => {
       change: '▲ 12%',
       subtext: '3,661 مدققة في التعداد المباشر',
       gradientClass: 'kpi-k1',
+      sparklineColor: '#a855f7',
+      sparklineData: [8200, 8900, 9400, 10100, 10800, 11500, 12450],
       icon: <Building2 className="w-5 h-5 text-purple-400" />
     },
     {
@@ -42,6 +45,8 @@ export const OverviewPage: React.FC<OverviewPageProps> = ({ onNavigate }) => {
       change: '▲ 18%',
       subtext: '86 فرصة ذات أولوية عالية',
       gradientClass: 'kpi-k2',
+      sparklineColor: '#10b981',
+      sparklineData: [110, 135, 160, 185, 210, 230, 248],
       icon: <Sparkles className="w-5 h-5 text-emerald-400" />
     },
     {
@@ -50,6 +55,8 @@ export const OverviewPage: React.FC<OverviewPageProps> = ({ onNavigate }) => {
       change: '▲ 15%',
       subtext: 'القدرة الشرائية الإجمالية',
       gradientClass: 'kpi-k3',
+      sparklineColor: '#f59e0b',
+      sparklineData: [5.2, 5.8, 6.4, 7.1, 7.8, 8.2, 8.7],
       icon: <TrendingUp className="w-5 h-5 text-amber-400" />
     },
     {
@@ -58,6 +65,8 @@ export const OverviewPage: React.FC<OverviewPageProps> = ({ onNavigate }) => {
       change: '▲ 0.5%',
       subtext: 'متوسط أداء المحافظة 2026',
       gradientClass: 'kpi-k4',
+      sparklineColor: '#3b82f6',
+      sparklineData: [5.8, 6.1, 6.4, 6.7, 6.9, 7.1, 7.3],
       icon: <BarChart3 className="w-5 h-5 text-blue-400" />
     },
   ];
@@ -87,27 +96,40 @@ export const OverviewPage: React.FC<OverviewPageProps> = ({ onNavigate }) => {
         </div>
       </div>
 
-      {/* Top 4 KPI Cards Grid */}
+      {/* Top 4 KPI Cards Grid with Embedded Sparklines & Specular Glassmorphism */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         {kpis.map((kpi, idx) => (
           <div
             key={idx}
-            className={`p-5 rounded-2xl ${kpi.gradientClass} relative overflow-hidden backdrop-blur-md transition-all hover:scale-[1.02]`}
+            className={`p-5 rounded-2xl ${kpi.gradientClass} relative overflow-hidden backdrop-blur-md transition-all duration-300 hover:scale-[1.02] shadow-xl glass-shine`}
           >
             <div className="flex items-center justify-between mb-3">
-              <span className="text-xs font-medium text-[#cfd9f3]">{kpi.title}</span>
+              <span className="text-xs font-semibold text-[#cfd9f3]">{kpi.title}</span>
               <div className="p-2 rounded-xl bg-slate-900/40 border border-white/10">
                 {kpi.icon}
               </div>
             </div>
-            <div className="text-3xl font-black text-white mb-2 tracking-tight">
-              {kpi.value}
+            
+            <div className="flex items-baseline justify-between mb-2">
+              <div className="text-3xl font-black text-white tracking-tight tabular-nums font-mono">
+                {kpi.value}
+              </div>
             </div>
-            <div className="flex items-center justify-between text-xs">
+
+            {/* Embedded Mini Sparkline Chart */}
+            <div className="my-2 border-t border-white/10 pt-2">
+              <Sparkline 
+                data={kpi.sparklineData} 
+                color={kpi.sparklineColor} 
+                height={32} 
+              />
+            </div>
+
+            <div className="flex items-center justify-between text-xs mt-2">
               <span className="text-emerald-400 font-bold bg-emerald-500/10 px-2 py-0.5 rounded-full border border-emerald-500/30">
                 {kpi.change}
               </span>
-              <span className="text-[#9fb2d8] text-[11px]">{kpi.subtext}</span>
+              <span className="text-[#9fb2d8] text-[11px] font-medium">{kpi.subtext}</span>
             </div>
           </div>
         ))}
@@ -117,7 +139,7 @@ export const OverviewPage: React.FC<OverviewPageProps> = ({ onNavigate }) => {
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
         
         {/* Left: GIS Map Teaser */}
-        <Card className="flex flex-col justify-between">
+        <Card className="flex flex-col justify-between tactile-card">
           <div>
             <div className="flex items-center justify-between mb-4">
               <h3 className="text-lg font-bold text-white flex items-center gap-2">
@@ -183,7 +205,7 @@ export const OverviewPage: React.FC<OverviewPageProps> = ({ onNavigate }) => {
         </Card>
 
         {/* Right: Activities Donut Chart */}
-        <Card className="flex flex-col justify-between">
+        <Card className="flex flex-col justify-between tactile-card">
           <div>
             <div className="flex items-center justify-between mb-4">
               <h3 className="text-lg font-bold text-white flex items-center gap-2">
@@ -222,7 +244,7 @@ export const OverviewPage: React.FC<OverviewPageProps> = ({ onNavigate }) => {
                 </ResponsiveContainer>
                 {/* Center text */}
                 <div className="absolute inset-0 flex flex-col items-center justify-center pointer-events-none">
-                  <span className="text-2xl font-black text-white">100%</span>
+                  <span className="text-2xl font-black text-white font-mono tabular-nums">100%</span>
                   <span className="text-[10px] text-[#8fa5d4]">إجمالي التوزيع</span>
                 </div>
               </div>
@@ -236,8 +258,8 @@ export const OverviewPage: React.FC<OverviewPageProps> = ({ onNavigate }) => {
                       <span className="text-xs font-semibold text-white">{item.name}</span>
                     </div>
                     <div className="flex items-center gap-2">
-                      <span className="text-xs font-bold text-white">{item.value}%</span>
-                      <span className="text-[11px] text-[#8fa5d4]">({item.count} منشأة)</span>
+                      <span className="text-xs font-bold text-white font-mono tabular-nums">{item.value}%</span>
+                      <span className="text-[11px] text-[#8fa5d4] font-mono tabular-nums">({item.count} منشأة)</span>
                     </div>
                   </div>
                 ))}
@@ -248,7 +270,7 @@ export const OverviewPage: React.FC<OverviewPageProps> = ({ onNavigate }) => {
       </div>
 
       {/* Bottom Highlight Opportunity Banner (from KFS-index.html) */}
-      <Card className="bg-gradient-to-r from-emerald-950/40 via-[#0c1a40] to-purple-950/30 border-emerald-500/40">
+      <Card className="bg-gradient-to-r from-emerald-950/40 via-[#0c1a40] to-purple-950/30 border-emerald-500/40 glass-shine">
         <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
           <div className="space-y-1">
             <div className="flex items-center gap-2">

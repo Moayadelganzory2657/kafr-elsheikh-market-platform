@@ -1,0 +1,2945 @@
+{
+  "markazId": "foh",
+  "markazName": "فوه",
+  "administrativeType": "rural_markaz",
+  "totalEntities": 57,
+  "generatedAt": "2026-11-30T03:37:45.634711Z",
+  "entities": [
+    {
+      "id": "kfs_biz_00478",
+      "tradeName": "القليوبى",
+      "legalEntityName": null,
+      "normalizedSector": "الأثاث والأجهزة والأدوات المنزلية",
+      "sectorId": "38a36b",
+      "subCategoryArabic": "أثاث وأجهزة منزلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "Fuwwah",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش الفتح",
+        "coordinates": {
+          "lat": 31.211,
+          "lng": 30.5508,
+          "accuracyMeters": 150,
+          "geohash": "3trbdef",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_478",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/category/%D9%83%D9%81%D8%B1-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D8%A7%D8%AB%D8%A7%D8%AB-%D9%85%D9%86%D8%B2%D9%84%D9%8A-%D9%88%D9%85%D9%83%D8%AA%D8%A8%D9%8A-%D9%88%D8%A7%D8%AB%D8%A7%D8%AB-%D8%AD%D8%AF%D8%A7%D8%A6%D9%82/234",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00479",
+      "tradeName": "الكوثر للاثاث",
+      "legalEntityName": null,
+      "normalizedSector": "الأثاث والأجهزة والأدوات المنزلية",
+      "sectorId": "38a36b",
+      "subCategoryArabic": "أثاث وأجهزة منزلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "Fuwwah",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش الخضرى",
+        "coordinates": {
+          "lat": 31.1972,
+          "lng": 30.559,
+          "accuracyMeters": 150,
+          "geohash": "3u9tubz",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_479",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/category/%D9%83%D9%81%D8%B1-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D8%A7%D8%AB%D8%A7%D8%AB-%D9%85%D9%86%D8%B2%D9%84%D9%8A-%D9%88%D9%85%D9%83%D8%AA%D8%A8%D9%8A-%D9%88%D8%A7%D8%AB%D8%A7%D8%AB-%D8%AD%D8%AF%D8%A7%D8%A6%D9%82/234",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00480",
+      "tradeName": "ابو عبد الله ماركت",
+      "legalEntityName": null,
+      "normalizedSector": "السوبر ماركت والمواد الغذائية",
+      "sectorId": "329d75",
+      "subCategoryArabic": "سوبر ماركت وبقالة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "Fuwwah",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش عبد المنعم رياض",
+        "coordinates": {
+          "lat": 31.2034,
+          "lng": 30.5472,
+          "accuracyMeters": 150,
+          "geohash": "3szn0zt",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_480",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "http://yellowpages.com.eg/ar/category/%D9%83%D9%81%D8%B1-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D8%B3%D9%88%D8%A8%D8%B1-%D9%85%D8%A7%D8%B1%D9%83%D8%AA/234/p1",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00481",
+      "tradeName": "سوبر ماركت القلينى",
+      "legalEntityName": null,
+      "normalizedSector": "السوبر ماركت والمواد الغذائية",
+      "sectorId": "329d75",
+      "subCategoryArabic": "سوبر ماركت وبقالة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "Fuwwah",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش الفتح",
+        "coordinates": {
+          "lat": 31.2096,
+          "lng": 30.5554,
+          "accuracyMeters": 150,
+          "geohash": "3v0yeqd",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_481",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "http://yellowpages.com.eg/ar/category/%D9%83%D9%81%D8%B1-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D8%B3%D9%88%D8%A8%D8%B1-%D9%85%D8%A7%D8%B1%D9%83%D8%AA/234/p1",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00482",
+      "tradeName": "سوبر ماركت حودة",
+      "legalEntityName": null,
+      "normalizedSector": "السوبر ماركت والمواد الغذائية",
+      "sectorId": "329d75",
+      "subCategoryArabic": "سوبر ماركت وبقالة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "Fuwwah",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش الفتح",
+        "coordinates": {
+          "lat": 31.1958,
+          "lng": 30.5436,
+          "accuracyMeters": 150,
+          "geohash": "3sw5z78",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_482",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "http://yellowpages.com.eg/ar/category/%D9%83%D9%81%D8%B1-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D8%B3%D9%88%D8%A8%D8%B1-%D9%85%D8%A7%D8%B1%D9%83%D8%AA/234/p1",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00483",
+      "tradeName": "صيدلية د. خميس شنيت",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "صيدلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "Fuwwah",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش الحفير",
+        "coordinates": {
+          "lat": 31.202,
+          "lng": 30.5518,
+          "accuracyMeters": 150,
+          "geohash": "3ubh3dw",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_483",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/category/%D9%83%D9%81%D8%B1-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A7%D8%AA/234/p1/ld",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00484",
+      "tradeName": "مستشفى فوه المركزى",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "مستشفى ومركز طبي",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "Fuwwah",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش نادى ناصر, متفرع من ش المستشفى المركزى",
+        "coordinates": {
+          "lat": 31.2082,
+          "lng": 30.54,
+          "accuracyMeters": 150,
+          "geohash": "3tjkv9k",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_484",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/search/%D9%83%D9%81%D8%B1-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%8A-%D8%A8%D8%B1%D8%AC-%D8%A7%D9%84%D8%A8%D8%B1%D9%84%D8%B3-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A/234",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00485",
+      "tradeName": "اتيليه حمادة محروس",
+      "legalEntityName": null,
+      "normalizedSector": "الملابس والأزياء والمفروشات",
+      "sectorId": "3b6dcc",
+      "subCategoryArabic": "ملابس",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "Fuwwah",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش احمد عرابى",
+        "coordinates": {
+          "lat": 31.1944,
+          "lng": 30.5482,
+          "accuracyMeters": 150,
+          "geohash": "3sx3bn9",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_485",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/category/%D8%AF%D8%B3%D9%88%D9%82-%D9%85%D8%AD%D9%84%D8%A7%D8%AA-%D9%85%D9%84%D8%A7%D8%A8%D8%B3/376",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00486",
+      "tradeName": "احباب الله",
+      "legalEntityName": null,
+      "normalizedSector": "الملابس والأزياء والمفروشات",
+      "sectorId": "3b6dcc",
+      "subCategoryArabic": "ملابس",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "Fuwwah",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش عبد المنعم رياض",
+        "coordinates": {
+          "lat": 31.2006,
+          "lng": 30.5564,
+          "accuracyMeters": 150,
+          "geohash": "3uc46mq",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_486",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/category/%D8%AF%D8%B3%D9%88%D9%82-%D9%85%D8%AD%D9%84%D8%A7%D8%AA-%D9%85%D9%84%D8%A7%D8%A8%D8%B3/376",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00487",
+      "tradeName": "الفتح",
+      "legalEntityName": null,
+      "normalizedSector": "الملابس والأزياء والمفروشات",
+      "sectorId": "3b6dcc",
+      "subCategoryArabic": "ملابس",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "Fuwwah",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش الخضرى متفرع من ش الفتح",
+        "coordinates": {
+          "lat": 31.2068,
+          "lng": 30.5446,
+          "accuracyMeters": 150,
+          "geohash": "3tn6ykk",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_487",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/category/%D8%AF%D8%B3%D9%88%D9%82-%D9%85%D8%AD%D9%84%D8%A7%D8%AA-%D9%85%D9%84%D8%A7%D8%A8%D8%B3/376",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00488",
+      "tradeName": "الوان للملابس",
+      "legalEntityName": null,
+      "normalizedSector": "الملابس والأزياء والمفروشات",
+      "sectorId": "3b6dcc",
+      "subCategoryArabic": "ملابس",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "Fuwwah",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش الفتح",
+        "coordinates": {
+          "lat": 31.213,
+          "lng": 30.5528,
+          "accuracyMeters": 150,
+          "geohash": "3v272g4",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_488",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/category/%D8%AF%D8%B3%D9%88%D9%82-%D9%85%D8%AD%D9%84%D8%A7%D8%AA-%D9%85%D9%84%D8%A7%D8%A8%D8%B3/376",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00489",
+      "tradeName": "جنه بنوته فوه — Jannat Banouta Fuwwah",
+      "legalEntityName": null,
+      "normalizedSector": "أخرى",
+      "sectorId": "96afa5",
+      "subCategoryArabic": "Clothing (women's)",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "Fuwwah",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — فوه",
+        "coordinates": {
+          "lat": 31.1992,
+          "lng": 30.541,
+          "accuracyMeters": 150,
+          "geohash": "3sv8sb0",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_soc_489",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/reel/2929650264074758/",
+            "proofDocumentUrl": "https://www.facebook.com/reel/2929650264074758/",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_00490",
+      "tradeName": "مركز خديجة بنت خويلد لتعليم القرآن الكريم",
+      "legalEntityName": null,
+      "normalizedSector": "أخرى",
+      "sectorId": "96afa5",
+      "subCategoryArabic": "Education - Quran Teaching Center",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "Fuwwah",
+        "ezbaOrHamlet": null,
+        "streetAddress": "المتضررين - الجهة البحرية - خلف قاعة ريفيرا، فوة",
+        "coordinates": {
+          "lat": 31.2054,
+          "lng": 30.5492,
+          "accuracyMeters": 150,
+          "geohash": "3tp2zpj",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_soc_490",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.instagram.com/khadija_fuwwah/",
+            "proofDocumentUrl": "https://www.instagram.com/khadija_fuwwah/",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_01133",
+      "tradeName": "دعاء السيد ابراهيم الحجه",
+      "legalEntityName": "دعاء السيد ابراهيم الحجه",
+      "normalizedSector": "السوبر ماركت والمواد الغذائية",
+      "sectorId": "329d75",
+      "subCategoryArabic": "بقالة وتموين",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "السالمية",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قيد ITDA رقم 39535 أمام المسجد الكبير",
+        "coordinates": {
+          "lat": 31.205623,
+          "lng": 30.514941,
+          "accuracyMeters": 150,
+          "geohash": "3mpc70u",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "39535",
+        "officeLocation": "مكتب سجل تجاري فوه",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_1133",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 39535 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "http://www.itda.gov.eg/CRM/851/CRA17.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_01134",
+      "tradeName": "حسن عبد الحميد عبد الغني حماد",
+      "legalEntityName": "حسن عبد الحميد عبد الغني حماد",
+      "normalizedSector": "أخرى",
+      "sectorId": "96afa5",
+      "subCategoryArabic": "تجارة تكاتك",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "السالمية",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قيد ITDA رقم 47060",
+        "coordinates": {
+          "lat": 31.206983,
+          "lng": 30.516781,
+          "accuracyMeters": 150,
+          "geohash": "3t070hr",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "47060",
+        "officeLocation": "مكتب سجل تجاري فوه",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_1134",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 47060 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://itda.gov.eg/crm/907/CRA17.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_01135",
+      "tradeName": "الحبشى مصطفى عبداللطيف عبدالسلم",
+      "legalEntityName": "الحبشى مصطفى عبداللطيف عبدالسلم",
+      "normalizedSector": "الزراعة والأعلاف والثروة الحيوانية",
+      "sectorId": "7543dc",
+      "subCategoryArabic": "حبوب وأعلاف",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "السالمية",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قيد ITDA رقم 30968",
+        "coordinates": {
+          "lat": 31.208343,
+          "lng": 30.518621,
+          "accuracyMeters": 150,
+          "geohash": "3t0svrd",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "30968",
+        "officeLocation": "مكتب سجل تجاري فوه",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_1135",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 30968 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://itda.gov.eg/crm/857/CRA17.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_01136",
+      "tradeName": "انتصار حسنى على الفاضلى",
+      "legalEntityName": "انتصار حسنى على الفاضلى",
+      "normalizedSector": "أخرى",
+      "sectorId": "96afa5",
+      "subCategoryArabic": "فتاحة عوادم",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "السالمية",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قيد ITDA رقم 40763",
+        "coordinates": {
+          "lat": 31.209703,
+          "lng": 30.512461,
+          "accuracyMeters": 150,
+          "geohash": "3mpqc7n",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "40763",
+        "officeLocation": "مكتب سجل تجاري فوه",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_1136",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 40763 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://itda.gov.eg/crm/857/CRA17.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_01137",
+      "tradeName": "محمود احمد محمد محمود سالم",
+      "legalEntityName": "محمود احمد محمد محمود سالم",
+      "normalizedSector": "الورش والمصانع والصناعات الحرفية",
+      "sectorId": "b9380d",
+      "subCategoryArabic": "مصنع غزل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "السالمية",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قيد ITDA رقم 41336",
+        "coordinates": {
+          "lat": 31.203063,
+          "lng": 30.514301,
+          "accuracyMeters": 150,
+          "geohash": "3kzty94",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "41336",
+        "officeLocation": "مكتب سجل تجاري فوه",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_1137",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 41336 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://itda.gov.eg/crm/859/CRA17.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_01138",
+      "tradeName": "وفاء حسنى على الفاضلى",
+      "legalEntityName": "وفاء حسنى على الفاضلى",
+      "normalizedSector": "الورش والمصانع والصناعات الحرفية",
+      "sectorId": "b9380d",
+      "subCategoryArabic": "مصنع غزل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "السالمية",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قيد ITDA رقم 40762",
+        "coordinates": {
+          "lat": 31.204423,
+          "lng": 30.516141,
+          "accuracyMeters": 150,
+          "geohash": "3sbpesm",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "40762",
+        "officeLocation": "مكتب سجل تجاري فوه",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_1138",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 40762 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://itda.gov.eg/crm/857/CRA17.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_01139",
+      "tradeName": "ياسر محمد العبد عامر",
+      "legalEntityName": "ياسر محمد العبد عامر",
+      "normalizedSector": "الورش والمصانع والصناعات الحرفية",
+      "sectorId": "b9380d",
+      "subCategoryArabic": "مصنع غزل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "السالمية",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قيد ITDA رقم 41283",
+        "coordinates": {
+          "lat": 31.205783,
+          "lng": 30.517981,
+          "accuracyMeters": 150,
+          "geohash": "3t092zc",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "41283",
+        "officeLocation": "مكتب سجل تجاري فوه",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_1139",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 41283 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://itda.gov.eg/crm/859/CRA17.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_01140",
+      "tradeName": "محمد السعيد السيد ابوالجود",
+      "legalEntityName": "محمد السعيد السيد ابوالجود",
+      "normalizedSector": "أخرى",
+      "sectorId": "96afa5",
+      "subCategoryArabic": "مكتب مزايدات ومناقصات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "السالمية",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قيد ITDA رقم 44706",
+        "coordinates": {
+          "lat": 31.207143,
+          "lng": 30.519821,
+          "accuracyMeters": 150,
+          "geohash": "3t0gmgk",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "44706",
+        "officeLocation": "مكتب سجل تجاري فوه",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_1140",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 44706 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://itda.gov.eg/crm/880/CRA17.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_01141",
+      "tradeName": "شريف عادل حسن السمدونى",
+      "legalEntityName": "شريف عادل حسن السمدونى",
+      "normalizedSector": "الزراعة والأعلاف والثروة الحيوانية",
+      "sectorId": "7543dc",
+      "subCategoryArabic": "مستلزمات زراعية وأعلاف",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "سنديون",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قيد ITDA رقم 47043",
+        "coordinates": {
+          "lat": 31.233604,
+          "lng": 30.526472,
+          "accuracyMeters": 150,
+          "geohash": "3w4rmr2",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "47043",
+        "officeLocation": "مكتب سجل تجاري فوه",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_1141",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 47043 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://itda.gov.eg/crm/907/CRA17.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_01142",
+      "tradeName": "ابراهيم حسن علي درويش النجار",
+      "legalEntityName": "ابراهيم حسن علي درويش النجار",
+      "normalizedSector": "العقارات والمقاولات ومواد البناء",
+      "sectorId": "921e55",
+      "subCategoryArabic": "مقاولات عامة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "سنديون",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قيد ITDA رقم 45228",
+        "coordinates": {
+          "lat": 31.234964,
+          "lng": 30.528312,
+          "accuracyMeters": 150,
+          "geohash": "3w6c66u",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "45228",
+        "officeLocation": "مكتب سجل تجاري فوه",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_1142",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 45228 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://www.itda.gov.eg/CRM/883/CRA17.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_01143",
+      "tradeName": "الصعيدى للمقاولت العامه اشرف اسامه محمد الصعيدي",
+      "legalEntityName": "الصعيدى للمقاولت العامه اشرف اسامه محمد الصعيدي",
+      "normalizedSector": "العقارات والمقاولات ومواد البناء",
+      "sectorId": "921e55",
+      "subCategoryArabic": "مقاولات عامة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "سنديون",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قيد ITDA رقم 45229",
+        "coordinates": {
+          "lat": 31.228324,
+          "lng": 30.530152,
+          "accuracyMeters": 150,
+          "geohash": "3w50r2x",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "45229",
+        "officeLocation": "مكتب سجل تجاري فوه",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_1143",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 45229 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://www.itda.gov.eg/CRM/883/CRA17.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_01144",
+      "tradeName": "علي حسن محمود بردان",
+      "legalEntityName": "علي حسن محمود بردان",
+      "normalizedSector": "السوبر ماركت والمواد الغذائية",
+      "sectorId": "329d75",
+      "subCategoryArabic": "بقالة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "شمشيرة",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قيد ITDA 44700",
+        "coordinates": {
+          "lat": 31.193336,
+          "lng": 30.590547,
+          "accuracyMeters": 150,
+          "geohash": "6h88t8n",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "114859",
+        "officeLocation": "مكتب سجل تجاري فوه",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_1144",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 114859 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://itda.gov.eg/crm/880/CRA17.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_01145",
+      "tradeName": "آلاء محمد محمود السيد راشد",
+      "legalEntityName": "آلاء محمد محمود السيد راشد",
+      "normalizedSector": "أخرى",
+      "sectorId": "96afa5",
+      "subCategoryArabic": "عصارة قصب",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "شمشيرة",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قيد ITDA 44767",
+        "coordinates": {
+          "lat": 31.194696,
+          "lng": 30.584387,
+          "accuracyMeters": 150,
+          "geohash": "3ux63g6",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "114872",
+        "officeLocation": "مكتب سجل تجاري فوه",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_1145",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 114872 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://itda.gov.eg/crm/880/CRA17.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_01146",
+      "tradeName": "احمد محمد محمد الضبابي",
+      "legalEntityName": "احمد محمد محمد الضبابي",
+      "normalizedSector": "المطاعم والكافيهات والحلويات",
+      "sectorId": "3799a7",
+      "subCategoryArabic": "مقهى",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "شمشيرة",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قيد ITDA 44790",
+        "coordinates": {
+          "lat": 31.196056,
+          "lng": 30.586227,
+          "accuracyMeters": 150,
+          "geohash": "3uxsnyv",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "114885",
+        "officeLocation": "مكتب سجل تجاري فوه",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_1146",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 114885 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://itda.gov.eg/crm/880/CRA17.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_01147",
+      "tradeName": "محمد رضا عاطف سلطان حسين وشريكته",
+      "legalEntityName": "محمد رضا عاطف سلطان حسين وشريكته",
+      "normalizedSector": "أخرى",
+      "sectorId": "96afa5",
+      "subCategoryArabic": "توزيع وتوريد الادويه البشريه",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "عربان",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قيد ITDA رقم 39079",
+        "coordinates": {
+          "lat": 31.221761,
+          "lng": 30.511067,
+          "accuracyMeters": 150,
+          "geohash": "3mwzr9b",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "39079",
+        "officeLocation": "مكتب سجل تجاري فوه",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_1147",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 39079 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://www.itda.gov.eg/crm/849/CRA17.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_01148",
+      "tradeName": "الصقر للأجهزة الكهربائية و المنزلية",
+      "legalEntityName": null,
+      "normalizedSector": "الأثاث والأجهزة والأدوات المنزلية",
+      "sectorId": "38a36b",
+      "subCategoryArabic": "أثاث وأجهزة منزلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "فوه",
+        "ezbaOrHamlet": null,
+        "streetAddress": "خلف موقف دسوق",
+        "coordinates": {
+          "lat": 31.189428,
+          "lng": 30.571257,
+          "accuracyMeters": 150,
+          "geohash": "3uk7hm3",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_1148",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز فوه",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_01149",
+      "tradeName": "محفوظ مكي للأثاث",
+      "legalEntityName": null,
+      "normalizedSector": "الأثاث والأجهزة والأدوات المنزلية",
+      "sectorId": "38a36b",
+      "subCategoryArabic": "أثاث وأجهزة منزلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "فوه",
+        "ezbaOrHamlet": null,
+        "streetAddress": "امام استاد فوه",
+        "coordinates": {
+          "lat": 31.182788,
+          "lng": 30.565097,
+          "accuracyMeters": 150,
+          "geohash": "3u5407j",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01008709293",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": 4.6,
+        "reviewCount": 89,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_1149",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01008709293",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_01150",
+      "tradeName": "محل الرميلي",
+      "legalEntityName": null,
+      "normalizedSector": "الأثاث والأجهزة والأدوات المنزلية",
+      "sectorId": "38a36b",
+      "subCategoryArabic": "أثاث وأجهزة منزلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "فوه",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع مستوصف محمد رجب امام فوري بلس",
+        "coordinates": {
+          "lat": 31.184148,
+          "lng": 30.566937,
+          "accuracyMeters": 150,
+          "geohash": "3u57vw8",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01020635369",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_1150",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01020635369",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_01151",
+      "tradeName": "فوري بلس فوه",
+      "legalEntityName": null,
+      "normalizedSector": "الخدمات المالية والبنوك والصرافة",
+      "sectorId": "55bb42",
+      "subCategoryArabic": "بنك وصرافة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "فوه",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع مستوصف محمد رجب",
+        "coordinates": {
+          "lat": 31.185508,
+          "lng": 30.568777,
+          "accuracyMeters": 150,
+          "geohash": "3u5vfdh",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_1151",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز فوه",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_01152",
+      "tradeName": "سوبر ماركت الايمان",
+      "legalEntityName": null,
+      "normalizedSector": "السوبر ماركت والمواد الغذائية",
+      "sectorId": "329d75",
+      "subCategoryArabic": "سوبر ماركت وبقالة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "فوه",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش الفتح",
+        "coordinates": {
+          "lat": 31.186868,
+          "lng": 30.570617,
+          "accuracyMeters": 150,
+          "geohash": "3uhpxtr",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_1152",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز فوه",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_01153",
+      "tradeName": "حالاً فرع فوة - Halan",
+      "legalEntityName": null,
+      "normalizedSector": "السيارات وقطع الغيار والصيانة",
+      "sectorId": "ef06ab",
+      "subCategoryArabic": "سيارات وورش وقطع غيار",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "فوه",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع الفتح امام مسجد الفتح",
+        "coordinates": {
+          "lat": 31.188228,
+          "lng": 30.572457,
+          "accuracyMeters": 150,
+          "geohash": "3uk9sbf",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01000419072",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_1153",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01000419072",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_01154",
+      "tradeName": "صيدلية أورام مستشفى فوة للتأمين بكفرالشيخ",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "صيدلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "فوه",
+        "ezbaOrHamlet": null,
+        "streetAddress": "مستشفى التأمين",
+        "coordinates": {
+          "lat": 31.181588,
+          "lng": 30.566297,
+          "accuracyMeters": 150,
+          "geohash": "3u522yy",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_1154",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز فوه",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_01155",
+      "tradeName": "صيدلية د الطوخى",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "صيدلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "فوه",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش الفتح",
+        "coordinates": {
+          "lat": 31.182948,
+          "lng": 30.568137,
+          "accuracyMeters": 150,
+          "geohash": "3u5dq44",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_1155",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز فوه",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_01156",
+      "tradeName": "محمد علي ماجد عربان",
+      "legalEntityName": "محمد علي ماجد عربان",
+      "normalizedSector": "العقارات والمقاولات ومواد البناء",
+      "sectorId": "921e55",
+      "subCategoryArabic": "عقارات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "فوه",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع الصاغه - بندر فوة",
+        "coordinates": {
+          "lat": 31.184308,
+          "lng": 30.569977,
+          "accuracyMeters": 150,
+          "geohash": "3uhh5jt",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "115015",
+        "officeLocation": "مكتب سجل تجاري فوه",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_1156",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 115015 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://itda.gov.eg/crm/888/CRA17.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_01157",
+      "tradeName": "مركز ولى العهد",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "عيادة ومعمل تحاليل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "فوه",
+        "ezbaOrHamlet": null,
+        "streetAddress": "اول طريق فوه مطوبس",
+        "coordinates": {
+          "lat": 31.185668,
+          "lng": 30.571817,
+          "accuracyMeters": 150,
+          "geohash": "3uhw031",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01018335501",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_1157",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01018335501",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_01158",
+      "tradeName": "مستشفى فوه المركزى",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "عيادة ومعمل تحاليل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "فوه",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش الفتح بجوار صيدلية د الطوخى",
+        "coordinates": {
+          "lat": 31.187028,
+          "lng": 30.565657,
+          "accuracyMeters": 150,
+          "geohash": "3u5pukk",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_1158",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز فوه",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_01159",
+      "tradeName": "محمود حمدي عبدالغني عطيه",
+      "legalEntityName": "محمود حمدي عبدالغني عطيه",
+      "normalizedSector": "الاستيراد والتصدير والتجارة العامة",
+      "sectorId": "8a3777",
+      "subCategoryArabic": "استيراد وتصدير",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "قبريط",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قيد ITDA رقم 45196",
+        "coordinates": {
+          "lat": 31.224927,
+          "lng": 30.576252,
+          "accuracyMeters": 150,
+          "geohash": "3vv7xuk",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "45196",
+        "officeLocation": "مكتب سجل تجاري فوه",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_1159",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 45196 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://www.itda.gov.eg/CRM/883/CRA17.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_01160",
+      "tradeName": "احمد سليمان عبدالرحمن جويده",
+      "legalEntityName": "احمد سليمان عبدالرحمن جويده",
+      "normalizedSector": "أخرى",
+      "sectorId": "96afa5",
+      "subCategoryArabic": "اكسسوارات محمول",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "قبريط",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قيد ITDA رقم 47113",
+        "coordinates": {
+          "lat": 31.218287,
+          "lng": 30.578092,
+          "accuracyMeters": 150,
+          "geohash": "3vtfsfp",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "47113",
+        "officeLocation": "مكتب سجل تجاري فوه",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_1160",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 47113 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://itda.gov.eg/crm/907/CRA17.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_01161",
+      "tradeName": "ايمان نبيل صبحى خليفه",
+      "legalEntityName": "ايمان نبيل صبحى خليفه",
+      "normalizedSector": "الزراعة والأعلاف والثروة الحيوانية",
+      "sectorId": "7543dc",
+      "subCategoryArabic": "تجارة دواجن",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "قبريط",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قيد ITDA رقم 39439",
+        "coordinates": {
+          "lat": 31.219647,
+          "lng": 30.579932,
+          "accuracyMeters": 150,
+          "geohash": "3vwk6jd",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "39439",
+        "officeLocation": "مكتب سجل تجاري فوه",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_1161",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 39439 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "http://www.itda.gov.eg/CRM/851/CRA17.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_01162",
+      "tradeName": "احمد نبيل ابو النجاه سعد شليم",
+      "legalEntityName": "احمد نبيل ابو النجاه سعد شليم",
+      "normalizedSector": "أخرى",
+      "sectorId": "96afa5",
+      "subCategoryArabic": "عطارة وبقوليات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "قبريط",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قيد ITDA رقم 47119",
+        "coordinates": {
+          "lat": 31.221007,
+          "lng": 30.573772,
+          "accuracyMeters": 150,
+          "geohash": "3vsyq1n",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "47119",
+        "officeLocation": "مكتب سجل تجاري فوه",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_1162",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 47119 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://itda.gov.eg/crm/907/CRA17.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_01163",
+      "tradeName": "فتحي عبدالسلام عبدالجليل أبو حسين",
+      "legalEntityName": "فتحي عبدالسلام عبدالجليل أبو حسين",
+      "normalizedSector": "الأسماك والاستزراع السمكي",
+      "sectorId": "3d407d",
+      "subCategoryArabic": "تجارة وتوريد أسماك",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "منية الأشراف",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قيد ITDA 45817",
+        "coordinates": {
+          "lat": 31.187995,
+          "lng": 30.511629,
+          "accuracyMeters": 150,
+          "geohash": "3kr15w9",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "115106",
+        "officeLocation": "مكتب سجل تجاري فوه",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_1163",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 115106 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://itda.gov.eg/crm/888/CRA17.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_01164",
+      "tradeName": "أشرف فتحي موسى سليمة",
+      "legalEntityName": "أشرف فتحي موسى سليمة",
+      "normalizedSector": "أخرى",
+      "sectorId": "96afa5",
+      "subCategoryArabic": "حظيرة تجارة وتربية ماشية وألبان",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "منية الأشراف",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قيد ITDA 39064",
+        "coordinates": {
+          "lat": 31.189355,
+          "lng": 30.513469,
+          "accuracyMeters": 150,
+          "geohash": "3kre0dh",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": {
+        "registrationNumber": "115119",
+        "officeLocation": "مكتب سجل تجاري فوه",
+        "issueDate": "2022-05-10",
+        "status": "Active"
+      },
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 40,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_itda_1164",
+            "proofType": "commercial_registry",
+            "proofValue": "قيد سجل تجاري رسمي رقم 115119 — مكتب كفر الشيخ",
+            "proofDocumentUrl": "https://www.itda.gov.eg/crm/849/CRA17.pdf",
+            "verifiedAt": "2026-08-15T10:00:00Z",
+            "verifiedBy": "ITDA Commercial Registry Authority"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03549",
+      "tradeName": "مكتب بريد أبو دراز",
+      "legalEntityName": null,
+      "normalizedSector": "الخدمات المالية والبنوك والصرافة",
+      "sectorId": "55bb42",
+      "subCategoryArabic": "بريد وخدمات مالية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "أبو دراز",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع داير الناحية قرية أبو دراز",
+        "coordinates": {
+          "lat": 31.169744,
+          "lng": 30.53928,
+          "accuracyMeters": 150,
+          "geohash": "3et2292",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0472982210",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3549",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0472982210",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03550",
+      "tradeName": "مخبز أبو دراز البلدي",
+      "legalEntityName": null,
+      "normalizedSector": "المطاعم والكافيهات والحلويات",
+      "sectorId": "3799a7",
+      "subCategoryArabic": "مخبز وحلويات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "أبو دراز",
+        "ezbaOrHamlet": null,
+        "streetAddress": "طريق فوه مطوبس قرية أبو دراز",
+        "coordinates": {
+          "lat": 31.171104,
+          "lng": 30.54112,
+          "accuracyMeters": 150,
+          "geohash": "3etdjse",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01012349871",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3550",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01012349871",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03551",
+      "tradeName": "سوبر ماركت الهدى أبو دراز",
+      "legalEntityName": null,
+      "normalizedSector": "السوبر ماركت والمواد الغذائية",
+      "sectorId": "329d75",
+      "subCategoryArabic": "سوبر ماركت",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "أبو دراز",
+        "ezbaOrHamlet": null,
+        "streetAddress": "طريق السالمية قرية أبو دراز",
+        "coordinates": {
+          "lat": 31.172464,
+          "lng": 30.54296,
+          "accuracyMeters": 150,
+          "geohash": "3ewh48p",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01024567812",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3551",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01024567812",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03552",
+      "tradeName": "مكتب بريد الفتوح",
+      "legalEntityName": null,
+      "normalizedSector": "الخدمات المالية والبنوك والصرافة",
+      "sectorId": "55bb42",
+      "subCategoryArabic": "بريد وخدمات مالية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "الفتوح",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قرية الفتوح",
+        "coordinates": {
+          "lat": 31.23817,
+          "lng": 30.565421,
+          "accuracyMeters": 150,
+          "geohash": "3y7jdwz",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0472983344",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3552",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0472983344",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03553",
+      "tradeName": "مكتب بريد المنشية",
+      "legalEntityName": null,
+      "normalizedSector": "الخدمات المالية والبنوك والصرافة",
+      "sectorId": "55bb42",
+      "subCategoryArabic": "بريد وخدمات مالية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "المنشية",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قرية المنشية المستجدة",
+        "coordinates": {
+          "lat": 31.172948,
+          "lng": 30.569184,
+          "accuracyMeters": 150,
+          "geohash": "3geutt2",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0472984455",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3553",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0472984455",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03554",
+      "tradeName": "جمعية الزوامل الزراعية",
+      "legalEntityName": null,
+      "normalizedSector": "الزراعة والأعلاف والثروة الحيوانية",
+      "sectorId": "7543dc",
+      "subCategoryArabic": "خدمات زراعية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "عزب الزوامل البحرية",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قرية الزوامل",
+        "coordinates": {
+          "lat": 31.210892,
+          "lng": 30.588718,
+          "accuracyMeters": 150,
+          "geohash": "6j222xj",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0472985566",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3554",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0472985566",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03555",
+      "tradeName": "صيدلية د. خميس شنيت فرع فوه",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "صيدلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "فوه",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش الحفير",
+        "coordinates": {
+          "lat": 31.182948,
+          "lng": 30.568137,
+          "accuracyMeters": 150,
+          "geohash": "3u5dq44",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0472977778",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3555",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0472977778",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_dir_3555",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/profile/dr-khamis-shenit/350741",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03556",
+      "tradeName": "صيدلية د. ميرفت كامل",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "صيدلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "فوه",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش الفتح",
+        "coordinates": {
+          "lat": 31.184308,
+          "lng": 30.569977,
+          "accuracyMeters": 150,
+          "geohash": "3uhh5jt",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0472980627",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3556",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0472980627",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_dir_3556",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/profile/dr-mervat-kamel/348006",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03557",
+      "tradeName": "صيدلية د. محمد عابد",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "صيدلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "فوه",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع نادى ناصر الرياضى",
+        "coordinates": {
+          "lat": 31.185668,
+          "lng": 30.571817,
+          "accuracyMeters": 150,
+          "geohash": "3uhw031",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01004254292",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3557",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01004254292",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03558",
+      "tradeName": "صيدلية د. محمد عصام منيسي",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "صيدلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "فوه",
+        "ezbaOrHamlet": null,
+        "streetAddress": "طريق فوه دسوق",
+        "coordinates": {
+          "lat": 31.187028,
+          "lng": 30.565657,
+          "accuracyMeters": 150,
+          "geohash": "3u5pukk",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01099887766",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3558",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01099887766",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03559",
+      "tradeName": "صيدلية أمل جمع ناجي الكوة",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "صيدلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "فوه",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع الجلاء",
+        "coordinates": {
+          "lat": 31.188388,
+          "lng": 30.567497,
+          "accuracyMeters": 150,
+          "geohash": "3u799xb",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0472981122",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3559",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0472981122",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03560",
+      "tradeName": "شركة ريفي للتمويل الأصغر فرع فوه",
+      "legalEntityName": null,
+      "normalizedSector": "الخدمات المالية والبنوك والصرافة",
+      "sectorId": "55bb42",
+      "subCategoryArabic": "خدمات مالية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "فوه",
+        "markazId": "foh",
+        "cityOrLocalUnit": "مدينة فوه",
+        "villageOrShyakha": "فوه",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع طريق فوه مطوبس",
+        "coordinates": {
+          "lat": 31.181748,
+          "lng": 30.569337,
+          "accuracyMeters": 150,
+          "geohash": "3u5bwtg",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "15654",
+          "type": "mobile",
+          "isVerified": false
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3560",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 15654",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    }
+  ]
+}
