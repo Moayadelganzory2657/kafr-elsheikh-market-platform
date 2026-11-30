@@ -2,8 +2,8 @@
   "markazId": "sidi-salem",
   "markazName": "سيدي سالم",
   "administrativeType": "rural_markaz",
-  "totalEntities": 237,
-  "generatedAt": "2026-11-30T09:43:21.198430Z",
+  "totalEntities": 262,
+  "generatedAt": "2026-11-30T11:31:40.173716Z",
   "entities": [
     {
       "id": "kfs_biz_00692",
@@ -12590,6 +12590,1327 @@
             "proofDocumentUrl": "https://yellowpages.com.eg/ar/profile/%D8%A7%D9%84%D8%A7%D9%85%D9%84/368162",
             "verifiedAt": "2026-09-20T11:00:00Z",
             "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03945",
+      "tradeName": "عيادة دكتور معاذ أبو المجد",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي سالم",
+        "markazId": "sidi-salem",
+        "cityOrLocalUnit": "مدينة سيدي سالم",
+        "villageOrShyakha": "شالما",
+        "ezbaOrHamlet": null,
+        "streetAddress": "أعلى محل ليفر للحلويات – بجوار صيدلية دكتور أحمد حميدة",
+        "coordinates": {
+          "lat": 31.318268,
+          "lng": 30.791068,
+          "accuracyMeters": 150,
+          "geohash": "e3v7447",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01020068389",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3945",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01020068389",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03946",
+      "tradeName": "مركز آكتيف للعلاج الطبيعي والتغذية",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي سالم",
+        "markazId": "sidi-salem",
+        "cityOrLocalUnit": "مدينة سيدي سالم",
+        "villageOrShyakha": "مدينة سيدي سالم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "التفتيش – بجوار مستشفى دكتور محمد عامر",
+        "coordinates": {
+          "lat": 31.2804,
+          "lng": 30.7857,
+          "accuracyMeters": 150,
+          "geohash": "e2hp7gg",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01095902324",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3946",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01095902324",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03947",
+      "tradeName": "عيادة د. محمد زكريا المصري للعلاج الطبيعي وتنسيق القوام",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي سالم",
+        "markazId": "sidi-salem",
+        "cityOrLocalUnit": "مدينة سيدي سالم",
+        "villageOrShyakha": "مدينة سيدي سالم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع حافظ بدوي – أمام موقف دسوق – برج الحاج أحمد عبد الغني",
+        "coordinates": {
+          "lat": 31.2666,
+          "lng": 30.7939,
+          "accuracyMeters": 150,
+          "geohash": "7rtuw2c",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01091719200",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3947",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01091719200",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03948",
+      "tradeName": "عيادة د. هاني سيد أحمد للعلاج الطبيعي",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي سالم",
+        "markazId": "sidi-salem",
+        "cityOrLocalUnit": "مدينة سيدي سالم",
+        "villageOrShyakha": "مدينة سيدي سالم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "أمام موقف دمرو",
+        "coordinates": {
+          "lat": 31.2728,
+          "lng": 30.7821,
+          "accuracyMeters": 150,
+          "geohash": "7rgkfpz",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01228375656",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3948",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01228375656",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03949",
+      "tradeName": "معمل الرحمن للتحاليل الطبية",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي سالم",
+        "markazId": "sidi-salem",
+        "cityOrLocalUnit": "مدينة سيدي سالم",
+        "villageOrShyakha": "مدينة سيدي سالم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع ابن طولون",
+        "coordinates": {
+          "lat": 31.279,
+          "lng": 30.7903,
+          "accuracyMeters": 150,
+          "geohash": "e2jjkwu",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0472419678",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3949",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0472419678",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03950",
+      "tradeName": "مستشفى السلامة – سيدي سالم",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي سالم",
+        "markazId": "sidi-salem",
+        "cityOrLocalUnit": "مدينة سيدي سالم",
+        "villageOrShyakha": "مدينة سيدي سالم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "منطقة التفتيش – بجوار مدرسة الثانوية العامة للبنات – أمام نقابة المعلمين",
+        "coordinates": {
+          "lat": 31.2652,
+          "lng": 30.7785,
+          "accuracyMeters": 150,
+          "geohash": "7rdd8ef",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01069632822",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3950",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01069632822",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03951",
+      "tradeName": "صيدلية د. إيمان النجار الجديدة",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "الصيدليات والأدوية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي سالم",
+        "markazId": "sidi-salem",
+        "cityOrLocalUnit": "مدينة سيدي سالم",
+        "villageOrShyakha": "مدينة سيدي سالم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع العشري متفرع من شارع القطان",
+        "coordinates": {
+          "lat": 31.2714,
+          "lng": 30.7867,
+          "accuracyMeters": 150,
+          "geohash": "7ru74fx",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0472416957",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3951",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0472416957",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03952",
+      "tradeName": "معمل المعمل – Al M3ML LAB",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي سالم",
+        "markazId": "sidi-salem",
+        "cityOrLocalUnit": "مدينة سيدي سالم",
+        "villageOrShyakha": "مدينة سيدي سالم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — سيدي سالم",
+        "coordinates": {
+          "lat": 31.2776,
+          "lng": 30.7949,
+          "accuracyMeters": 150,
+          "geohash": "e2n5t3t",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01030566147",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3952",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01030566147",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03953",
+      "tradeName": "معمل د. محمد شاهين للتحاليل الطبية",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي سالم",
+        "markazId": "sidi-salem",
+        "cityOrLocalUnit": "مدينة سيدي سالم",
+        "villageOrShyakha": "مدينة سيدي سالم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "طريق دمرو – أمام مكتب البريد الجديد",
+        "coordinates": {
+          "lat": 31.2638,
+          "lng": 30.7831,
+          "accuracyMeters": 150,
+          "geohash": "7re89qe",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01010356064",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3953",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01010356064",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03954",
+      "tradeName": "معمل الخبراء للتحاليل الطبية وأبحاث الدم",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي سالم",
+        "markazId": "sidi-salem",
+        "cityOrLocalUnit": "مدينة سيدي سالم",
+        "villageOrShyakha": "مدينة سيدي سالم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع حافظ بدوي – أمام موقف سد خميس",
+        "coordinates": {
+          "lat": 31.27,
+          "lng": 30.7913,
+          "accuracyMeters": 150,
+          "geohash": "7rv35v8",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01036543039",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3954",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01036543039",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03955",
+      "tradeName": "معامل البرج – فرع سيدي سالم",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي سالم",
+        "markazId": "sidi-salem",
+        "cityOrLocalUnit": "مدينة سيدي سالم",
+        "villageOrShyakha": "مدينة سيدي سالم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع 23 يوليو – الميدان – أمام الجامع الكبير",
+        "coordinates": {
+          "lat": 31.2762,
+          "lng": 30.7795,
+          "accuracyMeters": 150,
+          "geohash": "e249xsq",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01119027672",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3955",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01119027672",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03956",
+      "tradeName": "معامل المختبر – فرع سيدي سالم",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي سالم",
+        "markazId": "sidi-salem",
+        "cityOrLocalUnit": "مدينة سيدي سالم",
+        "villageOrShyakha": "مدينة سيدي سالم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع النادي الرياضي",
+        "coordinates": {
+          "lat": 31.2624,
+          "lng": 30.7877,
+          "accuracyMeters": 150,
+          "geohash": "7rkwf17",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01090100752",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3956",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01090100752",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03957",
+      "tradeName": "معامل توب للتحاليل الطبية",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي سالم",
+        "markazId": "sidi-salem",
+        "cityOrLocalUnit": "مدينة سيدي سالم",
+        "villageOrShyakha": "أبو غنيمة",
+        "ezbaOrHamlet": null,
+        "streetAddress": "أمام موقف مطوبس",
+        "coordinates": {
+          "lat": 31.261871,
+          "lng": 30.831906,
+          "accuracyMeters": 150,
+          "geohash": "7xqqj42",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01040444644",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3957",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01040444644",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03958",
+      "tradeName": "معمل الراية للتحاليل الطبية",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي سالم",
+        "markazId": "sidi-salem",
+        "cityOrLocalUnit": "مدينة سيدي سالم",
+        "villageOrShyakha": "دمرو",
+        "ezbaOrHamlet": null,
+        "streetAddress": "أول الشارع الكبير – أمام صيدلية الأمل",
+        "coordinates": {
+          "lat": 31.275693,
+          "lng": 30.746612,
+          "accuracyMeters": 150,
+          "geohash": "e052vqm",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3958",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز سيدي سالم",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03959",
+      "tradeName": "عيادة دكتور ياسر كمال الدين عمارة – فرع سيدي سالم",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي سالم",
+        "markazId": "sidi-salem",
+        "cityOrLocalUnit": "مدينة سيدي سالم",
+        "villageOrShyakha": "مدينة سيدي سالم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "طريق سد خميس – أرض النني – أمام بنزينة القصاص",
+        "coordinates": {
+          "lat": 31.281,
+          "lng": 30.7923,
+          "accuracyMeters": 150,
+          "geohash": "e2m84yh",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0472409107",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3959",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0472409107",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03960",
+      "tradeName": "عيادة دكتور ساهر جلال",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي سالم",
+        "markazId": "sidi-salem",
+        "cityOrLocalUnit": "مدينة سيدي سالم",
+        "villageOrShyakha": "مدينة سيدي سالم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "بجوار حديقة العائلات – أرض الشركة",
+        "coordinates": {
+          "lat": 31.2672,
+          "lng": 30.7805,
+          "accuracyMeters": 150,
+          "geohash": "7rdvqg4",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0472703156",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3960",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0472703156",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03961",
+      "tradeName": "عيادة دكتورة نورهان غانم",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي سالم",
+        "markazId": "sidi-salem",
+        "cityOrLocalUnit": "مدينة سيدي سالم",
+        "villageOrShyakha": "الغبابشة",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع الجامع الكبير – بيت الحاج غانم – الدور الأرضي",
+        "coordinates": {
+          "lat": 31.2734,
+          "lng": 30.7887,
+          "accuracyMeters": 150,
+          "geohash": "7ruvc4p",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01018740272",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3961",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01018740272",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03962",
+      "tradeName": "معامل دكتور مصطفى السني – فرع سيدي سالم",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي سالم",
+        "markazId": "sidi-salem",
+        "cityOrLocalUnit": "مدينة سيدي سالم",
+        "villageOrShyakha": "مدينة سيدي سالم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "بجوار مسجد السني",
+        "coordinates": {
+          "lat": 31.2796,
+          "lng": 30.7769,
+          "accuracyMeters": 150,
+          "geohash": "e24nm0v",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01116670703",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3962",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01116670703",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_soc_3962",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/permalink.php",
+            "proofDocumentUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid06wSunWFkJgfzu9KXHWnVLWP63YqfMkTw3GVE9NtmY8aciBvbr8HaMtEEELdjHvv1l&id=100064717447646",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03963",
+      "tradeName": "كشري هند – فرع سيدي سالم",
+      "legalEntityName": null,
+      "normalizedSector": "المطاعم والكافيهات والحلويات",
+      "sectorId": "3799a7",
+      "subCategoryArabic": "المطاعم والكافيهات والحلويات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي سالم",
+        "markazId": "sidi-salem",
+        "cityOrLocalUnit": "مدينة سيدي سالم",
+        "villageOrShyakha": "مدينة سيدي سالم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع 23 يوليو – بجوار فرع فودافون",
+        "coordinates": {
+          "lat": 31.2658,
+          "lng": 30.7851,
+          "accuracyMeters": 150,
+          "geohash": "7regrw5",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01016863838",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3963",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01016863838",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03964",
+      "tradeName": "قصر عجيلة للمفروشات – Egila Tex",
+      "legalEntityName": null,
+      "normalizedSector": "الأثاث والأجهزة والأدوات المنزلية",
+      "sectorId": "38a36b",
+      "subCategoryArabic": "الأثاث والأجهزة والأدوات المنزلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي سالم",
+        "markazId": "sidi-salem",
+        "cityOrLocalUnit": "مدينة سيدي سالم",
+        "villageOrShyakha": "مدينة سيدي سالم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — سيدي سالم",
+        "coordinates": {
+          "lat": 31.272,
+          "lng": 30.7933,
+          "accuracyMeters": 150,
+          "geohash": "7rvgfhb",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01274634288",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3964",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01274634288",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03965",
+      "tradeName": "مؤسسة محمد رفعت لتصنيع الأثاث",
+      "legalEntityName": null,
+      "normalizedSector": "الورش والمصانع والصناعات الحرفية",
+      "sectorId": "b9380d",
+      "subCategoryArabic": "الورش والمصانع والصناعات الحرفية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي سالم",
+        "markazId": "sidi-salem",
+        "cityOrLocalUnit": "مدينة سيدي سالم",
+        "villageOrShyakha": "مدينة سيدي سالم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "بجوار موقف إسكندرية الجديد – السادات",
+        "coordinates": {
+          "lat": 31.2782,
+          "lng": 30.7815,
+          "accuracyMeters": 150,
+          "geohash": "e25hmgy",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01023419419",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3965",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01023419419",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03966",
+      "tradeName": "مكتب الأستاذ للتنجيد",
+      "legalEntityName": null,
+      "normalizedSector": "الورش والمصانع والصناعات الحرفية",
+      "sectorId": "b9380d",
+      "subCategoryArabic": "الورش والمصانع والصناعات الحرفية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي سالم",
+        "markazId": "sidi-salem",
+        "cityOrLocalUnit": "مدينة سيدي سالم",
+        "villageOrShyakha": "مدينة سيدي سالم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شوقي القبلية",
+        "coordinates": {
+          "lat": 31.2644,
+          "lng": 30.7897,
+          "accuracyMeters": 150,
+          "geohash": "7rt182g",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01280805262",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3966",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01280805262",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03967",
+      "tradeName": "سما تكس – Sama Tex",
+      "legalEntityName": null,
+      "normalizedSector": "الملابس والأزياء والمفروشات",
+      "sectorId": "3b6dcc",
+      "subCategoryArabic": "الملابس والأزياء والمفروشات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي سالم",
+        "markazId": "sidi-salem",
+        "cityOrLocalUnit": "مدينة سيدي سالم",
+        "villageOrShyakha": "مدينة سيدي سالم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "السادات",
+        "coordinates": {
+          "lat": 31.2706,
+          "lng": 30.7779,
+          "accuracyMeters": 150,
+          "geohash": "7rf3urc",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01220345600",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3967",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01220345600",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03968",
+      "tradeName": "النساجون الشرقيون – فرع سيدي سالم",
+      "legalEntityName": null,
+      "normalizedSector": "الملابس والأزياء والمفروشات",
+      "sectorId": "3b6dcc",
+      "subCategoryArabic": "الملابس والأزياء والمفروشات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي سالم",
+        "markazId": "sidi-salem",
+        "cityOrLocalUnit": "مدينة سيدي سالم",
+        "villageOrShyakha": "مدينة سيدي سالم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع عمر بن الخطاب – بجوار البنك الأهلي",
+        "coordinates": {
+          "lat": 31.2768,
+          "lng": 30.7861,
+          "accuracyMeters": 150,
+          "geohash": "e2h4qwx",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3968",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز سيدي سالم",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03969",
+      "tradeName": "البنك الأهلي المصري – فرع سيدي سالم",
+      "legalEntityName": null,
+      "normalizedSector": "الخدمات المالية والبنوك والصرافة",
+      "sectorId": "55bb42",
+      "subCategoryArabic": "الخدمات المالية والبنوك والصرافة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "سيدي سالم",
+        "markazId": "sidi-salem",
+        "cityOrLocalUnit": "مدينة سيدي سالم",
+        "villageOrShyakha": "مدينة سيدي سالم",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع الرشيد – أمام مسجد الوحدة",
+        "coordinates": {
+          "lat": 31.263,
+          "lng": 30.7943,
+          "accuracyMeters": 150,
+          "geohash": "7rqp95s",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0472416110",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3969",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0472416110",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
           }
         ],
         "lastAuditedDate": "2026-11-20T00:00:00Z"

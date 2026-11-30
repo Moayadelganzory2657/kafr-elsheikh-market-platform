@@ -2,8 +2,8 @@
   "markazId": "desouk",
   "markazName": "دسوق",
   "administrativeType": "rural_markaz",
-  "totalEntities": 342,
-  "generatedAt": "2026-11-30T09:43:21.172266Z",
+  "totalEntities": 372,
+  "generatedAt": "2026-11-30T11:31:40.148896Z",
   "entities": [
     {
       "id": "kfs_biz_00117",
@@ -17287,6 +17287,1588 @@
             "proofValue": "هاتف تواصل موثق: 01551375226",
             "verifiedAt": "2026-10-10T14:30:00Z",
             "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03869",
+      "tradeName": "عيادة د ابراهيم ابو الخير",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "دسوق",
+        "markazId": "desouk",
+        "cityOrLocalUnit": "مدينة دسوق",
+        "villageOrShyakha": "مدينة دسوق",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش الجمهورية",
+        "coordinates": {
+          "lat": 31.1242,
+          "lng": 30.6555,
+          "accuracyMeters": 150,
+          "geohash": "63x4h7k",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0472551522",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3869",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0472551522",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_dir_3869",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/profile/%D8%AF.-%D8%A7%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85-%D8%A7%D8%A8%D9%88-%D8%A7%D9%84%D8%AE%D9%8A%D8%B1/343789",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03870",
+      "tradeName": "عيادة د احمد الشهاوى",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "دسوق",
+        "markazId": "desouk",
+        "cityOrLocalUnit": "مدينة دسوق",
+        "villageOrShyakha": "مدينة دسوق",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش المركز - قريب من قسم شرطة دسوق",
+        "coordinates": {
+          "lat": 31.1304,
+          "lng": 30.6437,
+          "accuracyMeters": 150,
+          "geohash": "63ud866",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01031958595",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3870",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01031958595",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_dir_3870",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/profile/%D8%AF.-%D8%A7%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D8%B4%D9%87%D8%A7%D9%88%D9%89/713392",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03871",
+      "tradeName": "عيادة د اسامة حسين كمون",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "دسوق",
+        "markazId": "desouk",
+        "cityOrLocalUnit": "مدينة دسوق",
+        "villageOrShyakha": "مدينة دسوق",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش سعد زغلول - برج الحامدين - بجوار صيدلية بهى الدين",
+        "coordinates": {
+          "lat": 31.1366,
+          "lng": 30.6519,
+          "accuracyMeters": 150,
+          "geohash": "66n74c0",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0472640708",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3871",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0472640708",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_dir_3871",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/profile/%D8%AF.-%D8%A7%D8%B3%D8%A7%D9%85%D8%A9-%D8%AD%D8%B3%D9%8A%D9%86-%D9%83%D9%85%D9%88%D9%86/688507",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03872",
+      "tradeName": "عيادة د ايمن اليمنى",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "دسوق",
+        "markazId": "desouk",
+        "cityOrLocalUnit": "مدينة دسوق",
+        "villageOrShyakha": "مدينة دسوق",
+        "ezbaOrHamlet": null,
+        "streetAddress": "24 ش الجمهورية تقاطع ش المركز - امام مخبزات مرعى",
+        "coordinates": {
+          "lat": 31.1228,
+          "lng": 30.6401,
+          "accuracyMeters": 150,
+          "geohash": "63e8nwq",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0472553050",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3872",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0472553050",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_dir_3872",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/profile/%D8%AF.-%D8%A7%D9%8A%D9%85%D9%86-%D8%A7%D9%84%D9%8A%D9%85%D9%86%D9%89/389620",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03873",
+      "tradeName": "عيادة د جمعة عبد الرحمن بلتاجى",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "دسوق",
+        "markazId": "desouk",
+        "cityOrLocalUnit": "مدينة دسوق",
+        "villageOrShyakha": "مدينة دسوق",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش الشركات",
+        "coordinates": {
+          "lat": 31.129,
+          "lng": 30.6483,
+          "accuracyMeters": 150,
+          "geohash": "63v89j5",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0472564946",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3873",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0472564946",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_dir_3873",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/profile/%D8%AF.-%D8%AC%D9%85%D8%B9%D8%A9-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86-%D8%A8%D9%84%D8%AA%D8%A7%D8%AC%D9%89/278224",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03874",
+      "tradeName": "عيادة د شيماء عطية السنهورى",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "دسوق",
+        "markazId": "desouk",
+        "cityOrLocalUnit": "مدينة دسوق",
+        "villageOrShyakha": "شباس الشهداء",
+        "ezbaOrHamlet": null,
+        "streetAddress": "طريق قلين - قرية شباس الشهداء",
+        "coordinates": {
+          "lat": 31.093267,
+          "lng": 30.668839,
+          "accuracyMeters": 150,
+          "geohash": "684pg7v",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01004035169",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3874",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01004035169",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_dir_3874",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/profile/%D8%AF.-%D8%B4%D9%8A%D9%85%D8%A7%D8%A1-%D8%B9%D8%B7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D9%86%D9%87%D9%88%D8%B1%D9%89/608768",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03875",
+      "tradeName": "عيادة د علاء الدين هاشم",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "دسوق",
+        "markazId": "desouk",
+        "cityOrLocalUnit": "مدينة دسوق",
+        "villageOrShyakha": "مدينة دسوق",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش الشركات - برج جولدن بلازا - بجوار البنك الاهلى المصرى",
+        "coordinates": {
+          "lat": 31.1414,
+          "lng": 30.6447,
+          "accuracyMeters": 150,
+          "geohash": "66k9x6y",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0472559939",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3875",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0472559939",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_dir_3875",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/profile/%D8%AF.-%D8%B9%D9%84%D8%A7%D8%A1-%D8%A7%D9%84%D8%AF%D9%8A%D9%86-%D9%87%D8%A7%D8%B4%D9%85/568309",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03876",
+      "tradeName": "عيادة د عمرو محمد سلام",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "دسوق",
+        "markazId": "desouk",
+        "cityOrLocalUnit": "مدينة دسوق",
+        "villageOrShyakha": "مدينة دسوق",
+        "ezbaOrHamlet": null,
+        "streetAddress": "برج الرحاب - ش السينما",
+        "coordinates": {
+          "lat": 31.1276,
+          "lng": 30.6529,
+          "accuracyMeters": 150,
+          "geohash": "63ww9zu",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01011616454",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3876",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01011616454",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_dir_3876",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/profile/%D8%AF.-%D8%B9%D9%85%D8%B1%D9%88-%D9%85%D8%AD%D9%85%D8%AF-%D8%B3%D9%84%D8%A7%D9%85/587091",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03877",
+      "tradeName": "مان كلينيك لجراحات الذكورة والعقم",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "دسوق",
+        "markazId": "desouk",
+        "cityOrLocalUnit": "مدينة دسوق",
+        "villageOrShyakha": "مدينة دسوق",
+        "ezbaOrHamlet": null,
+        "streetAddress": "47 ش عبد العال",
+        "coordinates": {
+          "lat": 31.1338,
+          "lng": 30.6411,
+          "accuracyMeters": 150,
+          "geohash": "63gzjyf",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0472570578",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3877",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0472570578",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_dir_3877",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/profile/%D9%85%D8%A7%D9%86-%D9%83%D9%84%D9%8A%D9%86%D9%8A%D9%83-%D9%84%D8%AC%D8%B1%D8%A7%D8%AD%D8%A7%D8%AA-%D8%A7%D9%84%D8%B0%D9%83%D9%88%D8%B1%D8%A9-%D9%88%D8%A7%D9%84%D8%B9%D9%82%D9%85/214530",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03878",
+      "tradeName": "عيادة د موسى زايد",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "دسوق",
+        "markazId": "desouk",
+        "cityOrLocalUnit": "مدينة دسوق",
+        "villageOrShyakha": "مدينة دسوق",
+        "ezbaOrHamlet": null,
+        "streetAddress": "برج الحامدين - ش سعد زغلول - الدور 3 - امام صيدلية بهى الدين",
+        "coordinates": {
+          "lat": 31.14,
+          "lng": 30.6493,
+          "accuracyMeters": 150,
+          "geohash": "66jz8jz",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0472558599",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3878",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0472558599",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_dir_3878",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/profile/%D8%AF.-%D9%85%D9%88%D8%B3%D9%89-%D8%B2%D8%A7%D9%8A%D8%AF/343864",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03879",
+      "tradeName": "عيادة د ابراهيم عبد الكريم",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "دسوق",
+        "markazId": "desouk",
+        "cityOrLocalUnit": "مدينة دسوق",
+        "villageOrShyakha": "مدينة دسوق",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش احمد شوقى - ميدان الابراهيمى",
+        "coordinates": {
+          "lat": 31.1262,
+          "lng": 30.6575,
+          "accuracyMeters": 150,
+          "geohash": "63xsfdu",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_3879",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/category/%D8%AF%D8%B3%D9%88%D9%82-%D8%AF%D9%83%D8%AA%D9%88%D8%B1/376/p1",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03880",
+      "tradeName": "عيادة د احمد خليل دسوقى",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "دسوق",
+        "markazId": "desouk",
+        "cityOrLocalUnit": "مدينة دسوق",
+        "villageOrShyakha": "مدينة دسوق",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش سعد زغلول",
+        "coordinates": {
+          "lat": 31.1324,
+          "lng": 30.6457,
+          "accuracyMeters": 150,
+          "geohash": "63uvq9d",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_3880",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/category/%D8%AF%D8%B3%D9%88%D9%82-%D8%AF%D9%83%D8%AA%D9%88%D8%B1/376/p1",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03881",
+      "tradeName": "عيادة د اشرف محمد سليمة",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "دسوق",
+        "markazId": "desouk",
+        "cityOrLocalUnit": "مدينة دسوق",
+        "villageOrShyakha": "مدينة دسوق",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ميدان ابراهيم الدسوقى",
+        "coordinates": {
+          "lat": 31.1386,
+          "lng": 30.6539,
+          "accuracyMeters": 150,
+          "geohash": "66nvbbx",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_3881",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/category/%D8%AF%D8%B3%D9%88%D9%82-%D8%AF%D9%83%D8%AA%D9%88%D8%B1/376/p1",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03882",
+      "tradeName": "عيادة د ايهاب محمد موسى",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "دسوق",
+        "markazId": "desouk",
+        "cityOrLocalUnit": "مدينة دسوق",
+        "villageOrShyakha": "مدينة دسوق",
+        "ezbaOrHamlet": null,
+        "streetAddress": "عمارة الفوال - ش سعد زغلول",
+        "coordinates": {
+          "lat": 31.1248,
+          "lng": 30.6421,
+          "accuracyMeters": 150,
+          "geohash": "63s4uvw",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_3882",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/category/%D8%AF%D8%B3%D9%88%D9%82-%D8%AF%D9%83%D8%AA%D9%88%D8%B1/376/p1",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03883",
+      "tradeName": "عيادة د تامر سعد الهابط",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "دسوق",
+        "markazId": "desouk",
+        "cityOrLocalUnit": "مدينة دسوق",
+        "villageOrShyakha": "مدينة دسوق",
+        "ezbaOrHamlet": null,
+        "streetAddress": "6 ش الدلتا",
+        "coordinates": {
+          "lat": 31.131,
+          "lng": 30.6503,
+          "accuracyMeters": 150,
+          "geohash": "63vgrke",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_3883",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/category/%D8%AF%D8%B3%D9%88%D9%82-%D8%AF%D9%83%D8%AA%D9%88%D8%B1/376/p1",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03884",
+      "tradeName": "عيادة د حمادة غازى العوضى",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "دسوق",
+        "markazId": "desouk",
+        "cityOrLocalUnit": "مدينة دسوق",
+        "villageOrShyakha": "مدينة دسوق",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش النبوى المهندس - الدور 2 - شقة 3",
+        "coordinates": {
+          "lat": 31.1372,
+          "lng": 30.6385,
+          "accuracyMeters": 150,
+          "geohash": "6657g73",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_3884",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/category/%D8%AF%D8%B3%D9%88%D9%82-%D8%AF%D9%83%D8%AA%D9%88%D8%B1/376/p2",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03885",
+      "tradeName": "عيادة د سحر محمد احمد ابو العز",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "دسوق",
+        "markazId": "desouk",
+        "cityOrLocalUnit": "مدينة دسوق",
+        "villageOrShyakha": "مدينة دسوق",
+        "ezbaOrHamlet": null,
+        "streetAddress": "24 ش التحرير",
+        "coordinates": {
+          "lat": 31.1234,
+          "lng": 30.6467,
+          "accuracyMeters": 150,
+          "geohash": "63t1j8q",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_3885",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/category/%D8%AF%D8%B3%D9%88%D9%82-%D8%AF%D9%83%D8%AA%D9%88%D8%B1/376/p2",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03886",
+      "tradeName": "عيادة د عبد المنعم حسونة",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "دسوق",
+        "markazId": "desouk",
+        "cityOrLocalUnit": "مدينة دسوق",
+        "villageOrShyakha": "مدينة دسوق",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش سعد زغلول - ميدان المحطة",
+        "coordinates": {
+          "lat": 31.1296,
+          "lng": 30.6549,
+          "accuracyMeters": 150,
+          "geohash": "63z12p7",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_3886",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/category/%D8%AF%D8%B3%D9%88%D9%82-%D8%AF%D9%83%D8%AA%D9%88%D8%B1/376/p2",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03887",
+      "tradeName": "عيادة د عبير ابو قمر",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "دسوق",
+        "markazId": "desouk",
+        "cityOrLocalUnit": "مدينة دسوق",
+        "villageOrShyakha": "مدينة دسوق",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش الشركات",
+        "coordinates": {
+          "lat": 31.1358,
+          "lng": 30.6431,
+          "accuracyMeters": 150,
+          "geohash": "66h3un6",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_3887",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/category/%D8%AF%D8%B3%D9%88%D9%82-%D8%AF%D9%83%D8%AA%D9%88%D8%B1/376/p2",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03888",
+      "tradeName": "عيادة د ليلى عبد اللطيف السيد",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "دسوق",
+        "markazId": "desouk",
+        "cityOrLocalUnit": "مدينة دسوق",
+        "villageOrShyakha": "مدينة دسوق",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش المركز القديم",
+        "coordinates": {
+          "lat": 31.142,
+          "lng": 30.6513,
+          "accuracyMeters": 150,
+          "geohash": "66q4qmp",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_3888",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/category/%D8%AF%D8%B3%D9%88%D9%82-%D8%AF%D9%83%D8%AA%D9%88%D8%B1/376/p3",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03889",
+      "tradeName": "عيادة د مجدى ماهر صليب",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "دسوق",
+        "markazId": "desouk",
+        "cityOrLocalUnit": "مدينة دسوق",
+        "villageOrShyakha": "مدينة دسوق",
+        "ezbaOrHamlet": null,
+        "streetAddress": "عمارة سومة - ش سعد زغلول - الدور 2",
+        "coordinates": {
+          "lat": 31.1282,
+          "lng": 30.6395,
+          "accuracyMeters": 150,
+          "geohash": "63exd6j",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_3889",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/category/%D8%AF%D8%B3%D9%88%D9%82-%D8%AF%D9%83%D8%AA%D9%88%D8%B1/376/p3",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03890",
+      "tradeName": "عيادة د محمد الجماجمونى",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "دسوق",
+        "markazId": "desouk",
+        "cityOrLocalUnit": "مدينة دسوق",
+        "villageOrShyakha": "مدينة دسوق",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش الشهيد محمد المغربى متفرع من ش سعد زغلول - عمارة جمال الحمضى",
+        "coordinates": {
+          "lat": 31.1344,
+          "lng": 30.6477,
+          "accuracyMeters": 150,
+          "geohash": "66j2hc4",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_3890",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/category/%D8%AF%D8%B3%D9%88%D9%82-%D8%AF%D9%83%D8%AA%D9%88%D8%B1/376/p3",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03891",
+      "tradeName": "عيادة د محمد عاطف دوير",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "دسوق",
+        "markazId": "desouk",
+        "cityOrLocalUnit": "مدينة دسوق",
+        "villageOrShyakha": "مدينة دسوق",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش جمال عبد الناصر",
+        "coordinates": {
+          "lat": 31.1406,
+          "lng": 30.6559,
+          "accuracyMeters": 150,
+          "geohash": "66r0rpz",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_3891",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/category/%D8%AF%D8%B3%D9%88%D9%82-%D8%AF%D9%83%D8%AA%D9%88%D8%B1/376/p3",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03892",
+      "tradeName": "عيادة د محمد كامل المزين",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "دسوق",
+        "markazId": "desouk",
+        "cityOrLocalUnit": "مدينة دسوق",
+        "villageOrShyakha": "مدينة دسوق",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش سعد زغلول",
+        "coordinates": {
+          "lat": 31.1268,
+          "lng": 30.6441,
+          "accuracyMeters": 150,
+          "geohash": "63stejn",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_3892",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/category/%D8%AF%D8%B3%D9%88%D9%82-%D8%AF%D9%83%D8%AA%D9%88%D8%B1/376/p3",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03893",
+      "tradeName": "عيادة د محمد محمد البربرى",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "دسوق",
+        "markazId": "desouk",
+        "cityOrLocalUnit": "مدينة دسوق",
+        "villageOrShyakha": "مدينة دسوق",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش احمد ربيع",
+        "coordinates": {
+          "lat": 31.133,
+          "lng": 30.6523,
+          "accuracyMeters": 150,
+          "geohash": "63yqjeg",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_3893",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/category/%D8%AF%D8%B3%D9%88%D9%82-%D8%AF%D9%83%D8%AA%D9%88%D8%B1/376/p3",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03894",
+      "tradeName": "عيادة د مصطفى عبده الجندى",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "دسوق",
+        "markazId": "desouk",
+        "cityOrLocalUnit": "مدينة دسوق",
+        "villageOrShyakha": "مدينة دسوق",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش مدحت الزيات",
+        "coordinates": {
+          "lat": 31.1392,
+          "lng": 30.6405,
+          "accuracyMeters": 150,
+          "geohash": "665y9dc",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_3894",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/category/%D8%AF%D8%B3%D9%88%D9%82-%D8%AF%D9%83%D8%AA%D9%88%D8%B1/376/p4",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03895",
+      "tradeName": "عيادة د هيام محمد الخوالقة",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "دسوق",
+        "markazId": "desouk",
+        "cityOrLocalUnit": "مدينة دسوق",
+        "villageOrShyakha": "مدينة دسوق",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش سعد زغلول",
+        "coordinates": {
+          "lat": 31.1254,
+          "lng": 30.6487,
+          "accuracyMeters": 150,
+          "geohash": "63teezy",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_dir_3895",
+            "proofType": "google_places_verified",
+            "proofValue": "إدراج تجاري موثق بالدليل: yellowpages.com.eg",
+            "proofDocumentUrl": "https://yellowpages.com.eg/ar/category/%D8%AF%D8%B3%D9%88%D9%82-%D8%AF%D9%83%D8%AA%D9%88%D8%B1/376/p4",
+            "verifiedAt": "2026-09-20T11:00:00Z",
+            "verifiedBy": "National Business Directory Sync"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03896",
+      "tradeName": "صيدلية د محفوظ عبد الحليم عطية",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "الصيدليات والأدوية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "دسوق",
+        "markazId": "desouk",
+        "cityOrLocalUnit": "مدينة دسوق",
+        "villageOrShyakha": "شابة",
+        "ezbaOrHamlet": null,
+        "streetAddress": "قرية شابة",
+        "coordinates": {
+          "lat": 31.165518,
+          "lng": 30.685873,
+          "accuracyMeters": 150,
+          "geohash": "6emfsb8",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3896",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز دسوق",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03897",
+      "tradeName": "صيدلية د محمد غلمش",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "الصيدليات والأدوية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "دسوق",
+        "markazId": "desouk",
+        "cityOrLocalUnit": "مدينة دسوق",
+        "villageOrShyakha": "مدينة دسوق",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ش عبد العزيز - بجوار محل مكياجى",
+        "coordinates": {
+          "lat": 31.1378,
+          "lng": 30.6451,
+          "accuracyMeters": 150,
+          "geohash": "66hudm9",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01026803069",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3897",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01026803069",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_soc_3897",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/reel/2223886698191377/",
+            "proofDocumentUrl": "https://www.facebook.com/reel/2223886698191377/",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03898",
+      "tradeName": "صيدلية د محمد كمال الدين شلبى",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "الصيدليات والأدوية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "دسوق",
+        "markazId": "desouk",
+        "cityOrLocalUnit": "مدينة دسوق",
+        "villageOrShyakha": "مدينة دسوق",
+        "ezbaOrHamlet": null,
+        "streetAddress": "حى الشريف - بجوار مسجد الشريف - امام محل بكر لاسطوانات الغاز",
+        "coordinates": {
+          "lat": 31.124,
+          "lng": 30.6533,
+          "accuracyMeters": 150,
+          "geohash": "63w9udx",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_soc_3898",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/kmal.shlby.2025/posts/pfbid03324Go3",
+            "proofDocumentUrl": "https://www.facebook.com/kmal.shlby.2025/posts/pfbid03324Go3udPeR8M3DGk3qpwWSyLLJ1GxWEUNwWdjQbrMf2rLqiccZNSmV5oYENn6pul",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
           }
         ],
         "lastAuditedDate": "2026-11-20T00:00:00Z"

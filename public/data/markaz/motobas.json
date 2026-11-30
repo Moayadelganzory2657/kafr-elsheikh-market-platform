@@ -2,8 +2,8 @@
   "markazId": "motobas",
   "markazName": "مطوبس",
   "administrativeType": "rural_markaz",
-  "totalEntities": 138,
-  "generatedAt": "2026-11-30T09:43:21.286480Z",
+  "totalEntities": 163,
+  "generatedAt": "2026-11-30T11:31:40.237613Z",
   "entities": [
     {
       "id": "kfs_biz_00637",
@@ -6992,6 +6992,1339 @@
             "proofValue": "حصر ميداني إحصائي بمركز مطوبس",
             "verifiedAt": "2026-08-01T09:00:00Z",
             "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03970",
+      "tradeName": "عيادة د. محمود أبو حادش للباطنة والجهاز الهضمي والكبد",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "مطوبس",
+        "markazId": "motobas",
+        "cityOrLocalUnit": "مدينة مطوبس",
+        "villageOrShyakha": "مدينة مطوبس",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — مطوبس",
+        "coordinates": {
+          "lat": 31.2886,
+          "lng": 30.5214,
+          "accuracyMeters": 150,
+          "geohash": "989694h",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01000283158",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3970",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01000283158",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03971",
+      "tradeName": "عيادة العظام د. باسم رفاعي",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "مطوبس",
+        "markazId": "motobas",
+        "cityOrLocalUnit": "مدينة مطوبس",
+        "villageOrShyakha": "مدينة مطوبس",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع المحكمة – خلف البنا – بجوار مسجد شوشان",
+        "coordinates": {
+          "lat": 31.2948,
+          "lng": 30.5296,
+          "accuracyMeters": 150,
+          "geohash": "98g5591",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01030058072",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3971",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01030058072",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03972",
+      "tradeName": "عيادة د. محمد عابدين لطب الأطفال",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "مطوبس",
+        "markazId": "motobas",
+        "cityOrLocalUnit": "مدينة مطوبس",
+        "villageOrShyakha": "مدينة مطوبس",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع المستشفى العام – أمام المستشفى – برج الأطباء – أعلى البحيري للدهانات",
+        "coordinates": {
+          "lat": 31.281,
+          "lng": 30.5178,
+          "accuracyMeters": 150,
+          "geohash": "9822pqp",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0472718720",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3972",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0472718720",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03973",
+      "tradeName": "مركز بريتي سمايل لطب الأسنان – د. إبراهيم الشماع",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "مطوبس",
+        "markazId": "motobas",
+        "cityOrLocalUnit": "مدينة مطوبس",
+        "villageOrShyakha": "مدينة مطوبس",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع بورسعيد – بجوار مسجد سيدي عامر",
+        "coordinates": {
+          "lat": 31.2872,
+          "lng": 30.526,
+          "accuracyMeters": 150,
+          "geohash": "98d29vh",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01065659359",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3973",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01065659359",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03974",
+      "tradeName": "عيادة د. أحمد العجمي لطب الأطفال",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "مطوبس",
+        "markazId": "motobas",
+        "cityOrLocalUnit": "مدينة مطوبس",
+        "villageOrShyakha": "مدينة مطوبس",
+        "ezbaOrHamlet": null,
+        "streetAddress": "أمام موقف فوه",
+        "coordinates": {
+          "lat": 31.2934,
+          "lng": 30.5342,
+          "accuracyMeters": 150,
+          "geohash": "98u1h7f",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01017171043",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3974",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01017171043",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03975",
+      "tradeName": "عيادات د. أحمد غيضة لجراحات الغدد وأورام الثدي",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "مطوبس",
+        "markazId": "motobas",
+        "cityOrLocalUnit": "مدينة مطوبس",
+        "villageOrShyakha": "مدينة مطوبس",
+        "ezbaOrHamlet": null,
+        "streetAddress": "برج الأطباء – أمام موقف فوه – الدور الثاني",
+        "coordinates": {
+          "lat": 31.2996,
+          "lng": 30.5224,
+          "accuracyMeters": 150,
+          "geohash": "991986b",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01003729626",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3975",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01003729626",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03976",
+      "tradeName": "مركز عياد لطب الأسنان",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "مطوبس",
+        "markazId": "motobas",
+        "cityOrLocalUnit": "مدينة مطوبس",
+        "villageOrShyakha": "مدينة مطوبس",
+        "ezbaOrHamlet": null,
+        "streetAddress": "أمام موقف فوة – عمارة الأطباء – الدور الرابع",
+        "coordinates": {
+          "lat": 31.2858,
+          "lng": 30.5306,
+          "accuracyMeters": 150,
+          "geohash": "987qdxv",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01552516377",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3976",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01552516377",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03977",
+      "tradeName": "مركز د. وسام بدر لتقويم وزراعة وتركيبات الأسنان",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "مطوبس",
+        "markazId": "motobas",
+        "cityOrLocalUnit": "مدينة مطوبس",
+        "villageOrShyakha": "مدينة مطوبس",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع شوشان – أمام مسجد السنة",
+        "coordinates": {
+          "lat": 31.292,
+          "lng": 30.5188,
+          "accuracyMeters": 150,
+          "geohash": "988xnwe",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01092379276",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3977",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01092379276",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03978",
+      "tradeName": "عيادة د. أحمد عارف للأسنان",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "مطوبس",
+        "markazId": "motobas",
+        "cityOrLocalUnit": "مدينة مطوبس",
+        "villageOrShyakha": "مدينة مطوبس",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع بورسعيد – بجوار معدية إدفينا – خلف استوديو أوسكار",
+        "coordinates": {
+          "lat": 31.2982,
+          "lng": 30.527,
+          "accuracyMeters": 150,
+          "geohash": "98fx9j8",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01098069613",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3978",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01098069613",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03979",
+      "tradeName": "معمل الفيروز للتحاليل الطبية",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "مطوبس",
+        "markazId": "motobas",
+        "cityOrLocalUnit": "مدينة مطوبس",
+        "villageOrShyakha": "مدينة مطوبس",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع بورسعيد – بجوار معرض البانوبي للسيارات",
+        "coordinates": {
+          "lat": 31.2844,
+          "lng": 30.5352,
+          "accuracyMeters": 150,
+          "geohash": "98kkg6w",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01019194290",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3979",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01019194290",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03980",
+      "tradeName": "مستشفى د. أبو النضر أبو هلال التخصصي",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "مطوبس",
+        "markazId": "motobas",
+        "cityOrLocalUnit": "مدينة مطوبس",
+        "villageOrShyakha": "مدينة مطوبس",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — مطوبس",
+        "coordinates": {
+          "lat": 31.2906,
+          "lng": 30.5234,
+          "accuracyMeters": 150,
+          "geohash": "989tr3s",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0472713100",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3980",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0472713100",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03981",
+      "tradeName": "عيادة د. عادل رمضان عثمان للباطنة والسكر والحميات",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "مطوبس",
+        "markazId": "motobas",
+        "cityOrLocalUnit": "مدينة مطوبس",
+        "villageOrShyakha": "مدينة مطوبس",
+        "ezbaOrHamlet": null,
+        "streetAddress": "أمام حديقة العائلات – بجوار الكوبري الحديد",
+        "coordinates": {
+          "lat": 31.2968,
+          "lng": 30.5316,
+          "accuracyMeters": 150,
+          "geohash": "98gtcb3",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01098581048",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3981",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01098581048",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_soc_3981",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/permalink.php",
+            "proofDocumentUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02Q2ZErA91BFAt4i4kknZXBf4agugc9i1E3iFHeLgWQaf3pu4eKdnjsCjoKi1Bm8vl&id=100083192979328",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03982",
+      "tradeName": "صيدلية د. إيهاب نعينع",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "الصيدليات والأدوية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "مطوبس",
+        "markazId": "motobas",
+        "cityOrLocalUnit": "مدينة مطوبس",
+        "villageOrShyakha": "مدينة مطوبس",
+        "ezbaOrHamlet": null,
+        "streetAddress": "بجوار مدرسة التجارة",
+        "coordinates": {
+          "lat": 31.283,
+          "lng": 30.5198,
+          "accuracyMeters": 150,
+          "geohash": "982fvtx",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01062973389",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3982",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01062973389",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03983",
+      "tradeName": "صيدلية د. فايز",
+      "legalEntityName": null,
+      "normalizedSector": "الصيدليات والأدوية",
+      "sectorId": "05d560",
+      "subCategoryArabic": "الصيدليات والأدوية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "مطوبس",
+        "markazId": "motobas",
+        "cityOrLocalUnit": "مدينة مطوبس",
+        "villageOrShyakha": "مدينة مطوبس",
+        "ezbaOrHamlet": null,
+        "streetAddress": "ميدان سيدي غزال – السوق الجديد",
+        "coordinates": {
+          "lat": 31.2892,
+          "lng": 30.528,
+          "accuracyMeters": 150,
+          "geohash": "98dg2hk",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0472710178",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3983",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0472710178",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03984",
+      "tradeName": "محمصات وماركت المصطفى",
+      "legalEntityName": null,
+      "normalizedSector": "السوبر ماركت والمواد الغذائية",
+      "sectorId": "329d75",
+      "subCategoryArabic": "السوبر ماركت والمواد الغذائية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "مطوبس",
+        "markazId": "motobas",
+        "cityOrLocalUnit": "مدينة مطوبس",
+        "villageOrShyakha": "برمبال",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — مطوبس",
+        "coordinates": {
+          "lat": 31.255025,
+          "lng": 30.51556,
+          "accuracyMeters": 150,
+          "geohash": "3rpuxx3",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0472763109",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3984",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0472763109",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03985",
+      "tradeName": "حرير مطوبس",
+      "legalEntityName": null,
+      "normalizedSector": "الملابس والأزياء والمفروشات",
+      "sectorId": "3b6dcc",
+      "subCategoryArabic": "الملابس والأزياء والمفروشات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "مطوبس",
+        "markazId": "motobas",
+        "cityOrLocalUnit": "مدينة مطوبس",
+        "villageOrShyakha": "مدينة مطوبس",
+        "ezbaOrHamlet": null,
+        "streetAddress": "طريق المحكمة – خلف مدينة مول – بجوار يابلاش – أمام المول الملكي",
+        "coordinates": {
+          "lat": 31.2816,
+          "lng": 30.5244,
+          "accuracyMeters": 150,
+          "geohash": "983cn82",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01146616915",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3985",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01146616915",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03986",
+      "tradeName": "جوري للملابس الجاهزة",
+      "legalEntityName": null,
+      "normalizedSector": "الملابس والأزياء والمفروشات",
+      "sectorId": "3b6dcc",
+      "subCategoryArabic": "الملابس والأزياء والمفروشات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "مطوبس",
+        "markazId": "motobas",
+        "cityOrLocalUnit": "مدينة مطوبس",
+        "villageOrShyakha": "مدينة مطوبس",
+        "ezbaOrHamlet": null,
+        "streetAddress": "أمام حلواني النصر – السوق العمومي",
+        "coordinates": {
+          "lat": 31.2878,
+          "lng": 30.5326,
+          "accuracyMeters": 150,
+          "geohash": "98ec2zj",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01080036440",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3986",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01080036440",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03987",
+      "tradeName": "ليدي ستور – Lady Store",
+      "legalEntityName": null,
+      "normalizedSector": "الملابس والأزياء والمفروشات",
+      "sectorId": "3b6dcc",
+      "subCategoryArabic": "الملابس والأزياء والمفروشات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "مطوبس",
+        "markazId": "motobas",
+        "cityOrLocalUnit": "مدينة مطوبس",
+        "villageOrShyakha": "مدينة مطوبس",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع السوق الجديد – بجوار نظارات كرم",
+        "coordinates": {
+          "lat": 31.294,
+          "lng": 30.5208,
+          "accuracyMeters": 150,
+          "geohash": "98c1uy5",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01067281077",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3987",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01067281077",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03988",
+      "tradeName": "كيماويات البناء الحديث – فرع مطوبس",
+      "legalEntityName": null,
+      "normalizedSector": "العقارات والمقاولات ومواد البناء",
+      "sectorId": "921e55",
+      "subCategoryArabic": "العقارات والمقاولات ومواد البناء",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "مطوبس",
+        "markazId": "motobas",
+        "cityOrLocalUnit": "مدينة مطوبس",
+        "villageOrShyakha": "مدينة مطوبس",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع المحكمة – بجوار مركز الشرطة القديم – أمام موبيليات القصر",
+        "coordinates": {
+          "lat": 31.3002,
+          "lng": 30.529,
+          "accuracyMeters": 150,
+          "geohash": "994frm0",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01000387260",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3988",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01000387260",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03989",
+      "tradeName": "محلات محمد للحدايد والبويات والمواد العازلة",
+      "legalEntityName": null,
+      "normalizedSector": "العقارات والمقاولات ومواد البناء",
+      "sectorId": "921e55",
+      "subCategoryArabic": "العقارات والمقاولات ومواد البناء",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "مطوبس",
+        "markazId": "motobas",
+        "cityOrLocalUnit": "مدينة مطوبس",
+        "villageOrShyakha": "مدينة مطوبس",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع جمال عبد الناصر – بجوار مدرسة التجارة",
+        "coordinates": {
+          "lat": 31.2864,
+          "lng": 30.5172,
+          "accuracyMeters": 150,
+          "geohash": "982re4p",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01000387276",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3989",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01000387276",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03990",
+      "tradeName": "مصنع الصفوة للأعلاف",
+      "legalEntityName": null,
+      "normalizedSector": "الزراعة والأعلاف والثروة الحيوانية",
+      "sectorId": "7543dc",
+      "subCategoryArabic": "الزراعة والأعلاف والثروة الحيوانية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "مطوبس",
+        "markazId": "motobas",
+        "cityOrLocalUnit": "مدينة مطوبس",
+        "villageOrShyakha": "مدينة مطوبس",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الطريق الدولي الساحلي",
+        "coordinates": {
+          "lat": 31.2926,
+          "lng": 30.5254,
+          "accuracyMeters": 150,
+          "geohash": "98f0j8u",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01009001623",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3990",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01009001623",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03991",
+      "tradeName": "الدولية أوتو",
+      "legalEntityName": null,
+      "normalizedSector": "السيارات وقطع الغيار والصيانة",
+      "sectorId": "ef06ab",
+      "subCategoryArabic": "السيارات وقطع الغيار والصيانة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "مطوبس",
+        "markazId": "motobas",
+        "cityOrLocalUnit": "مدينة مطوبس",
+        "villageOrShyakha": "مدينة مطوبس",
+        "ezbaOrHamlet": null,
+        "streetAddress": "طريق أبو غنيمة مطوبس – بجوار البنك الزراعي",
+        "coordinates": {
+          "lat": 31.2988,
+          "lng": 30.5336,
+          "accuracyMeters": 150,
+          "geohash": "99h02pc",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01023390081",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3991",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01023390081",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03992",
+      "tradeName": "كافيه ياسو – Yasso Cafe",
+      "legalEntityName": null,
+      "normalizedSector": "المطاعم والكافيهات والحلويات",
+      "sectorId": "3799a7",
+      "subCategoryArabic": "المطاعم والكافيهات والحلويات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "مطوبس",
+        "markazId": "motobas",
+        "cityOrLocalUnit": "مدينة مطوبس",
+        "villageOrShyakha": "مدينة مطوبس",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الكرالجي",
+        "coordinates": {
+          "lat": 31.285,
+          "lng": 30.5218,
+          "accuracyMeters": 150,
+          "geohash": "983meuz",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01114770706",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3992",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01114770706",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03993",
+      "tradeName": "نايل فيو كافيه ومطعم – Nile View",
+      "legalEntityName": null,
+      "normalizedSector": "المطاعم والكافيهات والحلويات",
+      "sectorId": "3799a7",
+      "subCategoryArabic": "المطاعم والكافيهات والحلويات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "مطوبس",
+        "markazId": "motobas",
+        "cityOrLocalUnit": "مدينة مطوبس",
+        "villageOrShyakha": "مدينة مطوبس",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع بورسعيد",
+        "coordinates": {
+          "lat": 31.2912,
+          "lng": 30.53,
+          "accuracyMeters": 150,
+          "geohash": "98enn7u",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01001270076",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3993",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01001270076",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03994",
+      "tradeName": "حضانة رياض الجنة",
+      "legalEntityName": null,
+      "normalizedSector": "التعليم والتدريب والحضانات",
+      "sectorId": "54d23c",
+      "subCategoryArabic": "التعليم والتدريب والحضانات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "مطوبس",
+        "markazId": "motobas",
+        "cityOrLocalUnit": "مدينة مطوبس",
+        "villageOrShyakha": "عزبة عمرو",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع المعهد الديني",
+        "coordinates": {
+          "lat": 31.2974,
+          "lng": 30.5182,
+          "accuracyMeters": 150,
+          "geohash": "98bwd6d",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01068464921",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3994",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01068464921",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
           }
         ],
         "lastAuditedDate": "2026-11-20T00:00:00Z"

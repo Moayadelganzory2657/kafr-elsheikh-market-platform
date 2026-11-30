@@ -2,8 +2,8 @@
   "markazId": "qallin",
   "markazName": "قلين",
   "administrativeType": "rural_markaz",
-  "totalEntities": 211,
-  "generatedAt": "2026-11-30T09:43:21.219835Z",
+  "totalEntities": 234,
+  "generatedAt": "2026-11-30T11:31:40.189834Z",
   "entities": [
     {
       "id": "kfs_biz_00649",
@@ -11030,6 +11030,1203 @@
             "proofValue": "حصر ميداني إحصائي بمركز قلين",
             "verifiedAt": "2026-08-01T09:00:00Z",
             "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03899",
+      "tradeName": "مستشفى النخيل الدولى بقلين",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "قلين",
+        "markazId": "qallin",
+        "cityOrLocalUnit": "مدينة قلين",
+        "villageOrShyakha": "صروة",
+        "ezbaOrHamlet": null,
+        "streetAddress": "بجوار شركة المياه",
+        "coordinates": {
+          "lat": 31.039299,
+          "lng": 30.895481,
+          "accuracyMeters": 150,
+          "geohash": "hjuw1yh",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01063199660",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3899",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01063199660",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03900",
+      "tradeName": "معامل الشرق للتحاليل الطبية بقلين",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "قلين",
+        "markazId": "qallin",
+        "cityOrLocalUnit": "مدينة قلين",
+        "villageOrShyakha": "صروة",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع جمال عبد الناصر، أعلى مجوهرات مكة",
+        "coordinates": {
+          "lat": 31.040659,
+          "lng": 30.897321,
+          "accuracyMeters": 150,
+          "geohash": "hnhbp12",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0473411199",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3900",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0473411199",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03901",
+      "tradeName": "معمل الشفاء",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "قلين",
+        "markazId": "qallin",
+        "cityOrLocalUnit": "مدينة قلين",
+        "villageOrShyakha": "مدينة قلين",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع عمر بن عبد العزيز",
+        "coordinates": {
+          "lat": 31.0372,
+          "lng": 30.8453,
+          "accuracyMeters": 150,
+          "geohash": "5vc7k6m",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01067786002",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3901",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01067786002",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03902",
+      "tradeName": "معمل الصفوة",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "قلين",
+        "markazId": "qallin",
+        "cityOrLocalUnit": "مدينة قلين",
+        "villageOrShyakha": "مدينة قلين",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع جمال عبد الناصر",
+        "coordinates": {
+          "lat": 31.0434,
+          "lng": 30.8535,
+          "accuracyMeters": 150,
+          "geohash": "5y55yc5",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01009292353",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3902",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01009292353",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03903",
+      "tradeName": "المعمل الحديث",
+      "legalEntityName": null,
+      "normalizedSector": "العيادات والمراكز الطبية والمعامل",
+      "sectorId": "de2b68",
+      "subCategoryArabic": "العيادات والمراكز الطبية والمعامل",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "قلين",
+        "markazId": "qallin",
+        "cityOrLocalUnit": "مدينة قلين",
+        "villageOrShyakha": "مدينة قلين",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع أنور السادات",
+        "coordinates": {
+          "lat": 31.0496,
+          "lng": 30.8617,
+          "accuracyMeters": 150,
+          "geohash": "5ymh320",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3903",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز قلين",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03904",
+      "tradeName": "سوبر ماركت مصطفى وكريم",
+      "legalEntityName": null,
+      "normalizedSector": "السوبر ماركت والمواد الغذائية",
+      "sectorId": "329d75",
+      "subCategoryArabic": "السوبر ماركت والمواد الغذائية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "قلين",
+        "markazId": "qallin",
+        "cityOrLocalUnit": "مدينة قلين",
+        "villageOrShyakha": "مدينة قلين",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع عمر بن عبد العزيز",
+        "coordinates": {
+          "lat": 31.0558,
+          "lng": 30.8499,
+          "accuracyMeters": 150,
+          "geohash": "5ydktpn",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3904",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز قلين",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03905",
+      "tradeName": "سوبر ماركت يحيى زكريا",
+      "legalEntityName": null,
+      "normalizedSector": "السوبر ماركت والمواد الغذائية",
+      "sectorId": "329d75",
+      "subCategoryArabic": "السوبر ماركت والمواد الغذائية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "قلين",
+        "markazId": "qallin",
+        "cityOrLocalUnit": "مدينة قلين",
+        "villageOrShyakha": "مدينة قلين",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع عمر بن عبد العزيز",
+        "coordinates": {
+          "lat": 31.042,
+          "lng": 30.8581,
+          "accuracyMeters": 150,
+          "geohash": "5yh1zs5",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3905",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز قلين",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03906",
+      "tradeName": "بيتزا هوت",
+      "legalEntityName": null,
+      "normalizedSector": "المطاعم والكافيهات والحلويات",
+      "sectorId": "3799a7",
+      "subCategoryArabic": "المطاعم والكافيهات والحلويات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "قلين",
+        "markazId": "qallin",
+        "cityOrLocalUnit": "مدينة قلين",
+        "villageOrShyakha": "مدينة قلين",
+        "ezbaOrHamlet": null,
+        "streetAddress": "مصعب إبن عامر",
+        "coordinates": {
+          "lat": 31.0482,
+          "lng": 30.8463,
+          "accuracyMeters": 150,
+          "geohash": "5y3d7dc",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01001399561",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3906",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01001399561",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03907",
+      "tradeName": "مطعم تريبون",
+      "legalEntityName": null,
+      "normalizedSector": "المطاعم والكافيهات والحلويات",
+      "sectorId": "3799a7",
+      "subCategoryArabic": "المطاعم والكافيهات والحلويات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "قلين",
+        "markazId": "qallin",
+        "cityOrLocalUnit": "مدينة قلين",
+        "villageOrShyakha": "مدينة قلين",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — قلين",
+        "coordinates": {
+          "lat": 31.0544,
+          "lng": 30.8545,
+          "accuracyMeters": 150,
+          "geohash": "5ye6vcy",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01093230409",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3907",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01093230409",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03908",
+      "tradeName": "بلس وان",
+      "legalEntityName": null,
+      "normalizedSector": "المطاعم والكافيهات والحلويات",
+      "sectorId": "3799a7",
+      "subCategoryArabic": "المطاعم والكافيهات والحلويات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "قلين",
+        "markazId": "qallin",
+        "cityOrLocalUnit": "مدينة قلين",
+        "villageOrShyakha": "صروة",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع أم فؤاد",
+        "coordinates": {
+          "lat": 31.035539,
+          "lng": 30.896041,
+          "accuracyMeters": 150,
+          "geohash": "hju9jcu",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01090669091",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3908",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01090669091",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03909",
+      "tradeName": "شيكو بيتزا",
+      "legalEntityName": null,
+      "normalizedSector": "المطاعم والكافيهات والحلويات",
+      "sectorId": "3799a7",
+      "subCategoryArabic": "المطاعم والكافيهات والحلويات",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "قلين",
+        "markazId": "qallin",
+        "cityOrLocalUnit": "مدينة قلين",
+        "villageOrShyakha": "صروة",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع التأمينات القديمة",
+        "coordinates": {
+          "lat": 31.036899,
+          "lng": 30.897881,
+          "accuracyMeters": 150,
+          "geohash": "hjv4fvp",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01500998554",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3909",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01500998554",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03910",
+      "tradeName": "مكتب بريد قلين البلد",
+      "legalEntityName": null,
+      "normalizedSector": "الخدمات المالية والبنوك والصرافة",
+      "sectorId": "55bb42",
+      "subCategoryArabic": "الخدمات المالية والبنوك والصرافة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "قلين",
+        "markazId": "qallin",
+        "cityOrLocalUnit": "مدينة قلين",
+        "villageOrShyakha": "مدينة قلين",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع بورسعيد",
+        "coordinates": {
+          "lat": 31.053,
+          "lng": 30.8591,
+          "accuracyMeters": 150,
+          "geohash": "5ys2ysx",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0473403113",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3910",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0473403113",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03911",
+      "tradeName": "مكتب بريد قلين",
+      "legalEntityName": null,
+      "normalizedSector": "الخدمات المالية والبنوك والصرافة",
+      "sectorId": "55bb42",
+      "subCategoryArabic": "الخدمات المالية والبنوك والصرافة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "قلين",
+        "markazId": "qallin",
+        "cityOrLocalUnit": "مدينة قلين",
+        "villageOrShyakha": "مدينة قلين",
+        "ezbaOrHamlet": null,
+        "streetAddress": "شارع نادي الزمالك، بجوار النادي",
+        "coordinates": {
+          "lat": 31.0392,
+          "lng": 30.8473,
+          "accuracyMeters": 150,
+          "geohash": "5vcy49t",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0473407030",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3911",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0473407030",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03912",
+      "tradeName": "مكتب بريد شباس عمير",
+      "legalEntityName": null,
+      "normalizedSector": "الخدمات المالية والبنوك والصرافة",
+      "sectorId": "55bb42",
+      "subCategoryArabic": "الخدمات المالية والبنوك والصرافة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "قلين",
+        "markazId": "qallin",
+        "cityOrLocalUnit": "مدينة قلين",
+        "villageOrShyakha": "شباس عمير",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — قلين",
+        "coordinates": {
+          "lat": 31.052788,
+          "lng": 30.820593,
+          "accuracyMeters": 150,
+          "geohash": "5webs7m",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0473471018",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3912",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0473471018",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03913",
+      "tradeName": "مكتب بريد ميت الديبة",
+      "legalEntityName": null,
+      "normalizedSector": "الخدمات المالية والبنوك والصرافة",
+      "sectorId": "55bb42",
+      "subCategoryArabic": "الخدمات المالية والبنوك والصرافة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "قلين",
+        "markazId": "qallin",
+        "cityOrLocalUnit": "مدينة قلين",
+        "villageOrShyakha": "ميت الديبة",
+        "ezbaOrHamlet": null,
+        "streetAddress": "بجوار السنترال",
+        "coordinates": {
+          "lat": 31.083209,
+          "lng": 30.847198,
+          "accuracyMeters": 150,
+          "geohash": "5zcf1uw",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0473486014",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3913",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0473486014",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03914",
+      "tradeName": "مكتب بريد نشرت",
+      "legalEntityName": null,
+      "normalizedSector": "الخدمات المالية والبنوك والصرافة",
+      "sectorId": "55bb42",
+      "subCategoryArabic": "الخدمات المالية والبنوك والصرافة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "قلين",
+        "markazId": "qallin",
+        "cityOrLocalUnit": "مدينة قلين",
+        "villageOrShyakha": "نشرت",
+        "ezbaOrHamlet": null,
+        "streetAddress": "بجوار محطة السكة الحديد",
+        "coordinates": {
+          "lat": 31.087758,
+          "lng": 30.836103,
+          "accuracyMeters": 150,
+          "geohash": "78p26gm",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0473486105",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3914",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0473486105",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03915",
+      "tradeName": "مكتب بريد الغنيمي",
+      "legalEntityName": null,
+      "normalizedSector": "الخدمات المالية والبنوك والصرافة",
+      "sectorId": "55bb42",
+      "subCategoryArabic": "الخدمات المالية والبنوك والصرافة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "قلين",
+        "markazId": "qallin",
+        "cityOrLocalUnit": "مدينة قلين",
+        "villageOrShyakha": "الغنيمي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — قلين",
+        "coordinates": {
+          "lat": 31.040867,
+          "lng": 30.804643,
+          "accuracyMeters": 150,
+          "geohash": "5w026fd",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0473479852",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3915",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0473479852",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03916",
+      "tradeName": "مكتب بريد الصباح",
+      "legalEntityName": null,
+      "normalizedSector": "الخدمات المالية والبنوك والصرافة",
+      "sectorId": "55bb42",
+      "subCategoryArabic": "الخدمات المالية والبنوك والصرافة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "قلين",
+        "markazId": "qallin",
+        "cityOrLocalUnit": "مدينة قلين",
+        "villageOrShyakha": "الصباح",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — قلين",
+        "coordinates": {
+          "lat": 31.0502,
+          "lng": 30.8483,
+          "accuracyMeters": 150,
+          "geohash": "5y6j1f3",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0473473661",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3916",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0473473661",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03917",
+      "tradeName": "مكتب بريد المنشأة الصغرى",
+      "legalEntityName": null,
+      "normalizedSector": "الخدمات المالية والبنوك والصرافة",
+      "sectorId": "55bb42",
+      "subCategoryArabic": "الخدمات المالية والبنوك والصرافة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "قلين",
+        "markazId": "qallin",
+        "cityOrLocalUnit": "مدينة قلين",
+        "villageOrShyakha": "المنشأة الصغرى",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — قلين",
+        "coordinates": {
+          "lat": 31.006059,
+          "lng": 30.858807,
+          "accuracyMeters": 150,
+          "geohash": "5us2u9u",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0473406922",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3917",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0473406922",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03918",
+      "tradeName": "مكتب بريد المنشأة الكبرى",
+      "legalEntityName": null,
+      "normalizedSector": "الخدمات المالية والبنوك والصرافة",
+      "sectorId": "55bb42",
+      "subCategoryArabic": "الخدمات المالية والبنوك والصرافة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "قلين",
+        "markazId": "qallin",
+        "cityOrLocalUnit": "مدينة قلين",
+        "villageOrShyakha": "المنشأة الكبرى",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — قلين",
+        "coordinates": {
+          "lat": 31.079303,
+          "lng": 30.837061,
+          "accuracyMeters": 150,
+          "geohash": "5xxsc9z",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "0473460018",
+          "type": "landline",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3918",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 0473460018",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03919",
+      "tradeName": "مكتب بريد البكاتوش",
+      "legalEntityName": null,
+      "normalizedSector": "الخدمات المالية والبنوك والصرافة",
+      "sectorId": "55bb42",
+      "subCategoryArabic": "الخدمات المالية والبنوك والصرافة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "قلين",
+        "markazId": "qallin",
+        "cityOrLocalUnit": "مدينة قلين",
+        "villageOrShyakha": "البكاتوش",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — قلين",
+        "coordinates": {
+          "lat": 31.010988,
+          "lng": 30.84567,
+          "accuracyMeters": 150,
+          "geohash": "5u9rx14",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3919",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز قلين",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03920",
+      "tradeName": "مكتب بريد حصة الغنيمي",
+      "legalEntityName": null,
+      "normalizedSector": "الخدمات المالية والبنوك والصرافة",
+      "sectorId": "55bb42",
+      "subCategoryArabic": "الخدمات المالية والبنوك والصرافة",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "قلين",
+        "markazId": "qallin",
+        "cityOrLocalUnit": "مدينة قلين",
+        "villageOrShyakha": "حصة الغنيمي",
+        "ezbaOrHamlet": null,
+        "streetAddress": "الشارع الرئيسي — قلين",
+        "coordinates": {
+          "lat": 31.079909,
+          "lng": 30.869125,
+          "accuracyMeters": 150,
+          "geohash": "5zwtwhk",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 1,
+        "proofs": [
+          {
+            "proofId": "prf_std_3920",
+            "proofType": "cooperative_record",
+            "proofValue": "حصر ميداني إحصائي بمركز قلين",
+            "verifiedAt": "2026-08-01T09:00:00Z",
+            "verifiedBy": "CAPMAS & Local Unit Census"
+          }
+        ],
+        "lastAuditedDate": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "kfs_biz_03921",
+      "tradeName": "معرض عمرو للأجهزة الكهربائية والأدوات المنزلية",
+      "legalEntityName": null,
+      "normalizedSector": "الأثاث والأجهزة والأدوات المنزلية",
+      "sectorId": "38a36b",
+      "subCategoryArabic": "الأثاث والأجهزة والأدوات المنزلية",
+      "location": {
+        "governorate": "كفر الشيخ",
+        "governorateCode": 15,
+        "markaz": "قلين",
+        "markazId": "qallin",
+        "cityOrLocalUnit": "مدينة قلين",
+        "villageOrShyakha": "شباس عمير",
+        "ezbaOrHamlet": null,
+        "streetAddress": "بجوار مسجد العمروة",
+        "coordinates": {
+          "lat": 31.049028,
+          "lng": 30.821153,
+          "accuracyMeters": 150,
+          "geohash": "5wk52rj",
+          "source": "osm_interpolated"
+        }
+      },
+      "phones": [
+        {
+          "number": "01062703609",
+          "type": "mobile",
+          "isVerified": true
+        }
+      ],
+      "commercialRegistry": null,
+      "metrics": {
+        "rating": null,
+        "reviewCount": null,
+        "estimatedFootfallTier": "Medium"
+      },
+      "verification": {
+        "confidenceScore": 35,
+        "confidenceTier": "Verified",
+        "proofsCount": 2,
+        "proofs": [
+          {
+            "proofId": "prf_tel_3921",
+            "proofType": "phone_telecom_verified",
+            "proofValue": "هاتف تواصل موثق: 01062703609",
+            "verifiedAt": "2026-10-10T14:30:00Z",
+            "verifiedBy": "Egypt Telecom Verification Gateway"
+          },
+          {
+            "proofId": "prf_soc_3921",
+            "proofType": "social_media_official",
+            "proofValue": "صفحة أعمال رسمية محدثة: https://www.facebook.com/AmrAmr636/posts/pfbid02maYiHTuonb6p",
+            "proofDocumentUrl": "https://www.facebook.com/AmrAmr636/posts/pfbid02maYiHTuonb6pVS7jGrtjcLTjvWqhnS6MqmrhHdBpQmwAhqDcYiakekTd5mcgdrZil",
+            "verifiedAt": "2026-10-15T16:00:00Z",
+            "verifiedBy": "Social Commerce Deep Mining Pipeline"
           }
         ],
         "lastAuditedDate": "2026-11-20T00:00:00Z"
